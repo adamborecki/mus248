@@ -4183,9 +4183,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** What does “signal flow” describe?
 
 - a) The path a signal takes through a system
-- b) How loud a signal is
-- c) How much reverb is on a signal
-- d) The kind of cable a signal travels on
+- b) How loud a signal is at the output
+- c) How much reverb is added to a signal
+- d) Which kind of cable a signal travels on
 
 **Correct answer:** a) The path a signal takes through a system
 
@@ -4193,21 +4193,21 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** A wireless receiver shows microphone signal, but the mixer input meter shows nothing. What troubleshooting approach best follows signal flow?
 
-- a) Check the cable and routing from the wireless receiver to the mixer input
-- b) Swap in a different microphone
-- c) Turn up the main fader
-- d) Turn up the speakers
+- a) Check the cable and routing from the receiver to the mixer input
+- b) Swap in a different microphone and see whether the meter moves
+- c) Turn up the main fader until the input meter starts to move
+- d) Turn up the speakers until the signal can be heard in the room
 
-**Correct answer:** a) Check the cable and routing from the wireless receiver to the mixer input
+**Correct answer:** a) Check the cable and routing from the receiver to the mixer input
 
 **Why:** Follow the signal in order. The wireless receiver shows signal, so the mic and transmitter are working; the problem is somewhere between the receiver output and the mixer input.
 
 **Question.** Which order matches basic live-sound signal flow?
 
 - a) Source → mic → mixer → amplifier → speakers
-- b) Mic → speakers → mixer → amplifier
-- c) Mixer → source → mic → speakers
-- d) Speakers → amplifier → mixer → mic
+- b) Source → mixer → mic → speakers → amplifier
+- c) Mic → source → amplifier → mixer → speakers
+- d) Source → amplifier → mic → mixer → speakers
 
 **Correct answer:** a) Source → mic → mixer → amplifier → speakers
 
@@ -4221,32 +4221,32 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** A DAW is showing no microphone signal. Which should you check first?
 
-- a) Whether the correct input device and track input are selected
-- b) Whether the track is panned center
-- c) Whether the master fader is at 0 dB
-- d) Whether the track has EQ on it
+- a) Whether the input device and track input are right
+- b) Whether the track pan is set to the center position
+- c) Whether the master fader is resting right at 0 dB
+- d) Whether an EQ plug-in is inserted on the track
 
-**Correct answer:** a) Whether the correct input device and track input are selected
+**Correct answer:** a) Whether the input device and track input are right
 
 **Why:** Correct I/O is fundamental: the DAW must use the intended device and the track must listen to the correct input.
 
 **Question.** You want to record through an audio interface, but the DAW is still using the computer’s built-in microphone. What needs to change?
 
-- a) The DAW’s audio input device
-- b) The track’s pan position
-- c) The project tempo
-- d) The export file format
+- a) The DAW’s audio input device setting
+- b) The track’s pan position in the mix
+- c) The project’s tempo and time signature
+- d) The export file format and bit depth
 
-**Correct answer:** a) The DAW’s audio input device
+**Correct answer:** a) The DAW’s audio input device setting
 
 **Why:** The DAW records from whichever input device is selected in its audio settings. Choose the interface there, then pick the corresponding input on the track.
 
 **Question.** In a DAW, where do you choose which audio device (like your interface) to record from?
 
 - a) The DAW’s audio preferences/settings
-- b) The track’s pan control
-- c) The export dialog
-- d) The master fader
+- b) The track’s pan control in the mixer
+- c) The export dialog’s file settings
+- d) The master fader in the mix window
 
 **Correct answer:** a) The DAW’s audio preferences/settings
 
@@ -4261,9 +4261,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** Before recording into a DAW track, what usually needs to be enabled on that track?
 
 - a) Record arm (record enable)
-- b) Solo
-- c) Mute
-- d) A limiter
+- b) Solo on that track, so only it is heard
+- c) Mute on that track, so it stays quiet
+- d) A limiter inserted on that track
 
 **Correct answer:** a) Record arm (record enable)
 
@@ -4272,9 +4272,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** You press Record and the playhead moves, but no new audio appears on your microphone track. What is a likely cause?
 
 - a) The track wasn’t record-armed
-- b) The track is panned center
-- c) The master fader is at 0 dB
-- d) The track is mono
+- b) The track’s pan is set to center
+- c) The master fader is sitting at 0 dB
+- d) The track is set to mono, not stereo
 
 **Correct answer:** a) The track wasn’t record-armed
 
@@ -4301,9 +4301,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** Which control should you use first to get a healthy microphone level entering a mixer or interface?
 
 - a) Input gain / preamp
-- b) Main fader
-- c) Pan
-- d) Mute
+- b) Main fader level
+- c) Pan knob position
+- d) Mute button
 
 **Correct answer:** a) Input gain / preamp
 
@@ -4312,9 +4312,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** A microphone is extremely quiet at the channel input. Which control is the most direct first adjustment?
 
 - a) Input gain / preamp
-- b) Channel fader
-- c) Pan
-- d) Solo
+- b) Channel fader level
+- c) Pan control position
+- d) Solo button
 
 **Correct answer:** a) Input gain / preamp
 
@@ -4322,12 +4322,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** If you hear an audio engineer say “gain before fader,” what are they probably talking about?
 
-- a) Set a healthy input level first, then use faders to balance
-- b) Keep every fader above its gain knob
-- c) Raise the faders before touching gain
-- d) Gain and faders do the same job
+- a) Set a healthy input level first, then balance with faders
+- b) Keep every fader positioned above its gain knob
+- c) Raise the faders before touching any gain
+- d) Gain and faders do exactly the same job in the channel
 
-**Correct answer:** a) Set a healthy input level first, then use faders to balance
+**Correct answer:** a) Set a healthy input level first, then balance with faders
 
 **Why:** Input gain gets the signal to a healthy level at the start of the channel. Faders come afterward, for balancing the mix.
 
@@ -4351,9 +4351,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** You’re doing a test recording before the show, and the input meter hits the red clip light during the loudest passages. What should you do?
 
 - a) Turn down the input gain and test again
-- b) Turn down only the main fader
-- c) Add reverb
-- d) Switch the track to stereo
+- b) Turn down only the main fader and record again
+- c) Add some reverb to the track and test again
+- d) Switch the track to stereo and test again
 
 **Correct answer:** a) Turn down the input gain and test again
 
@@ -4361,12 +4361,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** A recording clipped during the loudest chord. Can you fix it by turning the track down afterward?
 
-- a) No, the distortion is already recorded
-- b) Yes, lowering the fader removes it
-- c) Yes, exporting as WAV removes it
-- d) Yes, panning it center removes it
+- a) No, the distortion is already part of the recording
+- b) Yes, lowering the fader afterward removes it
+- c) Yes, exporting the mix as a WAV file removes it
+- d) Yes, panning the track to the center removes it
 
-**Correct answer:** a) No, the distortion is already recorded
+**Correct answer:** a) No, the distortion is already part of the recording
 
 **Why:** Once a signal clips, the distortion is part of the recording. Prevent it with input gain and headroom before you record.
 
@@ -4380,9 +4380,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** What is the simplest difference between mono and stereo audio?
 
 - a) Mono uses one channel; stereo uses two channels
-- b) Mono is quiet; stereo is loud
-- c) Mono is analog; stereo is digital
-- d) Mono uses XLR; stereo uses USB
+- b) Mono is always quieter; stereo is always louder
+- c) Mono is an analog format; stereo is digital only
+- d) Mono needs XLR cables; stereo needs USB cables
 
 **Correct answer:** a) Mono uses one channel; stereo uses two channels
 
@@ -4430,9 +4430,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** You connect a condenser microphone and the input meter shows nothing. Which setting is worth checking first?
 
 - a) 48V phantom power
-- b) The track’s pan
-- c) The channel EQ
-- d) The monitor mix
+- b) The track’s pan setting
+- c) The channel’s EQ settings
+- d) The headphone monitor mix
 
 **Correct answer:** a) 48V phantom power
 
@@ -4469,12 +4469,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** What is a basic job of an audio interface?
 
-- a) Connect music hardware — mics, instruments, speakers — to the computer
-- b) Automatically mix and master a song
-- c) Replace the need for a DAW
-- d) Power passive speakers
+- a) Connect mics, instruments, and speakers to a computer
+- b) Mix and master a song without any DAW settings
+- c) Replace the DAW by recording audio entirely on its own
+- d) Supply amplifier power for passive speakers
 
-**Correct answer:** a) Connect music hardware — mics, instruments, speakers — to the computer
+**Correct answer:** a) Connect mics, instruments, and speakers to a computer
 
 **Why:** An audio interface connects analog audio sources and outputs with the computer and commonly contains preamps and converters.
 
@@ -4491,12 +4491,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** What does the A/D converter in an audio interface do?
 
-- a) Turns the analog signal into digital audio the computer can record
-- b) Adds reverb to the signal
-- c) Supplies phantom power
-- d) Turns stereo into mono
+- a) Turns the analog signal into digital audio
+- b) Adds reverb to the signal before recording
+- c) Supplies 48V phantom power to the microphone
+- d) Folds a stereo signal down into mono
 
-**Correct answer:** a) Turns the analog signal into digital audio the computer can record
+**Correct answer:** a) Turns the analog signal into digital audio
 
 **Why:** A/D means analog-to-digital. The D/A converter does the reverse for your speakers or headphones.
 
@@ -4509,32 +4509,32 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** A recording call begins at 7:00 p.m. What best matches the course idea of being “on time”?
 
-- a) Be ready to work at 7:00
+- a) Be set up and ready to work at 7:00
 - b) Walk into the building at 7:00
 - c) Send a message at 7:05 saying you are parking
 - d) Arrive whenever the performer arrives
 
-**Correct answer:** a) Be ready to work at 7:00
+**Correct answer:** a) Be set up and ready to work at 7:00
 
 **Why:** For recording work, being on time means being ready to work at the scheduled time, not merely arriving at that moment.
 
 **Question.** A problem will make you late for a recording call. What best matches the course professionalism standard?
 
-- a) Communicate as early as possible
+- a) Tell the team as early as you possibly can
 - b) Wait until after the recording to mention it
 - c) Say nothing unless someone asks
 - d) Only tell another student after the start time
 
-**Correct answer:** a) Communicate as early as possible
+**Correct answer:** a) Tell the team as early as you possibly can
 
 **Why:** Reliability includes communicating early, before a scheduling problem becomes a larger problem.
 
 **Question.** Your group finishes a camera activity. What best matches “finish the job”?
 
 - a) Restore default settings and return the gear and batteries
-- b) Leave as soon as your clips are recorded
-- c) Leave the camera on so the next group is ready
-- d) Keep the SD card in your bag to check later
+- b) Leave as soon as your clips are recorded and checked on the camera
+- c) Leave the camera powered on and set up so the next group is ready
+- d) Keep the SD card in your bag so you can review the clips later
 
 **Correct answer:** a) Restore default settings and return the gear and batteries
 
@@ -4560,9 +4560,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** In our recording activities, what’s a healthy peak level to aim for?
 
 - a) Around −12 to −6 dBFS
-- b) Right at 0 dBFS
-- c) Around −40 dBFS
-- d) Just above 0 dBFS
+- b) Right at 0 dBFS, as loud as possible
+- c) Around −40 dBFS, to be safe
+- d) Just above 0 dBFS for extra punch
 
 **Correct answer:** a) Around −12 to −6 dBFS
 
@@ -4570,20 +4570,20 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** Your test recording peaks around −38 dBFS. What does that tell you?
 
-- a) It’s too quiet; raise the input gain
-- b) It’s just right
-- c) It’s clipping
-- d) The track needs to be stereo
+- a) Too quiet; raise the input gain
+- b) Just right for a healthy recording
+- c) Clipping; lower the input gain
+- d) Fine, as long as the track is stereo
 
-**Correct answer:** a) It’s too quiet; raise the input gain
+**Correct answer:** a) Too quiet; raise the input gain
 
 **Why:** −38 dBFS is far below the −12 to −6 target, so the recording will be noisy once it’s turned up. Raise the input gain and test again.
 
 **Question.** Why not record as loud as possible, just under 0 dBFS?
 
 - a) A louder moment in the performance could clip
-- b) Louder files take more disk space
-- c) It changes the sample rate
+- b) Louder files take up much more disk space
+- c) Recording near 0 dBFS changes the sample rate
 - d) Meters stop working near 0 dBFS
 
 **Correct answer:** a) A louder moment in the performance could clip
@@ -4642,12 +4642,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** What’s the difference between a ¼″ TS plug and a ¼″ TRS plug?
 
-- a) TS has two contacts (tip, sleeve); TRS has three (tip, ring, sleeve)
+- a) TS has tip and sleeve; TRS adds a ring contact
 - b) TS is for speakers only; TRS is for mics only
-- c) TS is digital; TRS is analog
-- d) There’s no difference
+- c) TS is a digital plug; TRS is an analog plug
+- d) TS and TRS are the same plug with two names
 
-**Correct answer:** a) TS has two contacts (tip, sleeve); TRS has three (tip, ring, sleeve)
+**Correct answer:** a) TS has tip and sleeve; TRS adds a ring contact
 
 **Why:** Count the black rings: TS has one, TRS has two. TS carries unbalanced signals like a guitar; TRS carries balanced line signals or stereo headphones.
 
@@ -4683,12 +4683,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** Your meters look fine. Why record a short test and listen back anyway?
 
-- a) Meters can’t reveal problems like distortion, noise, or the wrong mic
-- b) Meters are always inaccurate
-- c) A test raises the sample rate
-- d) The DAW won’t record without one
+- a) Meters show level only, not distortion, noise, or a wrong mic
+- b) Meters are inaccurate, so they can never be trusted at all
+- c) A test take raises the project’s sample rate for you
+- d) The DAW refuses to record until a test take exists
 
-**Correct answer:** a) Meters can’t reveal problems like distortion, noise, or the wrong mic
+**Correct answer:** a) Meters show level only, not distortion, noise, or a wrong mic
 
 **Why:** Meters only show level. Listening back is how you catch distortion, noise, a dead channel, or the wrong mic before the real take.
 
@@ -4712,12 +4712,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** What’s the difference between a DAW project and a deliverable?
 
-- a) Project: your editable session. Deliverable: the finished export.
-- b) They’re two names for the same file.
-- c) Project: the finished export. Deliverable: your editable session.
-- d) Project: only the raw WAVs. Deliverable: the DAW file.
+- a) Project: the editable session. Deliverable: the finished export
+- b) A project is the audio only; a deliverable is the video only
+- c) Project: the finished export. Deliverable: your editable session
+- d) Project: only the raw WAVs. Deliverable: the DAW session file
 
-**Correct answer:** a) Project: your editable session. Deliverable: the finished export.
+**Correct answer:** a) Project: the editable session. Deliverable: the finished export
 
 **Why:** The project keeps everything editable. The deliverable is the finished file someone else receives, like a WAV. Keep both.
 
@@ -4735,9 +4735,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** After exporting your mix, why keep the project too?
 
 - a) So you can reopen it and make changes later
-- b) The export won’t play without it
-- c) It makes the export sound better
-- d) Exports expire after a week
+- b) The export won’t play unless the project is still saved
+- c) Exported files lose quality unless the project is kept
+- d) Keeping it makes the export sound better over time
 
 **Correct answer:** a) So you can reopen it and make changes later
 
@@ -4753,9 +4753,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** What does Solo do on a DAW track?
 
 - a) Plays only that track (and any other soloed tracks)
-- b) Silences that track
-- c) Records onto that track
-- d) Pans it to the center
+- b) Silences that track so it stays out of the mix
+- c) Arms that track so it will record new audio
+- d) Centers that track in the left-right stereo field
 
 **Correct answer:** a) Plays only that track (and any other soloed tracks)
 
@@ -4766,7 +4766,7 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 - a) Export (bounce/render) the mix
 - b) Save the project
 - c) Record-arm the master track
-- d) Solo every track
+- d) Solo every track and press play
 
 **Correct answer:** a) Export (bounce/render) the mix
 
@@ -4792,9 +4792,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** Aperture/iris is primarily a control related to what?
 
 - a) How much light enters through the lens
-- b) Audio input gain
-- c) Monitor mix level
-- d) Dante routing
+- b) The color temperature the camera expects
+- c) How many frames are recorded per second
+- d) How far away the lens is focused
 
 **Correct answer:** a) How much light enters through the lens
 
@@ -4804,8 +4804,8 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 - a) Less light gets in, because the opening is smaller
 - b) More light gets in, because the opening is bigger
-- c) Only the colors change
-- d) Only the frame rate changes
+- c) Less light gets in, because the shutter stays open for less time
+- d) Same brightness: only shutter speed changes how much light
 
 **Correct answer:** a) Less light gets in, because the opening is smaller
 
@@ -4852,12 +4852,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** Shutter speed is part of which general camera task?
 
-- a) Controlling exposure and motion rendering (a.k.a. motion blur)
-- b) Setting audio phantom power (a.k.a. 48V)
-- c) Choosing a monitor bus
-- d) Selecting an XLR cable or 1/4" TRS cable
+- a) Controlling exposure and how motion is rendered (blur)
+- b) Setting the color temperature and tint of the picture
+- c) Choosing the lens focal length and zoom framing
+- d) Matching the frame rate to the audio sample rate
 
-**Correct answer:** a) Controlling exposure and motion rendering (a.k.a. motion blur)
+**Correct answer:** a) Controlling exposure and how motion is rendered (blur)
 
 **Why:** Shutter speed affects exposure and also changes how motion is rendered.
 
@@ -4875,9 +4875,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** You change the shutter from 1/60 to 1/250. What happens to the image?
 
 - a) It gets darker, and motion looks sharper and choppier
-- b) It gets brighter, with more motion blur
-- c) The colors get warmer
-- d) The focus gets softer
+- b) It gets brighter, and motion looks smoother and blurrier
+- c) The colors shift warmer, and the brightness is unchanged
+- d) The focus gets softer, since less light reaches the lens
 
 **Correct answer:** a) It gets darker, and motion looks sharper and choppier
 
@@ -4896,23 +4896,23 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** Which is the faster shutter speed, 1/60 or 1/250?
 
-- a) 1/60
-- b) They are the same
-- c) 1/250
-- d) It depends on the lens
+- a) 1/60: the longer exposure
+- b) Both are equally fast: only frame rate sets the speed
+- c) 1/250: the shorter exposure
+- d) It depends on the lens focal length, not the shutter
 
-**Correct answer:** c) 1/250
+**Correct answer:** c) 1/250: the shorter exposure
 
 **Why:** 1/250 of a second is a shorter exposure than 1/60. Faster means less light and less motion blur.
 
 **Question.** Compared with 1/60, a much faster shutter like 1/250 gives…
 
-- a) A brighter image with more blur
-- b) A cooler color cast
-- c) More depth of field
-- d) A darker image with each moment looking crisper
+- a) A brighter image with more motion blur
+- b) A cooler color cast across the whole shot
+- c) More depth of field, so more is in focus
+- d) A darker image, with each moment crisper
 
-**Correct answer:** d) A darker image with each moment looking crisper
+**Correct answer:** d) A darker image, with each moment crisper
 
 **Why:** A shorter exposure lets in less light and freezes motion more. You’d use it when you want crisp action and have light to spare.
 
@@ -4925,9 +4925,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** What is the usual tradeoff when you raise a camera’s gain/ISO?
 
 - a) The image gets brighter but noisier (grainier)
-- b) The image gets darker but sharper
-- c) The audio gets louder
-- d) The colors get warmer
+- b) The image gets darker but cleaner, with less grain
+- c) The image gets brighter but has less depth of field
+- d) The colors get warmer and the shutter gets slower
 
 **Correct answer:** a) The image gets brighter but noisier (grainier)
 
@@ -4946,12 +4946,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** You go from ISO 400 to ISO 1600. How many stops brighter is that?
 
-- a) Two stops
-- b) One stop
-- c) Four stops
-- d) It isn’t brighter, only noisier
+- a) Two stops brighter
+- b) One stop brighter
+- c) Four stops brighter
+- d) No brighter, only noisier
 
-**Correct answer:** a) Two stops
+**Correct answer:** a) Two stops brighter
 
 **Why:** Each doubling of ISO is one stop: 400 to 800 is one, and 800 to 1600 is two.
 
@@ -4968,12 +4968,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** What is the cost of raising ISO or gain to brighten a dark shot?
 
-- a) Less depth of field
-- b) More motion blur
-- c) More visible noise, especially in the dark parts of the picture
-- d) A warmer color cast
+- a) Less depth of field, so less of the scene is sharp
+- b) More motion blur whenever anything moves quickly
+- c) More visible noise, especially in the dark parts
+- d) A warmer color cast that needs a new white balance
 
-**Correct answer:** c) More visible noise, especially in the dark parts of the picture
+**Correct answer:** c) More visible noise, especially in the dark parts
 
 **Why:** Gain brightens the picture electronically, and that brings up noise too.
 
@@ -4996,12 +4996,12 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** A shot looks unnaturally blue or orange under the room lighting. Which setting is most directly related?
 
-- a) White balance / Kelvin
-- b) Audio input gain
-- c) Main L/R fader
-- d) Track arming
+- a) White balance (Kelvin setting)
+- b) Aperture / f-number setting
+- c) Shutter speed and frame rate
+- d) Focus distance on the lens
 
-**Correct answer:** a) White balance / Kelvin
+**Correct answer:** a) White balance (Kelvin setting)
 
 **Why:** White balance controls how the camera interprets color under the current lighting.
 
@@ -5025,9 +5025,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** What is the simplest purpose of focus?
 
 - a) Make the intended subject appear sharp
-- b) Increase microphone level
-- c) Route outputs to a bus
-- d) Avoid audio clipping
+- b) Brighten the picture in a darker room
+- c) Keep the colors looking natural
+- d) Let more of the scene fit in the frame
 
 **Correct answer:** a) Make the intended subject appear sharp
 
@@ -5036,9 +5036,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** Why might you switch to manual focus for a fixed recital shot?
 
 - a) Autofocus can hunt or jump to the wrong subject
-- b) Manual focus makes the image brighter
-- c) Autofocus only works outdoors
-- d) Manual focus improves the audio
+- b) Manual focus lets in more light than autofocus
+- c) Autofocus only works well outdoors in daylight
+- d) Manual focus records cleaner audio on the camera
 
 **Correct answer:** a) Autofocus can hunt or jump to the wrong subject
 
@@ -5066,21 +5066,21 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** Why shoot a recital in manual exposure?
 
-- a) So the brightness doesn’t shift on its own during the performance
-- b) Manual exposure is required to record audio
-- c) It makes the files smaller
-- d) Autofocus only works in manual exposure
+- a) So brightness stays put as lights and movement change
+- b) Manual exposure is the only mode that records audio with the video
+- c) It makes the files smaller by locking the shutter and gain
+- d) Autofocus only works when the exposure is set to manual
 
-**Correct answer:** a) So the brightness doesn’t shift on its own during the performance
+**Correct answer:** a) So brightness stays put as lights and movement change
 
 **Why:** In auto, the camera keeps re-guessing brightness as lights and movement change. Manual keeps it where you set it.
 
 **Question.** The shot is too dark, and you don’t want more noise or more motion blur. What should you change?
 
 - a) Open the aperture (lower f-number)
-- b) Raise the gain/ISO
-- c) Use a slower shutter speed
-- d) Change the white balance
+- b) Raise the gain/ISO until it’s bright enough
+- c) Use a slower shutter speed, such as 1/30
+- d) Change the white balance to a lower Kelvin
 
 **Correct answer:** a) Open the aperture (lower f-number)
 
@@ -5088,10 +5088,10 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** You go from F4.0 at 1/60 to F5.6 at 1/30. What happens to the overall brightness?
 
-- a) It gets two stops darker
+- a) Two stops darker, because both changes close down the exposure
 - b) About the same: you lost one stop and gained one back
-- c) It gets two stops brighter
-- d) There is no way to tell
+- c) Two stops brighter, because both changes add light to the shot
+- d) One stop darker, because only the aperture change matters
 
 **Correct answer:** b) About the same: you lost one stop and gained one back
 
@@ -5100,9 +5100,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** You compare F4.0 at 1/60 with F5.6 at 1/30. Both are about equally bright. What else is different?
 
 - a) The second has less depth of field and less motion blur
-- b) The second has a different color cast
+- b) The second has the same depth of field but more noise
 - c) The second has more depth of field and more motion blur
-- d) Nothing else is different
+- d) Nothing else: equal brightness means an identical picture
 
 **Correct answer:** c) The second has more depth of field and more motion blur
 
@@ -5110,9 +5110,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** The hall is bright and the picture is overexposed. You want to keep the same motion blur and the same noise. Which control do you change?
 
-- a) Slow the shutter down
-- b) Raise the ISO or gain
-- c) Change the white balance
+- a) Slow the shutter speed from 1/60 to 1/30
+- b) Raise the ISO or gain to a higher value
+- c) Switch white balance to a cooler Kelvin
 - d) Close the iris (a higher f-number)
 
 **Correct answer:** d) Close the iris (a higher f-number)
@@ -5121,23 +5121,23 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 
 **Question.** Which exposure control changes both brightness and depth of field?
 
-- a) Aperture / iris
-- b) Shutter speed
-- c) ISO / gain
-- d) White balance
+- a) The aperture (iris)
+- b) The shutter speed
+- c) The ISO or gain setting
+- d) The white balance
 
-**Correct answer:** a) Aperture / iris
+**Correct answer:** a) The aperture (iris)
 
 **Why:** Aperture affects brightness and depth of field. Shutter speed affects brightness and motion blur. ISO or gain affects brightness and noise.
 
 **Question.** The hall is dark and the iris is already wide open. Which fixes are left, and what does each cost?
 
-- a) Closing the iris, which costs nothing
-- b) A slower shutter (more motion blur) or more gain/ISO (more noise)
-- c) Changing white balance, which costs focus
-- d) A faster shutter, which costs noise
+- a) Closing the iris further, which brightens with no downside
+- b) A slower shutter (more blur) or more gain/ISO (more noise)
+- c) Changing the white balance, which brightens at no cost
+- d) A faster shutter, which brightens but adds motion blur
 
-**Correct answer:** b) A slower shutter (more motion blur) or more gain/ISO (more noise)
+**Correct answer:** b) A slower shutter (more blur) or more gain/ISO (more noise)
 
 **Why:** Once the iris is wide open, brightness has to come from the shutter or from gain. Each one trades something away.
 
@@ -5151,9 +5151,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** What does frame rate measure?
 
 - a) How many frames are recorded each second
-- b) How bright each frame is
-- c) How many pixels are in each frame
-- d) How long the battery lasts
+- b) How long each frame is exposed to light
+- c) How bright each frame is after exposure
+- d) How many pixels wide and tall each frame is
 
 **Correct answer:** a) How many frames are recorded each second
 
@@ -5179,9 +5179,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** What does framing refer to?
 
 - a) What’s in the shot and where it sits
-- b) The camera’s frame rate
-- c) The tripod’s maximum height
-- d) The video file format
+- b) How many frames the camera records each second
+- c) How high the tripod can be raised
+- d) Which file format the camera records
 
 **Correct answer:** a) What’s in the shot and where it sits
 
@@ -5196,9 +5196,9 @@ Taught in Lecture 1: First Class: Professionalism, Core Skill Areas, Audio and V
 **Question.** Copying the finished recital files to the archive belongs to which core skill area?
 
 - a) Data management & archiving
-- b) Post production
-- c) Basic live sound
-- d) Video recording
+- b) Post production & editing
+- c) Basic live sound & FOH
+- d) Video recording & cameras
 
 **Correct answer:** a) Data management & archiving
 
@@ -5224,34 +5224,34 @@ Taught in Lecture 2: Review and Live Sound Basics.
 
 **Question.** Who is the monitor mix primarily for?
 
-- a) Performers
-- b) The audience
-- c) Only the recording engineer
-- d) The camera
+- a) The performers on stage
+- b) The recording engineer only
+- c) The audience in the seats
+- d) The camera operators in the booth
 
-**Correct answer:** a) Performers
+**Correct answer:** a) The performers on stage
 
 **Why:** Monitors help performers hear themselves. Their mix can be different from the audience’s Main L/R mix.
 
 **Question.** Why might a monitor mix be different from the mains?
 
-- a) Performers may need different things emphasized than the audience does
-- b) Monitors can only play mono
-- c) Mains never contain vocals
-- d) Monitors cannot use a mixer
+- a) Performers may need different things emphasized than the audience
+- b) Monitors can only play a mono signal, never a stereo one
+- c) The mains never carry vocals, only the instruments
+- d) Monitor speakers can’t be fed from the same mixer as the mains
 
-**Correct answer:** a) Performers may need different things emphasized than the audience does
+**Correct answer:** a) Performers may need different things emphasized than the audience
 
 **Why:** Performers often need a custom balance so they can hear what helps them perform, while mains are mixed for the audience.
 
 **Question.** A singer asks for more of their own voice on stage without making it louder for the audience. What should you adjust?
 
-- a) Their monitor mix
-- b) Only Main L/R
-- c) Camera aperture
-- d) DAW export format
+- a) Raise their send level in their monitor mix
+- b) Raise the house graphic EQ near their voice
+- c) Raise their fader in the Main L/R mix
+- d) Turn up their mic’s input gain at the preamp
 
-**Correct answer:** a) Their monitor mix
+**Correct answer:** a) Raise their send level in their monitor mix
 
 **Why:** The monitor mix is for the performer and can be adjusted independently from the audience mix.
 
@@ -5274,23 +5274,23 @@ Taught in Lecture 2: Review and Live Sound Basics.
 
 **Question.** What is the basic difference between an active speaker and a passive speaker?
 
-- a) An active speaker has amplification built in; a passive speaker needs an external amplifier
-- b) Active speakers use XLR; passive speakers use USB
-- c) Active speakers are always monitors
-- d) Passive speakers cannot play music
+- a) An active speaker has a built-in amplifier; a passive one needs an external amp
+- b) Active speakers connect with speakON; passive speakers connect with XLR from the mixer
+- c) Active speakers take line-level signal; passive speakers take only mic-level signal
+- d) Active speakers are for stage monitors only; passive speakers are for the main PA only
 
-**Correct answer:** a) An active speaker has amplification built in; a passive speaker needs an external amplifier
+**Correct answer:** a) An active speaker has a built-in amplifier; a passive one needs an external amp
 
 **Why:** Active/powered speakers contain an amplifier. Passive speakers need an external power amplifier.
 
 **Question.** You’re setting up a passive speaker. What does it need between the mixer and the speaker?
 
-- a) A power amplifier
-- b) A DI box
-- c) 48V phantom power
-- d) A USB audio interface
+- a) A power amplifier that boosts the line signal to speaker level
+- b) A USB audio interface between the mixer and the speaker
+- c) 48V phantom power sent down the cable from the mixer
+- d) A DI box to convert the line output to speaker level
 
-**Correct answer:** a) A power amplifier
+**Correct answer:** a) A power amplifier that boosts the line signal to speaker level
 
 **Why:** A passive speaker has no amplifier inside, so the mixer’s output has to go through a power amplifier first.
 
@@ -5303,9 +5303,9 @@ Taught in Lecture 2: Review and Live Sound Basics.
 **Question.** What is the safe basic power rule for speakers?
 
 - a) Speakers ON last and OFF first
-- b) Speakers ON first and OFF last
-- c) Speakers must stay on all day
-- d) Power order never matters
+- b) Order matters only for passive speakers
+- c) Speakers ON and OFF at the same moment as the mixer
+- d) Speakers ON first and OFF last
 
 **Correct answer:** a) Speakers ON last and OFF first
 
@@ -5313,12 +5313,12 @@ Taught in Lecture 2: Review and Live Sound Basics.
 
 **Question.** You are shutting down a live sound system. Which should happen first?
 
-- a) Turn off the speakers/amplifiers
-- b) Turn off every microphone before anything else
-- c) Open Dante Controller
-- d) Raise the master fader
+- a) Turn off the speakers and amplifiers
+- b) Shut down the mixing console first
+- c) Mute and unplug every microphone first
+- d) Raise the master fader to check levels
 
-**Correct answer:** a) Turn off the speakers/amplifiers
+**Correct answer:** a) Turn off the speakers and amplifiers
 
 **Why:** Speakers and amplifiers should be turned off first during shutdown to reduce the chance of loud pops.
 
@@ -5341,21 +5341,21 @@ Taught in Lecture 2: Review and Live Sound Basics.
 
 **Question.** What is feedback in a live sound system?
 
-- a) Sound from a speaker re-enters a microphone and loops through the system
-- b) A DAW exports a WAV file
-- c) A passive speaker receives amplifier power
-- d) A camera changes exposure automatically
+- a) Amplified sound re-enters a mic and loops through the system
+- b) A mic overloads its preamp and the signal distorts
+- c) Two mixer channels carrying one source cancel each other
+- d) A mic’s signal is delayed so it reaches the speakers late
 
-**Correct answer:** a) Sound from a speaker re-enters a microphone and loops through the system
+**Correct answer:** a) Amplified sound re-enters a mic and loops through the system
 
 **Why:** Feedback occurs when amplified sound returns to a microphone and is amplified again in a loop.
 
 **Question.** A vocal mic starts to squeal whenever the singer walks in front of the main speakers. What’s the best first fix?
 
 - a) Keep the mic behind the speakers and pointed away from them
-- b) Turn up the mic’s input gain
-- c) Turn on 48V phantom power
-- d) Switch the channel to stereo
+- b) Aim the speakers at the singer so the mic hears the full mix
+- c) Turn on 48V phantom power to steady the mic capsule
+- d) Turn up the mic’s input gain so the singer can be heard
 
 **Correct answer:** a) Keep the mic behind the speakers and pointed away from them
 
@@ -5363,12 +5363,12 @@ Taught in Lecture 2: Review and Live Sound Basics.
 
 **Question.** Which change is most likely to reduce feedback?
 
-- a) Lower that mic’s level
-- b) Point the mic toward the speaker
-- c) Turn up the monitors
-- d) Turn on phantom power
+- a) Lower that mic’s level in the mix
+- b) Point the mic toward the nearest speaker
+- c) Turn up the monitors that are near it
+- d) Turn on 48V phantom power for that mic
 
-**Correct answer:** a) Lower that mic’s level
+**Correct answer:** a) Lower that mic’s level in the mix
 
 **Why:** Feedback is a loop. Lowering the level, or moving the mic away from the speakers, breaks it.
 
@@ -5393,9 +5393,9 @@ Taught in Lecture 2: Review and Live Sound Basics.
 **Question.** What does a DI box do?
 
 - a) Converts an instrument or line signal into a balanced mic-level signal
-- b) Amplifies passive speakers
-- c) Records audio to an SD card
-- d) Removes feedback
+- b) Amplifies a line-level signal enough to drive passive speakers
+- c) Records the stage inputs to an SD card as a backup
+- d) Detects feedback and removes it before it reaches the mains
 
 **Correct answer:** a) Converts an instrument or line signal into a balanced mic-level signal
 
@@ -5422,9 +5422,9 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Which gig folder name follows the convention?
 
-- a) Wind Symphony 10-6
-- b) 10062026 WS
-- c) WS gig
+- a) Wind Symphony 10-6-26
+- b) 10062026 Wind Symphony
+- c) 261006 WS concert
 - d) 261006 Wind Symphony
 
 **Correct answer:** d) 261006 Wind Symphony
@@ -5434,9 +5434,9 @@ Taught in Lecture 3: Data Management + Dante.
 **Question.** Inside a gig folder, where do the files copied from the capture media go?
 
 - a) In the “r” folder, in a folder named From plus the card name
-- b) In the “s” folder
-- c) Directly on the desktop
-- d) In the “e” folder
+- b) In the “s” folder, next to the synced and edited project files
+- c) Directly on the desktop, then moved once the copy is checked
+- d) In the “e” folder, next to the exports for the client
 
 **Correct answer:** a) In the “r” folder, in a folder named From plus the card name
 
@@ -5454,10 +5454,10 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** What do the r, e, and s subfolders in a gig folder stand for?
 
-- a) Record, export, and send
+- a) Record, export, and send to the client
 - b) Raw, edit, and saved final deliverables
-- c) Real, extra, and spare
-- d) Room, engineer, and show
+- c) Recorded, edited, and synced files
+- d) Room mics, ensemble, and stereo mix
 
 **Correct answer:** b) Raw, edit, and saved final deliverables
 
@@ -5476,21 +5476,21 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Which statement about r, e, and s is correct?
 
-- a) They are three backup copies of each gig
-- b) They are the three drives used at a gig
-- c) They stand for three different cameras
-- d) They are stages and file types, not three backup copies of the same folder
+- a) They are three backup copies kept in case one drive fails
+- b) They are the three drives the cards get copied onto
+- c) They label the three cameras used at a typical gig
+- d) They are stages and file types, not backup copies
 
-**Correct answer:** d) They are stages and file types, not three backup copies of the same folder
+**Correct answer:** d) They are stages and file types, not backup copies
 
 **Why:** The r/e/s folders describe stages and file types. A matching safe copy of the whole gig folder lives on the Backups drive.
 
 **Question.** What is the optional “a” subfolder for?
 
 - a) Special archive or keep files
-- b) The audio recordings only
-- c) Anything you plan to delete
-- d) A third backup
+- b) A third backup copy of the folder
+- c) Anything you plan to delete later
+- d) Only the audio recordings
 
 **Correct answer:** a) Special archive or keep files
 
@@ -5508,10 +5508,10 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** You have a card full of recordings from a gig. Where should a beginner copy everything?
 
-- a) To the Post drive only
+- a) To the Post drive only, since it’s the working copy
 - b) To both the Post drive and the Backups drive
-- c) To the Backups drive only
-- d) To a personal laptop only
+- c) To the Backups drive only, since it’s the safe copy
+- d) To a personal laptop and the Post drive
 
 **Correct answer:** b) To both the Post drive and the Backups drive
 
@@ -5519,10 +5519,10 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Why copy to two drives?
 
-- a) Two drives copy twice as fast
-- b) The card needs to be wiped
+- a) Two drives together copy files about twice as fast as one
+- b) Gig folders are too large for any single drive to hold
 - c) A hard drive can fail at any time, so one copy is not enough
-- d) A single drive can’t hold a gig folder
+- d) The Backups drive is only used for editing in Final Cut
 
 **Correct answer:** c) A hard drive can fail at any time, so one copy is not enough
 
@@ -5541,21 +5541,21 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** A card is named Mus128_1842. What does the “128” mean?
 
-- a) The card’s capacity, in GB
-- b) The year it was bought
-- c) The number of files on it
-- d) The drive it belongs to
+- a) The card’s storage capacity, in GB
+- b) The number of files stored on it
+- c) The number of the drive it belongs to
+- d) The year the card was purchased
 
-**Correct answer:** a) The card’s capacity, in GB
+**Correct answer:** a) The card’s storage capacity, in GB
 
 **Why:** In Mus128_####, 128 is the card capacity and #### is the unique ID that matches the Data Volumes spreadsheet.
 
 **Question.** A gig has several cards. How is each one copied into the gig folder?
 
-- a) All mixed together into one folder
+- a) All files from every card merged together into the r folder
 - b) Into its own “From [card name]” folder inside r, on both drives
-- c) Only the biggest card is copied
-- d) Into the e folder on the Post drive only
+- c) Each card gets its own folder inside e on the Post drive
+- d) Into an s folder named for the card, on the Backups drive only
 
 **Correct answer:** b) Into its own “From [card name]” folder inside r, on both drives
 
@@ -5572,10 +5572,10 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** When is it okay to delete files from the original card?
 
-- a) As soon as the copy finishes on one drive
-- b) Whenever the card is nearly full
+- a) As soon as the copy to the Post drive finishes without errors
+- b) When the card is nearly full and you need room for the next gig
 - c) Only when you can prove it exists safely in all three places
-- d) Whenever a classmate says it’s fine
+- d) When a classmate or the hall manager says it looks fine
 
 **Correct answer:** c) Only when you can prove it exists safely in all three places
 
@@ -5583,12 +5583,12 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Which three things make up the “Triple Triple Check”?
 
-- a) The file name, the color, and the date
-- b) The card brand, the drive brand, and the cable
-- c) The size in pages, the length in minutes, and the volume
-- d) The approximate GB, the last 3 digits of the exact bytes, and the locations all match
+- a) File names, creation dates, and thumbnails all match between copies
+- b) Card brand, drive brand, and cable type all match the gig sheet
+- c) Page count, running time, and loudness all match the original
+- d) Approximate GB, last 3 digits of the exact bytes, and locations all match
 
-**Correct answer:** d) The approximate GB, the last 3 digits of the exact bytes, and the locations all match
+**Correct answer:** d) Approximate GB, last 3 digits of the exact bytes, and locations all match
 
 **Why:** Check the approximate GB matches, the last 3 digits of the exact bytes match, and the files are in the expected source plus the two drives.
 
@@ -5605,12 +5605,12 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** The checks all pass. What’s the next step to free the card?
 
-- a) Pull the card out immediately
-- b) Move the files to the Trash, empty the Trash, and confirm the free space
-- c) Rename the card
-- d) Copy the files a third time
+- a) Pull the card out right away, since the copies are already done
+- b) Move the files to the Trash, empty it, and confirm the free space
+- c) Rename the card so everyone knows its files have been copied
+- d) Copy the files a third time to another drive, just to be sure
 
-**Correct answer:** b) Move the files to the Trash, empty the Trash, and confirm the free space
+**Correct answer:** b) Move the files to the Trash, empty it, and confirm the free space
 
 **Why:** Trash then Empty Trash, then confirm free space. Delete only when you can prove the source exists safely in all three places.
 
@@ -5623,10 +5623,10 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** You moved files to the Trash on a card. Are they deleted?
 
-- a) Yes, the space is free right away
-- b) Yes, but only on the card
+- a) Yes: the space is freed as soon as they’re in the Trash
+- b) Yes, but only on the card; the drives keep their copies
 - c) No: trashed is not deleted until the Trash is emptied
-- d) No, they are on the Backups drive
+- d) No: they were moved to the Backups drive when trashed
 
 **Correct answer:** c) No: trashed is not deleted until the Trash is emptied
 
@@ -5665,34 +5665,34 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** What does “AoIP” stand for?
 
-- a) Audio on Input Panel
-- b) Audio over IP
-- c) Analog output in parallel
-- d) Amplifier over IP
+- a) Amplifier over IP, powering speakers by network
+- b) Audio over IP, meaning audio on a network
+- c) Audio on Input Panel, a mixer routing layout
+- d) Analog output in parallel, a snake wiring type
 
-**Correct answer:** b) Audio over IP
+**Correct answer:** b) Audio over IP, meaning audio on a network
 
 **Why:** Dante is audio over IP: multichannel digital audio over a network.
 
 **Question.** What can a single Ethernet cable do on a Dante network?
 
-- a) Carry only one stereo pair
-- b) Carry video only
-- c) Carry many channels of audio, replacing a thick analog snake
-- d) Carry audio but never at full quality
+- a) Carry many audio channels, but only in one direction
+- b) Carry many audio channels, but only at reduced quality
+- c) Carry many audio channels, replacing a thick analog snake
+- d) Carry only one stereo pair, like a single cable run
 
-**Correct answer:** c) Carry many channels of audio, replacing a thick analog snake
+**Correct answer:** c) Carry many audio channels, replacing a thick analog snake
 
 **Why:** Instead of a thick analog snake with oodles of cables, there is one Ethernet cable.
 
 **Question.** Which statement about Dante Virtual Soundcard (DVS) is true?
 
-- a) It’s a free cable
-- b) It routes channels between devices
-- c) It only works with one DAW
-- d) It’s licensed software that makes your computer appear as an audio interface in a DAW’s I/O
+- a) It’s a special cable that carries Dante audio for free
+- b) It routes channels between devices, like Dante Controller
+- c) It only works with one DAW, so Logic users need another app
+- d) It’s licensed software that makes the computer a Dante audio interface
 
-**Correct answer:** d) It’s licensed software that makes your computer appear as an audio interface in a DAW’s I/O
+**Correct answer:** d) It’s licensed software that makes the computer a Dante audio interface
 
 **Why:** Any DAW (Logic, Ableton, Reaper) can use DVS if it’s installed. Choose the correct audio I/O in the DAW.
 
@@ -5709,12 +5709,12 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Dante Controller “does not make sound.” What does it do?
 
-- a) It plays audio over the network
-- b) It creates the subscription between transmit and receive channels, like a virtual patch bay across the network
-- c) It records the network
-- d) It amplifies the signal
+- a) It plays the network audio through the computer’s speakers
+- b) It creates subscriptions between transmit and receive channels
+- c) It records every channel on the network to the computer
+- d) It amplifies the network signal so it reaches the far end
 
-**Correct answer:** b) It creates the subscription between transmit and receive channels, like a virtual patch bay across the network
+**Correct answer:** b) It creates subscriptions between transmit and receive channels
 
 **Why:** It is the routing tool: it decides where network audio goes. The sound itself comes from the DAW through DVS.
 
@@ -5728,10 +5728,10 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Where do you choose which audio interface a DAW uses?
 
-- a) In Dante Controller
-- b) In the Dante routing matrix only
+- a) In the Dante routing matrix
+- b) In Dante Controller’s device list
 - c) In the DAW’s audio I/O settings
-- d) On the Ethernet switch
+- d) In the Ethernet switch’s port settings
 
 **Correct answer:** c) In the DAW’s audio I/O settings
 
@@ -5739,45 +5739,45 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Which tool chooses which transmit channel feeds which receive channel on the network?
 
-- a) The DAW’s I/O settings
-- b) The audio interface
-- c) The headphone output
-- d) Dante Controller
+- a) Audio MIDI Setup’s Multi-Output Device
+- b) The DAW’s audio I/O settings
+- c) The Ethernet switch’s port settings
+- d) Dante Controller’s routing matrix
 
-**Correct answer:** d) Dante Controller
+**Correct answer:** d) Dante Controller’s routing matrix
 
 **Why:** Dante Controller creates the subscriptions. It does not choose the DAW’s device.
 
 **Question.** To send audio from a DAW out over Dante, what should the DAW’s output device be set to?
 
-- a) Dante Virtual Soundcard
-- b) Built-in Output
-- c) Headphones
-- d) Whatever the other computer is using
+- a) Dante Virtual Soundcard (DVS)
+- b) Dante Controller, the routing app
+- c) The Mac’s Built-in Output
+- d) The same device the receiving computer uses
 
-**Correct answer:** a) Dante Virtual Soundcard
+**Correct answer:** a) Dante Virtual Soundcard (DVS)
 
 **Why:** The transmitting DAW’s output has to go to DVS, or nothing reaches the network.
 
 **Question.** On the receiving computer, how do you hear and record the incoming Dante audio?
 
-- a) Just turn up the headphones
-- b) Set the DAW’s input to Dante Virtual Soundcard, make a track with input Dante 1–2, and turn on input monitoring
-- c) Set the output to Dante Virtual Soundcard
-- d) Nothing is needed once routing is green
+- a) Just turn up the headphones; Dante audio plays on its own
+- b) Set the DAW input to DVS, make a Dante 1–2 track, and monitor it
+- c) Set the DAW’s output to DVS, so the audio comes back to you
+- d) Nothing: once the routing is green, the audio records itself
 
-**Correct answer:** b) Set the DAW’s input to Dante Virtual Soundcard, make a track with input Dante 1–2, and turn on input monitoring
+**Correct answer:** b) Set the DAW input to DVS, make a Dante 1–2 track, and monitor it
 
 **Why:** The receiving track needs its input set to the right Dante channels, and input monitoring on so you can hear it.
 
 **Question.** Dante Controller shows green routing, but a classmate hears nothing. What’s the most likely next thing to check?
 
-- a) Restart the computer
-- b) Buy new headphones
-- c) Whether their DAW’s input device is actually set to Dante Virtual Soundcard
-- d) Reinstall Dante Controller
+- a) Restart their computer and try the routing again
+- b) Swap in new headphones, since theirs are probably broken
+- c) Whether their DAW’s input device is set to DVS
+- d) Reinstall Dante Controller and redo every route
 
-**Correct answer:** c) Whether their DAW’s input device is actually set to Dante Virtual Soundcard
+**Correct answer:** c) Whether their DAW’s input device is set to DVS
 
 **Why:** Green routing means the network connection exists. The DAW still has to be listening to DVS.
 
@@ -5791,9 +5791,9 @@ Taught in Lecture 3: Data Management + Dante.
 **Question.** In the DAW to X32 example, what connects the DAW DVS transmit channels to the X32’s receive channels?
 
 - a) A subscription made in Dante Controller
-- b) The DAW’s I/O settings
-- c) A new XLR snake
-- d) The X32’s main fader
+- b) An XLR cable from the DAW interface to the X32
+- c) The X32’s main fader and bus assignments
+- d) The DAW’s I/O settings on each computer
 
 **Correct answer:** a) A subscription made in Dante Controller
 
@@ -5801,10 +5801,10 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Multitrack DAW outputs 1–8 are sent over Dante to an X32 with a correctly configured Dante expansion card installed. What does each output end up as?
 
-- a) One mono mix on channel 1
+- a) One mono mix summed onto channel 1 of the X32
 - b) Its own channel on the X32, on its own fader
-- c) A Dante Controller preset
-- d) A passive speaker output
+- c) A Dante Controller preset stored on the X32
+- d) Its own X32 channel, but all eight share one fader
 
 **Correct answer:** b) Its own channel on the X32, on its own fader
 
@@ -5812,10 +5812,10 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Which is the correct signal path for sending DAW audio to another computer over Dante?
 
-- a) DAW, then the network, then the other computer’s speakers directly
-- b) DVS, then the DAW, then Dante Controller, then the network
+- a) DAW, then Dante Controller, then the network, then the other DAW, then its output
+- b) DVS, then the DAW, then Dante Controller, then the network, then the other DVS
 - c) DAW, then DVS, then the network, then DVS, then the other DAW, then its output
-- d) Network, then DAW, then DVS, then Dante Controller
+- d) DAW, then the network, then the other computer’s speakers, bypassing its DVS
 
 **Correct answer:** c) DAW, then DVS, then the network, then DVS, then the other DAW, then its output
 
@@ -5833,8 +5833,8 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 - a) DC (direct current)
 - b) AC (alternating current)
-- c) Phantom power
-- d) Battery power
+- c) Phantom power (48V DC)
+- d) Battery power (9V DC)
 
 **Correct answer:** b) AC (alternating current)
 
@@ -5842,34 +5842,34 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** Which kind of power does a battery provide?
 
-- a) AC (alternating current)
-- b) Both AC and DC
-- c) DC (direct current)
-- d) Neither
+- a) Both AC and DC, depending on the device
+- b) Neither; a battery only stores charge
+- c) DC (direct current), steady in one direction
+- d) AC (alternating current), reversing direction
 
-**Correct answer:** c) DC (direct current)
+**Correct answer:** c) DC (direct current), steady in one direction
 
 **Why:** Batteries provide DC, and many pieces of audio equipment run on DC.
 
 **Question.** What does the power adapter for a piece of audio gear often do?
 
-- a) Converts DC from the wall into AC
-- b) Raises the volume of the device
-- c) Turns a balanced signal into an unbalanced one
-- d) Converts AC from the wall into the DC the device needs
+- a) Turns a balanced signal into an unbalanced one
+- b) Converts DC from the wall into AC for the device
+- c) Boosts the device’s audio signal before the mixer
+- d) Converts the wall’s AC into the DC the device needs
 
-**Correct answer:** d) Converts AC from the wall into the DC the device needs
+**Correct answer:** d) Converts the wall’s AC into the DC the device needs
 
 **Why:** The adapter takes AC from the wall and gives the device the DC it requires.
 
 **Question.** About what voltage and frequency is typical U.S. wall power?
 
-- a) 120V AC at 60 Hz
-- b) 12V DC
-- c) 48V DC
-- d) 240V AC at 120 Hz
+- a) About 120V AC at 60 Hz from the wall
+- b) About 240V AC at 50 Hz, as in Europe
+- c) About 48V DC, the same as phantom power
+- d) About 12V DC, like a typical audio adapter
 
-**Correct answer:** a) 120V AC at 60 Hz
+**Correct answer:** a) About 120V AC at 60 Hz from the wall
 
 **Why:** Typical U.S. wall power is about 120V AC at 60 Hz. The 12V and 48V numbers you see in audio belong to DC supplies and phantom power.
 
@@ -5895,12 +5895,12 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** A rig has an audio hum, and someone suggests snapping off the ground pin on a plug. What should you do?
 
-- a) Never remove or defeat the ground pin to solve an audio problem
-- b) Remove it, because it is harmless
-- c) Remove it only if the show is about to start
-- d) Cover it with tape and plug in anyway
+- a) Leave the ground pin alone and find the real cause of the hum
+- b) Snap it off only if the show is minutes from starting
+- c) Tape over the pin so it can’t touch, then plug in anyway
+- d) Snap off the pin, since lifting the ground is the standard fix for hum
 
-**Correct answer:** a) Never remove or defeat the ground pin to solve an audio problem
+**Correct answer:** a) Leave the ground pin alone and find the real cause of the hum
 
 **Why:** The ground pin protects people. Find the cause of the hum another way, and ask for help if you can’t.
 
@@ -5917,12 +5917,12 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** A power adapter fits a piece of equipment’s connector perfectly. What should you check before plugging it in?
 
-- a) Only whether the connector fits
-- b) AC or DC, voltage (same), polarity (same), and amperage (at least same or more)
-- c) Only the voltage
-- d) The brand of the adapter
+- a) Only whether the connector fits snugly, since that’s the hard part
+- b) AC or DC, voltage (same), polarity (same), and amperage (same or more)
+- c) Only the voltage, since the rest is the same on every adapter
+- d) The brand, since any adapter from the same company will match
 
-**Correct answer:** b) AC or DC, voltage (same), polarity (same), and amperage (at least same or more)
+**Correct answer:** b) AC or DC, voltage (same), polarity (same), and amperage (same or more)
 
 **Why:** Fitting physically does not mean it is safe. Before plugging in: AC or DC, voltage matches, polarity matches, enough amperage, and the connector actually fits.
 
@@ -5939,12 +5939,12 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** A device says “9V DC, 500 mA, center-negative.” You find an adapter labeled “9V DC, 1A, center-negative.” Can you use it?
 
-- a) No, because the amperage is too high
-- b) No, because the amperage must match exactly
-- c) Yes, because any 9V adapter will work
-- d) Yes: voltage and polarity match and the adapter can provide enough current
+- a) No: 1A is more current than the device is rated for
+- b) No: the amperage on both labels has to match exactly
+- c) Yes: any 9V adapter works, whatever the polarity
+- d) Yes: voltage and polarity match, and it supplies enough current
 
-**Correct answer:** d) Yes: voltage and polarity match and the adapter can provide enough current
+**Correct answer:** d) Yes: voltage and polarity match, and it supplies enough current
 
 **Why:** 500 mA is half an amp, so a 1A adapter has plenty. A higher amperage rating is fine; polarity still has to match.
 
@@ -5961,12 +5961,12 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** Why is it safe to power a 1A device from a 2A adapter?
 
-- a) The adapter lowers its voltage to match
-- b) The device only draws the current it needs; the adapter doesn’t force current into it
-- c) The device converts the extra current to sound
-- d) It isn’t safe, because amperage must match exactly
+- a) The adapter automatically drops its voltage to match the lower-current device
+- b) The device draws only the current it needs; the adapter can’t push more
+- c) Extra current is converted to heat inside the device, which is harmless
+- d) It isn’t safe, because the amperage must match the device exactly
 
-**Correct answer:** b) The device only draws the current it needs; the adapter doesn’t force current into it
+**Correct answer:** b) The device draws only the current it needs; the adapter can’t push more
 
 **Why:** A 2A adapter does not “force” 2 amps into the device. The device draws what it needs. Voltage and polarity are what must match.
 
@@ -6001,9 +6001,9 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** What is the Zoom F8?
 
-- a) A video camera
+- a) A Dante interface that sends 8 channels to a computer
 - b) An 8-channel analog mixer with built-in speakers
-- c) A wireless microphone receiver
+- c) A wireless microphone receiver with eight channels
 - d) A portable multitrack recorder with 8 XLR inputs
 
 **Correct answer:** d) A portable multitrack recorder with 8 XLR inputs
@@ -6012,23 +6012,23 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** Where does the Zoom F8 record its audio?
 
-- a) To an SD card
-- b) To the connected computer’s hard drive
-- c) To a tape
-- d) Nowhere, it only monitors
+- a) To an SD card, not to a connected computer
+- b) To nowhere; it only monitors and sends to a laptop
+- c) To the hard drive of a connected computer
+- d) To internal flash memory, exported by USB later
 
-**Correct answer:** a) To an SD card
+**Correct answer:** a) To an SD card, not to a connected computer
 
 **Why:** The F8 records to SD cards, which is why the card has to be clean and the files have to be copied off afterward.
 
 **Question.** How can the Zoom F8 be powered?
 
-- a) USB power only
-- b) 8 AA batteries or 12V DC
-- c) Only 120V AC straight from the wall
-- d) Phantom power from a mixer
+- a) Phantom power sent back from the mixer
+- b) 8 AA batteries or an external 12V DC supply
+- c) Only 120V AC through a built-in power cord
+- d) USB bus power from a computer, and nothing else
 
-**Correct answer:** b) 8 AA batteries or 12V DC
+**Correct answer:** b) 8 AA batteries or an external 12V DC supply
 
 **Why:** The F8 runs on 8 AA batteries or 12V DC power.
 
@@ -6042,20 +6042,20 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** On the Zoom F8, what does turning a track on do?
 
-- a) It turns on 48V phantom power
-- b) It mutes the channel
-- c) It record-enables that track
-- d) It starts the recording
+- a) It starts the recording immediately
+- b) It turns on 48V phantom power
+- c) It arms (record-enables) that track
+- d) It mutes that channel in the headphones
 
-**Correct answer:** c) It record-enables that track
+**Correct answer:** c) It arms (record-enables) that track
 
 **Why:** Turning the track on is what record-enables it. Recording starts later, with the record button.
 
 **Question.** What does pressing PFL let you do on the F8?
 
-- a) Play the recording back
-- b) Turn on phantom power
-- c) Record a second copy of the channel
+- a) Play the last recording back through the headphones
+- b) Record a second copy of the channel at a lower level
+- c) Turn on phantom power for the selected channel
 - d) Focus on one channel and see its exact gain setting
 
 **Correct answer:** d) Focus on one channel and see its exact gain setting
@@ -6064,21 +6064,21 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** You plug a condenser mic into an F8 input, but there is no signal. Which step in the channel workflow might be missing?
 
-- a) Turning on +48V phantom power
-- b) Turning on dual channel recording
-- c) Pressing stop
-- d) Formatting the batteries
+- a) Turning on +48V phantom power for that input
+- b) Raising the headphone volume to maximum
+- c) Turning on dual channel recording
+- d) Pressing STOP before the mic is unplugged
 
-**Correct answer:** a) Turning on +48V phantom power
+**Correct answer:** a) Turning on +48V phantom power for that input
 
 **Why:** The per-microphone steps include turning on +48V phantom power if the mic needs it. Condenser microphones usually do.
 
 **Question.** While setting gain on an F8 channel, what are you watching the meter for?
 
-- a) The battery level
+- a) Average level, so every channel sits at 0 dB
 - b) Peaks, so the signal doesn’t clip
-- c) Whether the card is full
-- d) The time of day
+- c) Battery charge, so the F8 doesn’t die mid-show
+- d) Card space, so recording doesn’t stop early
 
 **Correct answer:** b) Peaks, so the signal doesn’t clip
 
@@ -6095,23 +6095,23 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** What does dual channel recording do on the Zoom F8?
 
-- a) It records two microphones to one track
-- b) It doubles the number of XLR inputs
-- c) Input 1 also records to Track 5, input 2 to Track 6, and so on up to Track 8
-- d) It records video and audio together
+- a) It doubles the number of usable XLR inputs to 16
+- b) It records two microphones to one track as a mono mix
+- c) Inputs 1–4 are also recorded to Tracks 5–8 as second copies
+- d) It records both audio and video onto the SD card
 
-**Correct answer:** c) Input 1 also records to Track 5, input 2 to Track 6, and so on up to Track 8
+**Correct answer:** c) Inputs 1–4 are also recorded to Tracks 5–8 as second copies
 
 **Why:** With dual channel recording, inputs 1–4 are also recorded to tracks 5–8, giving each of them a second copy.
 
 **Question.** Why record a second copy of a channel at a lower level?
 
-- a) It makes the recording sound wider
-- b) It saves space on the SD card
-- c) It replaces the need for phantom power
-- d) It is a safety track: if the main track clips, the quieter copy may still be usable
+- a) It saves space on the SD card by compressing the files
+- b) It makes the recording sound wider when mixed in stereo
+- c) It reduces noise because the two copies are averaged together
+- d) A safety: if the main track clips, the quieter copy may be usable
 
-**Correct answer:** d) It is a safety track: if the main track clips, the quieter copy may still be usable
+**Correct answer:** d) A safety: if the main track clips, the quieter copy may be usable
 
 **Why:** The second track can be recorded at a lower level as a safety. If the main one clips, the quiet copy may still be good.
 
@@ -6128,16 +6128,16 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** Why is “Track 5” not always the same thing as “Input 5”?
 
-- a) Track numbers start at zero
-- b) With dual channel recording, Track 5 can be the second copy of input 1
-- c) The F8 only has four inputs
-- d) Track 5 is always reserved for the headphones
+- a) The F8’s track numbers start at zero, so Track 5 is Input 6
+- b) Track 5 may be the safety copy of input 1 when dual channel is on
+- c) Track 5 is always reserved for the headphone feed
+- d) The F8 only has four XLR inputs, so Track 5 has none
 
-**Correct answer:** b) With dual channel recording, Track 5 can be the second copy of input 1
+**Correct answer:** b) Track 5 may be the safety copy of input 1 when dual channel is on
 
 **Why:** Track 5 is not always Input 5. When dual channel recording is on, tracks 5–8 hold the safety copies of inputs 1–4.
 
-**Question.** Dual Channel Recording is on for inputs 1–4, and there’s a board feed. Which tracks hold the lower-level copies of the board feed?
+**Question.** Dual Channel Recording is on for inputs 1–4, and the board feed is on inputs 3 and 4. Which tracks hold the lower-level copies of the board feed?
 
 - a) Tracks 3 and 4
 - b) Tracks 5 and 6
@@ -6167,23 +6167,23 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** You pressed record on the F8. “Record is not done.” What should you also verify?
 
-- a) That the front panel is clean
-- b) That the batteries are the same brand
-- c) The meters are moving, it sounds good in headphones, and the recording actually saved
-- d) That the track names are alphabetical
+- a) That the front panel is free of fingerprints and dust
+- b) That the track names are in alphabetical order on the card
+- c) That the meters move, it sounds right in headphones, and the file saved
+- d) That the batteries are all the same brand, bought together
 
-**Correct answer:** c) The meters are moving, it sounds good in headphones, and the recording actually saved
+**Correct answer:** c) That the meters move, it sounds right in headphones, and the file saved
 
 **Why:** Always verify: are the meters moving, does it sound good in headphones, and did the recording actually save?
 
 **Question.** What does “RECORD ≠ DONE” mean?
 
-- a) You should never press record
-- b) Recording is finished when the red light goes out
-- c) The F8 can’t record and play at the same time
-- d) Pressing record doesn’t mean you’ve captured good audio, so you check it
+- a) The recording is finished as soon as the red light goes out
+- b) The F8 can’t record and play back at the same moment
+- c) A recording is only done once the SD card is formatted
+- d) A record press isn’t proof of good audio, so verify the recording
 
-**Correct answer:** d) Pressing record doesn’t mean you’ve captured good audio, so you check it
+**Correct answer:** d) A record press isn’t proof of good audio, so verify the recording
 
 **Why:** A button press isn’t proof. Check that signal is arriving, that it sounds right, and that the file was saved.
 
@@ -6238,9 +6238,9 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** What do we use Final Cut Pro for in this class?
 
-- a) Recording the audio
-- b) Setting up the microphones
-- c) Copying files to the Backups drive
+- a) Recording the multitrack audio at the gig
+- b) Setting up the cameras and tripods at the hall
+- c) Copying and verifying files on the Backups drive
 - d) Combining the video with our better-recorded audio
 
 **Correct answer:** d) Combining the video with our better-recorded audio
@@ -6249,21 +6249,21 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** Which is the correct order for the basic Final Cut workflow?
 
-- a) Import, put clips on the timeline, sync the good audio to the video, trim, fade, check, export
-- b) Export, import, sync, trim, fade, check
-- c) Fade, trim, import, sync, export, check
-- d) Sync, export, import, trim, check, fade
+- a) Import, edit on the timeline, sync the good audio, trim, fade, check, export
+- b) Export, import, sync the good audio, trim, fade, then check the timeline
+- c) Fade, trim, import, sync the good audio, export, then check the export
+- d) Sync the good audio, export, import, trim, check, then fade in and out
 
-**Correct answer:** a) Import, put clips on the timeline, sync the good audio to the video, trim, fade, check, export
+**Correct answer:** a) Import, edit on the timeline, sync the good audio, trim, fade, check, export
 
 **Why:** The basic workflow: set up the Library, import video and audio, put clips on the timeline, sync, trim, add fades, check the result, then export.
 
 **Question.** In the Phase 1 pipeline, what does “QC” stand for?
 
-- a) Quick Cut
+- a) Quick Cleanup Pass
 - b) Quality Control
-- c) Quiet Check
-- d) Quantized Clip
+- c) Quantized Clip
+- d) Quiet Check
 
 **Correct answer:** b) Quality Control
 
@@ -6280,12 +6280,12 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** When importing media into Final Cut Pro at Chapman, which option should you choose?
 
-- a) Copy to the Library
-- b) Move to the Trash
-- c) Leave files in place
-- d) Convert to ProRes
+- a) Copy files to the Library
+- b) Move files into the Library
+- c) Leave files in place (don’t copy)
+- d) Create optimized ProRes media
 
-**Correct answer:** c) Leave files in place
+**Correct answer:** c) Leave files in place (don’t copy)
 
 **Why:** At Chapman we import using File → Import and choose “Leave files in place.”
 
@@ -6313,10 +6313,10 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** Which Final Cut setting do we turn off in our workflow?
 
-- a) Timeline zoom
+- a) Timeline zoom controls
 - b) Background Render
-- c) Audio fades
-- d) The Viewer
+- c) Automatic audio fades
+- d) The Viewer’s video scopes
 
 **Correct answer:** b) Background Render
 
@@ -6342,12 +6342,12 @@ Taught in Lecture 4: Electricity, Zoom F8, Intro to Final Cut.
 
 **Question.** What is Final Cut really building as you edit?
 
-- a) A copy of every file you imported
-- b) A backup of the SD card
-- c) A new set of microphone recordings
-- d) Instructions: “use this part of this file, starting here, ending here, at this level”
+- a) A copy of every file you imported, with all of your edits baked in
+- b) A backup of the whole SD card, in case the card fails later on
+- c) A new set of audio and video files, rendered again as you edit
+- d) Instructions: use this part of this file, from here to here, at this level
 
-**Correct answer:** d) Instructions: “use this part of this file, starting here, ending here, at this level”
+**Correct answer:** d) Instructions: use this part of this file, from here to here, at this level
 
 **Why:** The edit is a set of instructions about which part of which file to use and at what level.
 
@@ -6398,7 +6398,7 @@ Taught in Lecture 5: Live Sound Part 1: Signals, Amplification, and Mixer Basics
 - a) Mic level
 - b) Line level
 - c) Speaker level
-- d) There is no signal until the speaker is plugged in
+- d) Instrument level
 
 **Correct answer:** b) Line level
 
@@ -6406,12 +6406,12 @@ Taught in Lecture 5: Live Sound Part 1: Signals, Amplification, and Mixer Basics
 
 **Question.** A cable has an XLR connector on each end. What does that tell you for certain about the signal it carries?
 
-- a) It is always mic level
-- b) It is always line level
-- c) Nothing for certain, because XLR can carry mic or balanced line signals
-- d) It is always speaker level
+- a) It always carries mic level, because XLR is the mic connector
+- b) It always carries line level, because both ends are the same
+- c) Nothing for certain: XLR can carry mic or balanced line signals
+- d) It always carries speaker level, from an amp to a speaker
 
-**Correct answer:** c) Nothing for certain, because XLR can carry mic or balanced line signals
+**Correct answer:** c) Nothing for certain: XLR can carry mic or balanced line signals
 
 **Why:** The connector shape doesn’t settle the question. XLR is common for microphones and for balanced line connections, so confirm the signal and the destination before you patch.
 
@@ -6419,10 +6419,10 @@ Taught in Lecture 5: Live Sound Part 1: Signals, Amplification, and Mixer Basics
 
 - a) Mic level, because XLR is the microphone connector
 - b) Speaker level, because the cable ends at a speaker
-- c) Line level: it’s a mixer output feeding a powered speaker
-- d) Instrument level, because it’s an unbalanced output
+- c) Line level: a mixer output feeding a powered speaker
+- d) Instrument level, because the output is unbalanced
 
-**Correct answer:** c) Line level: it’s a mixer output feeding a powered speaker
+**Correct answer:** c) Line level: a mixer output feeding a powered speaker
 
 **Why:** Connector shape doesn’t define the signal. A mixer’s output is line level, and the powered speaker’s own amp creates speaker level inside the cabinet.
 
@@ -6449,55 +6449,55 @@ Taught in Lecture 5: Live Sound Part 1: Signals, Amplification, and Mixer Basics
 **Question.** What does a microphone preamp do?
 
 - a) Gives a passive speaker the power to move
-- b) Removes feedback from the system
+- b) Removes feedback from the whole sound system
 - c) Turns a line-level signal into speaker level
-- d) Brings a small microphone signal up to a usable level
+- d) Brings a small mic signal up to a usable level
 
-**Correct answer:** d) Brings a small microphone signal up to a usable level
+**Correct answer:** d) Brings a small mic signal up to a usable level
 
 **Why:** The preamp is the early stage that makes a tiny mic signal big enough to work with. It is not what drives a speaker.
 
 **Question.** Where does the power to move a passive loudspeaker come from?
 
-- a) A power amplifier
-- b) The microphone preamp
-- c) The XLR cable
-- d) The mixer’s headphone output
+- a) A power amplifier driven by the mixer’s line output
+- b) 48V phantom power sent down the XLR cable
+- c) The microphone preamp on the mixer channel
+- d) The mixer’s headphone output, turned up high
 
-**Correct answer:** a) A power amplifier
+**Correct answer:** a) A power amplifier driven by the mixer’s line output
 
 **Why:** A passive speaker has no amplifier inside. A power amp sits between the mixer’s line output and the speaker and creates the speaker-level power.
 
 **Question.** Someone plugs a mixer’s line output directly into a passive speaker. What’s wrong?
 
-- a) Nothing, passive speakers take line level
-- b) A power amp is missing: the mixer’s output is line level, not speaker level
-- c) The cable should have been XLR
-- d) The speaker needs phantom power
+- a) Nothing: passive speakers accept a mixer’s line level
+- b) A power amp is missing: line level isn’t speaker level
+- c) The cable should be XLR instead of ¼-inch
+- d) The speaker needs 48V phantom power to run
 
-**Correct answer:** b) A power amp is missing: the mixer’s output is line level, not speaker level
+**Correct answer:** b) A power amp is missing: line level isn’t speaker level
 
 **Why:** Don’t connect a mixer line output directly to a passive loudspeaker. The power amp is the part that creates speaker-level power.
 
 **Question.** Which description fits a powered studio monitor?
 
-- a) It needs an external power amp
-- b) It runs on phantom power from the mixer
-- c) It needs AC power and a line input, because the power amp is inside the cabinet
-- d) It takes speaker-level signal through a SpeakON cable
+- a) It runs entirely on 48V phantom power sent from the mixer
+- b) It needs an external power amp between it and the mixer
+- c) It needs AC power and a line-level input, since the amp is inside
+- d) It takes speaker-level signal in through a speakON jack
 
-**Correct answer:** c) It needs AC power and a line input, because the power amp is inside the cabinet
+**Correct answer:** c) It needs AC power and a line-level input, since the amp is inside
 
 **Why:** In a powered (active) monitor the power amp lives in the cabinet, so the mixer only has to send it a line-level signal.
 
 **Question.** A dynamic mic is plugged straight into a powered speaker’s line input. Even with the speaker’s volume all the way up, the mic is barely audible. Why?
 
 - a) Dynamic mics need 48V phantom power to make any signal
-- b) The powered speaker also needs a separate power amp
+- b) The powered speaker also needs its own separate power amp
 - c) The XLR cable has to be a stereo cable for this to work
-- d) Mic level is tiny and needs a preamp to reach line level
+- d) Mic level is tiny; it needs a preamp to reach line level
 
-**Correct answer:** d) Mic level is tiny and needs a preamp to reach line level
+**Correct answer:** d) Mic level is tiny; it needs a preamp to reach line level
 
 **Why:** A microphone makes a very small signal. A preamp brings it up to line level, which is what a powered speaker’s input expects. Dynamic mics don’t need phantom power.
 
@@ -6556,14 +6556,14 @@ Taught in Lecture 5: Live Sound Part 1: Signals, Amplification, and Mixer Basics
 
 **Question.** You walk up to a mixer you’ve never used. Which four things should you find first?
 
-- a) The brand, the model, the year, and the serial number
-- b) A mic input, a line/stereo input, a main output, and a monitoring output
-- c) The reverb, the compressor, the gate, and the delay
-- d) The power switch, the fader, the knob, and the screen
+- a) The brand, the model, the year it was made, and its serial number
+- b) A mic input, a line input, a main output, and a monitor output
+- c) The reverb, the compressor, the noise gate, and the delay effects
+- d) The power switch, a channel fader, a gain knob, and the screen
 
-**Correct answer:** b) A mic input, a line/stereo input, a main output, and a monitoring output
+**Correct answer:** b) A mic input, a line input, a main output, and a monitor output
 
-**Why:** Mixers look different, but the questions stay the same: where are the inputs, the input gain, the main output, and the monitoring paths?
+**Why:** Mixers look different, but the questions stay the same: where are the inputs (mic and line), the main output, and the monitor outputs? Find those four and you can get sound in and out of any mixer.
 
 **Question.** On a mixer you’ve never used, you need to get a stage mic into the singer’s wedge. Which three things do you need to find?
 
@@ -6598,9 +6598,9 @@ Taught in Lecture 5: Live Sound Part 1: Signals, Amplification, and Mixer Basics
 
 **Question.** Which connector is the common stereo playback jack on a laptop or phone?
 
-- a) SpeakON
-- b) XLR
-- c) ¼″ TS
+- a) SpeakON connector
+- b) XLR, three-pin
+- c) ¼″ TS (tip-sleeve)
 - d) 3.5 mm TRS
 
 **Correct answer:** d) 3.5 mm TRS
@@ -6609,23 +6609,23 @@ Taught in Lecture 5: Live Sound Part 1: Signals, Amplification, and Mixer Basics
 
 **Question.** Which statement about connectors and signal types is true?
 
-- a) The same connector, such as XLR or ¼-inch, can carry different signals in different situations
-- b) Every XLR carries mic level
-- c) Every ¼-inch connector carries speaker level
-- d) RCA connectors only carry microphone signals
+- a) The same connector, like XLR, can carry different signals
+- b) Every XLR connector carries mic-level signal only
+- c) Every ¼-inch connector carries speaker-level signal only
+- d) RCA connectors only ever carry microphone signals
 
-**Correct answer:** a) The same connector, such as XLR or ¼-inch, can carry different signals in different situations
+**Correct answer:** a) The same connector, like XLR, can carry different signals
 
 **Why:** Connector shape is a clue, not an answer. Always confirm what signal is on the cable and what the destination expects.
 
 **Question.** A 3.5 mm to dual RCA cable ends in two RCA plugs. Why two?
 
-- a) One carries the left channel and one the right
+- a) One carries left, the other carries right
 - b) One carries signal and one carries power
-- c) One is a spare
-- d) One is audio and one is video
+- c) One carries audio and one carries video
+- d) One is a spare in case the first fails
 
-**Correct answer:** a) One carries the left channel and one the right
+**Correct answer:** a) One carries left, the other carries right
 
 **Why:** The 3.5 mm stereo plug carries left and right; the cable splits them onto two RCA plugs, one per channel.
 
@@ -6637,12 +6637,12 @@ Taught in Lecture 6: Live Sound Part 2: Destinations: Main Mixes, Aux Sends, and
 
 **Question.** Before you raise any levels, what should you know about the mixer’s outputs?
 
-- a) What feeds the mains, the monitors, and the recording
-- b) The mixer’s serial number
-- c) How loud the room can get
-- d) Which fader is longest
+- a) What feeds the mains, monitors, and recording
+- b) Its serial number and firmware version
+- c) How loud the room is allowed to get
+- d) Which fader is physically the longest
 
-**Correct answer:** a) What feeds the mains, the monitors, and the recording
+**Correct answer:** a) What feeds the mains, monitors, and recording
 
 **Why:** Know where each output goes before turning things up, so nothing surprises the audience, the performers, or the recording.
 
@@ -6656,42 +6656,42 @@ Taught in Lecture 6: Live Sound Part 2: Destinations: Main Mixes, Aux Sends, and
 
 **Question.** What does an aux send do?
 
-- a) Sends the channel to the audience only
-- b) Sends some of a channel to another mix, such as a monitor mix
-- c) Turns off the channel
-- d) Adds phantom power to the channel
+- a) Sends the channel to the audience speakers only
+- b) Sends part of a channel to another mix, like a monitor
+- c) Turns the channel off for everyone listening
+- d) Adds phantom power to the channel’s input
 
-**Correct answer:** b) Sends some of a channel to another mix, such as a monitor mix
+**Correct answer:** b) Sends part of a channel to another mix, like a monitor
 
 **Why:** An aux send takes some of a channel and sends it to another mix.
 
 **Question.** A drummer wants more vocal in their monitor, without the audience hearing more vocal. What do you adjust?
 
-- a) The Main L/R master
-- b) The vocal channel’s gain
-- c) The vocal channel’s aux send
-- d) The drum channel’s fader
+- a) The Main L/R master level
+- b) The vocal channel’s input gain
+- c) The vocal’s aux send to the drum mix
+- d) The drum channel’s fader level
 
-**Correct answer:** c) The vocal channel’s aux send
+**Correct answer:** c) The vocal’s aux send to the drum mix
 
 **Why:** Each channel can send a different amount to the aux, so the monitor changes while Main L/R stays the same.
 
 **Question.** A performer likes their monitor balance but everything in it is too quiet. What do you raise?
 
-- a) Every channel’s aux send
+- a) Every channel’s aux send, one at a time
 - b) The Main L/R master
-- c) Every channel’s gain
-- d) The aux master or output level
+- c) Every channel’s gain, one at a time
+- d) That aux’s master or output level
 
-**Correct answer:** d) The aux master or output level
+**Correct answer:** d) That aux’s master or output level
 
 **Why:** The aux master changes the whole monitor mix. Raising every send would change things you don’t need to.
 
 **Question.** A singer says “more of my voice” in the monitor. What do you raise?
 
 - a) The aux send on the singer’s channel
-- b) The aux master
-- c) The Main L/R master
+- b) The master level of that whole aux
+- c) The Main L/R master level
 - d) The preamp gain on every channel
 
 **Correct answer:** a) The aux send on the singer’s channel
@@ -6753,21 +6753,21 @@ Taught in Lecture 6: Live Sound Part 2: Destinations: Main Mixes, Aux Sends, and
 
 **Question.** What does a pre-fader send do?
 
-- a) Taps the signal after the fader
-- b) Taps the signal before the channel fader, so moving the fader doesn’t change the send
-- c) Mutes the channel
-- d) Sends the signal to the audience
+- a) Taps the signal after the fader, so the send follows the fader
+- b) Taps the signal before the fader, so the fader doesn’t change it
+- c) Mutes the channel in the mains while it feeds the monitors
+- d) Sends the channel to the audience mix instead of the monitors
 
-**Correct answer:** b) Taps the signal before the channel fader, so moving the fader doesn’t change the send
+**Correct answer:** b) Taps the signal before the fader, so the fader doesn’t change it
 
 **Why:** A pre-fader send stays the same when front-of-house moves the channel fader. It’s useful for performer monitors.
 
 **Question.** A singer’s monitor send is pre-fader. The audience says the vocal is too loud, so you lower the vocal fader. What happens in the singer’s monitor?
 
-- a) It gets quieter too
-- b) It gets louder
+- a) It gets quieter too, following the fader
+- b) It gets louder, to make up the difference
 - c) It stays about the same
-- d) It cuts out
+- d) It cuts out entirely
 
 **Correct answer:** c) It stays about the same
 
@@ -6777,7 +6777,7 @@ Taught in Lecture 6: Live Sound Part 2: Destinations: Main Mixes, Aux Sends, and
 
 - a) A pre-fader send
 - b) A headphone send
-- c) Phantom power
+- c) A phantom-power send
 - d) A post-fader send
 
 **Correct answer:** d) A post-fader send
@@ -6866,27 +6866,27 @@ Taught in Lecture 6: Live Sound Part 2: Destinations: Main Mixes, Aux Sends, and
 
 **Correct answer:** b) Pre-fader listen
 
-**Why:** PFL is pre-fader listen. AFL is after-fader listen, and some mixers call it Solo or Cue.
+**Why:** PFL is pre-fader listen. AFL is after-fader listen. Some mixers label these listen buttons Solo or Cue.
 
 **Question.** What is the basic purpose of PFL, Solo, or Cue?
 
-- a) To mute the audience mix
-- b) To record the channel
-- c) To listen to or meter a signal without necessarily sending it to the audience
-- d) To turn on phantom power
+- a) To mute the audience mix while you work on a channel
+- b) To record a single channel without recording the others
+- c) To listen to or meter a signal without sending it to the audience
+- d) To turn on phantom power for the channel you’re checking
 
-**Correct answer:** c) To listen to or meter a signal without necessarily sending it to the audience
+**Correct answer:** c) To listen to or meter a signal without sending it to the audience
 
 **Why:** The labels vary, but the purpose stays the same: listen to or meter a signal without necessarily sending it to the audience.
 
 **Question.** When is PFL most useful?
 
-- a) Only during the show
-- b) Only for recording
-- c) Only on digital mixers
-- d) For setup and troubleshooting, before turning up the room
+- a) Only during the show, once the audience is in the room
+- b) While recording, since it changes what goes to the recorder
+- c) On analog mixers only, since digital ones don’t have it
+- d) Setup and troubleshooting before the doors open
 
-**Correct answer:** d) For setup and troubleshooting, before turning up the room
+**Correct answer:** d) Setup and troubleshooting before the doors open
 
 **Why:** Use it for setup and troubleshooting before turning up the room.
 
@@ -6906,7 +6906,7 @@ Taught in Lecture 6: Live Sound Part 2: Destinations: Main Mixes, Aux Sends, and
 - a) Yes: PFL carries the same signal as the main mix
 - b) No: the fader and Main mix still decide what the room hears
 - c) Yes: if the channel meter moves, the room hears it
-- d) No: PFL only works on microphone channels, not keys
+- d) No: PFL only works on microphone channels, not on keys
 
 **Correct answer:** b) No: the fader and Main mix still decide what the room hears
 
@@ -6948,7 +6948,7 @@ Taught in Lecture 6: Live Sound Part 2: Destinations: Main Mixes, Aux Sends, and
 - a) Mic level
 - b) Speaker level
 - c) Line level
-- d) It depends on the singer
+- d) Instrument level
 
 **Correct answer:** c) Line level
 
@@ -6956,12 +6956,12 @@ Taught in Lecture 6: Live Sound Part 2: Destinations: Main Mixes, Aux Sends, and
 
 **Question.** Which path correctly feeds a passive monitor wedge from Aux 1?
 
-- a) Aux 1 bus, then the monitor directly
-- b) Main L/R, then the power amp, then the preamp
-- c) The preamp, then the aux bus, then the microphone
-- d) Aux 1 bus, then Aux 1 output, then a power amp, then the passive monitor
+- a) Aux 1 bus, then straight into the monitor
+- b) Main L/R, then power amp, then preamp, then monitor
+- c) Preamp, then aux bus, then the microphone
+- d) Aux 1 bus, Aux 1 output, power amp, passive monitor
 
-**Correct answer:** d) Aux 1 bus, then Aux 1 output, then a power amp, then the passive monitor
+**Correct answer:** d) Aux 1 bus, Aux 1 output, power amp, passive monitor
 
 **Why:** Aux 1 bus → Aux 1 output → power amp → passive monitor. For a powered monitor, the power amp step is already inside the cabinet.
 
@@ -7031,10 +7031,10 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** A gig is in Salmon. What does that tell you about the services it needs?
 
-- a) Standard A/V recording only, since that’s Salmon’s system
+- a) Standard A/V recording only, since that’s what Salmon’s built-in system does
 - b) Not enough: it could be recording, livestreaming, and/or live sound
-- c) FOH only, since Salmon has its own PA system
-- d) A livestream only, since Salmon is set up to stream
+- c) FOH live sound only, since Salmon has its own PA system installed
+- d) A livestream only, since Salmon is set up to stream every event
 
 **Correct answer:** b) Not enough: it could be recording, livestreaming, and/or live sound
 
@@ -7042,12 +7042,12 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** Chapman Auditorium and Memorial Hall are…
 
-- a) The same venue
-- b) Two halls inside Musco
+- a) The same venue under two names
+- b) Two halls inside the Musco center
 - c) Two studios in Oliphant Hall
 - d) Two halls on opposite sides of campus
 
-**Correct answer:** a) The same venue
+**Correct answer:** a) The same venue under two names
 
 **Why:** Chapman Auditorium and Memorial Hall are the same venue, and it uses the Standard Gear Kit workflow.
 
@@ -7075,34 +7075,34 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** Which of these is a typical Salmon FOH gig?
 
-- a) Wassail
-- b) Mariachi
+- a) The Wassail holiday concert
+- b) A Mariachi ensemble concert
 - c) A faculty recital recording
-- d) A search recording in a classroom
+- d) A film-workshop studio session
 
-**Correct answer:** b) Mariachi
+**Correct answer:** b) A Mariachi ensemble concert
 
 **Why:** Salmon FOH gigs include Mariachi, Commercial Music Ensemble, Vocal Jazz, and sometimes Music at Noon. Wassail is at Musco.
 
 **Question.** Which ensemble’s concerts are a typical Musco gig?
 
-- a) Chapman Jams
-- b) Music at Noon
-- c) Wind Symphony
-- d) A film workshop session
+- a) Mariachi concerts
+- b) Vocal Jazz concerts
+- c) Wind Symphony concerts
+- d) Commercial Music Ensemble
 
-**Correct answer:** c) Wind Symphony
+**Correct answer:** c) Wind Symphony concerts
 
 **Why:** Musco gigs include TCO, Wind Symphony, the choral ensembles, Wassail, Sholund, and other large events.
 
 **Question.** What’s the goal for every student who passes MUS 248?
 
 - a) Specialize early in one gig family
-- b) Be capable across every normal gig type
-- c) Become an advanced live-sound mixer
+- b) Be capable at every normal gig type
+- c) Become an advanced live-sound mixer first
 - d) Run a Musco gig without needing a crew
 
-**Correct answer:** b) Be capable across every normal gig type
+**Correct answer:** b) Be capable at every normal gig type
 
 **Why:** The goal is universal qualification, not early specialization. Students will have different strengths, but everyone needs the core skills.
 
@@ -7149,8 +7149,8 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 **Question.** Which list matches “after the gig”?
 
 - a) Power down, transfer and verify media, return gear ready
-- b) Return the gear and let the next engineer check it over
-- c) Wipe the cards right away so they’re ready next time
+- b) Return the gear, then let the next engineer check the media
+- c) Wipe the cards right away so they’re ready for next time
 - d) Leave the media on the cards for whoever goes next
 
 **Correct answer:** a) Power down, transfer and verify media, return gear ready
@@ -7187,10 +7187,10 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** A Salmon recital didn’t ask for a livestream. What does the standard workflow say?
 
-- a) Skip the livestream setup, since nobody asked
-- b) Stream it publicly anyway, just in case
+- a) Ask the audience at the door whether they want one
+- b) Skip the livestream setup entirely, since nobody asked
 - c) Practice the livestream, but don’t make it live
-- d) Ask the audience whether they want one
+- d) Stream it publicly anyway, as a courtesy to families
 
 **Correct answer:** c) Practice the livestream, but don’t make it live
 
@@ -7198,12 +7198,12 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** What is the normal workflow for a Salmon gig?
 
-- a) FOH only, with the house PA
-- b) Standard A/V recording, livestream built in
-- c) Multicam switching with a crew of four
-- d) The Standard Gear Kit, carried in
+- a) Multicam switching with a crew of four and ISO recorders
+- b) Standard A/V recording, with livestream built in
+- c) The Standard Gear Kit carried in from the cart
+- d) FOH mixing only, with no recording or video
 
-**Correct answer:** b) Standard A/V recording, livestream built in
+**Correct answer:** b) Standard A/V recording, with livestream built in
 
 **Why:** Standard A/V recording is the normal Salmon workflow, and livestreaming is built into it.
 
@@ -7216,9 +7216,9 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 **Question.** What crew does a normal Musco gig use?
 
 - a) 1 switcher, 2 camera ops, and 1-2 score readers
-- b) 1 FOH engineer and 1 camera operator
+- b) 1 engineer running everything from the booth
 - c) 4 camera operators and no switcher at all
-- d) 1 engineer running everything from the booth
+- d) 1 FOH engineer, 1 camera operator, and 1 recorder
 
 **Correct answer:** a) 1 switcher, 2 camera ops, and 1-2 score readers
 
@@ -7226,25 +7226,25 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** Is multicamera switching a special extra at Musco?
 
-- a) Yes, only for Big Band and Jazz Combo
-- b) No: it’s part of the normal Musco workflow
-- c) Yes, only when the ensemble requests it
-- d) Yes, only for Wassail and Sholund
+- a) Yes, only when the ensemble requests it
+- b) No: it’s part of the normal workflow
+- c) Yes, only for Wassail and Sholund
+- d) Yes, only for Big Band and Jazz Combo
 
-**Correct answer:** b) No: it’s part of the normal Musco workflow
+**Correct answer:** b) No: it’s part of the normal workflow
 
 **Why:** Multicamera switching is part of every normal Musco gig.
 
 **Question.** At Musco, who calls shots to the camera operators over headset?
 
-- a) The score reader
-- b) The house manager
-- c) The switcher operator
-- d) Whoever is free in the booth
+- a) Whoever in the booth is free at that moment
+- b) The score reader, who follows the music
+- c) The video mixer at the switcher, who runs the live edit
+- d) The house manager, who runs the front of house
 
-**Correct answer:** c) The switcher operator
+**Correct answer:** c) The video mixer at the switcher, who runs the live edit
 
-**Why:** The switcher operator runs the live edit, decides what’s on program, and calls shots to the camera operators.
+**Why:** The switcher operator (the video mixer) runs the live edit, decides what’s on program, and calls shots to the camera operators.
 
 ## Skill: Musco: program, ISOs, and backup (Core)
 
@@ -7387,7 +7387,7 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 - a) A tripod plate on one of the AX100 tripods
 - b) A lighting stand with a ¼-inch screw
 - c) Velcro on the telescoping mic stand
-- d) Nothing: it sits on a chair in the hall
+- d) A clip-on bracket attached to the F8 itself
 
 **Correct answer:** b) A lighting stand with a ¼-inch screw
 
@@ -7413,10 +7413,10 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** If a Standard Gear Kit gig has a board feed, which F8 inputs could it use?
 
-- a) Inputs 1 and 2
+- a) Inputs 1 and 2, in place of the main pair
 - b) Inputs 3 and 4, or Inputs 7 and 8
-- c) Inputs 5 and 6, if dual channel recording is enabled
-- d) Inputs 7 and 8 only
+- c) Inputs 5 and 6, if dual channel is enabled
+- d) Inputs 7 and 8 only, never 3 and 4
 
 **Correct answer:** b) Inputs 3 and 4, or Inputs 7 and 8
 
@@ -7426,8 +7426,8 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 - a) AC power, with batteries as backup only
 - b) Batteries only, so there are no cables
-- c) USB power from a laptop
-- d) Phantom power from the microphones
+- c) Phantom power from the board feed
+- d) USB bus power from the recording laptop
 
 **Correct answer:** a) AC power, with batteries as backup only
 
@@ -7453,9 +7453,9 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 **Question.** What’s the starting exposure for the AX100s on a Standard Gear Kit gig?
 
 - a) f/11, 0 dB gain, 1/1000 shutter
-- b) f/1.8, 30 dB gain, 1/30 shutter
+- b) f/16, 24 dB gain, 1/2000 shutter
 - c) f/4.0, 3 dB gain, 1/60 shutter
-- d) f/4.0, 24 dB gain, 1/250 shutter
+- d) f/1.8, 30 dB gain, 1/30 shutter
 
 **Correct answer:** c) f/4.0, 3 dB gain, 1/60 shutter
 
@@ -7474,12 +7474,12 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** You set the AX100 exposure under the dim pre-show lights. Then the concert starts and the lights come way up. What happens to the shot?
 
-- a) Nothing, since the settings are locked in
-- b) It gets darker
-- c) Only the white balance changes
-- d) It’s overexposed: much too bright
+- a) Only the white balance shifts; exposure is unaffected
+- b) It goes darker, because the camera auto-closes the iris
+- c) Nothing changes, since the settings are locked in
+- d) It is overexposed, so the shot is much too bright
 
-**Correct answer:** d) It’s overexposed: much too bright
+**Correct answer:** d) It is overexposed, so the shot is much too bright
 
 **Why:** Pre-show lighting is usually much darker than the performance. Set exposure under concert lighting.
 
@@ -7503,23 +7503,23 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** What’s the difference between stereo capture and multitrack capture?
 
-- a) Stereo is one L/R pair; multitrack has more channels and more mics
-- b) Stereo uses two mics; multitrack uses exactly one mic
-- c) Stereo is for video; multitrack is only for audio
-- d) No difference: they’re two names for the same thing
+- a) Stereo is one L/R pair; multitrack keeps sources on separate tracks
+- b) Stereo is for video only; multitrack is for audio only
+- c) Stereo uses two mics; multitrack uses exactly one mic
+- d) No difference: both mix every source into one L/R file
 
-**Correct answer:** a) Stereo is one L/R pair; multitrack has more channels and more mics
+**Correct answer:** a) Stereo is one L/R pair; multitrack keeps sources on separate tracks
 
 **Why:** Stereo capture records one left/right picture. Multitrack keeps sources on separate tracks so they can be mixed later.
 
 **Question.** What is a board feed?
 
-- a) A backup recording made on an H4n in the hall
-- b) The camera’s built-in microphone audio
-- c) A copy of the signal from FOH mixing console in a gig that has live sound.
-- d) A multitrack recording of every input channel
+- a) A backup recording made by an H4n placed in the hall
+- b) The camera’s built-in microphone audio, synced later
+- c) A copy of the console’s mix, as sent to the main speakers
+- d) A separate mix built only for the performers’ monitors
 
-**Correct answer:** c) A copy of the signal from FOH mixing console in a gig that has live sound.
+**Correct answer:** c) A copy of the console’s mix, as sent to the main speakers
 
 **Why:** A board feed is a copy of the mix from the venue’s board, the signal going to the main speakers.
 
@@ -7536,9 +7536,9 @@ Taught in Lecture 7: The Big Picture: Gig Types, Venues, and Workflows.
 
 **Question.** On a Standard Gear Kit gig, when should you ask about a board feed?
 
-- a) Never; the kit doesn’t support one
-- b) Only after the concert ends
-- c) Only at Musco
+- a) Only when the concert is at Musco, never at Salmon
+- b) Only after the concert ends, from the ensemble’s director
+- c) Never; the Standard Gear Kit has no board-feed inputs
 - d) When the concert involves electronics or amplification
 
 **Correct answer:** d) When the concert involves electronics or amplification
@@ -7553,32 +7553,32 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** What is a repo?
 
-- a) A project folder plus its whole history of saved versions
-- b) A single web page
-- c) A backup copy on your laptop’s desktop
-- d) One conversation with an AI
+- a) A project’s folder plus its history of saved versions
+- b) A single web page plus the server that hosts it
+- c) A backup copy of your files stored on your laptop
+- d) One long conversation with an AI, saved for later
 
-**Correct answer:** a) A project folder plus its whole history of saved versions
+**Correct answer:** a) A project’s folder plus its history of saved versions
 
 **Why:** A repo (repository) is a project’s files plus every saved version of them. This whole course site is one repo on GitHub.
 
 **Question.** Camera-lab, mixer-lab, and the MUS 248 site are each their own repo. Why keep them separate?
 
-- a) Each one does one thing, so a change to one can’t break another
-- b) GitHub allows only one website per account
-- c) They’re written in different languages
-- d) To keep them hidden from each other
+- a) Each does one thing, so a change to one can’t break another
+- b) GitHub allows only one website per account, so they must split
+- c) They’re written in different languages that can’t share a repo
+- d) To keep each repo’s files hidden from the other two
 
-**Correct answer:** a) Each one does one thing, so a change to one can’t break another
+**Correct answer:** a) Each does one thing, so a change to one can’t break another
 
 **Why:** One repo, one thing: each can be changed and fixed on its own without risking the others.
 
 **Question.** An activity’s web page, worksheet, and answer key are all built from one Markdown file. Why build them that way?
 
 - a) So the page and the printed worksheet can never disagree
-- b) Because Markdown files are smaller
-- c) So the worksheet can include the photos
-- d) Because only the instructor can read HTML
+- b) Because Markdown files are smaller than the HTML they make
+- c) So the printed worksheet can include all of the page’s photos
+- d) Because only the instructor knows how to read and edit HTML
 
 **Correct answer:** a) So the page and the printed worksheet can never disagree
 
@@ -7586,12 +7586,12 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** What is CLAUDE.md in the course repo?
 
-- a) A file of rules the AI reads before it changes anything
-- b) The site’s home page
-- c) A list of every student’s work
-- d) A log of every AI chat
+- a) A rules file the AI reads before it makes changes
+- b) The home page that visitors see first on the site
+- c) A list of every student’s AI-assisted contribution
+- d) A log of every AI chat anyone has had with the repo
 
-**Correct answer:** a) A file of rules the AI reads before it changes anything
+**Correct answer:** a) A rules file the AI reads before it makes changes
 
 **Why:** CLAUDE.md holds the repo’s rules for the AI: the repo is public, don’t guess gear details, run the tests, check it in a browser.
 
@@ -7604,9 +7604,9 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 **Question.** What is a commit?
 
 - a) One saved change, with a short note about what changed
-- b) A request for the owner to accept your change
-- c) Your own copy of someone else’s repo
-- d) The owner accepting a change
+- b) A request asking the repo’s owner to accept your change
+- c) Your own copy of someone else’s repo, under your account
+- d) The owner accepting a change into their own repo
 
 **Correct answer:** a) One saved change, with a short note about what changed
 
@@ -7614,12 +7614,12 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** Someone commits a door code to a public repo, then deletes the file in the next commit. Is the code safe now?
 
-- a) No: earlier versions stay in the history, where anyone can read them
-- b) Yes: deleting the file removes it everywhere
-- c) Yes, as long as the commit note says to ignore it
-- d) Yes, once the site updates
+- a) No: old versions stay in the history for anyone to read
+- b) Yes: deleting the file in a new commit removes it everywhere
+- c) Yes, as long as the commit message says to ignore the file
+- d) Yes, once the website redeploys without that file
 
-**Correct answer:** a) No: earlier versions stay in the history, where anyone can read them
+**Correct answer:** a) No: old versions stay in the history for anyone to read
 
 **Why:** History keeps every commit, including the one with the code in it. On a public repo, anyone can open that old version.
 
@@ -7642,12 +7642,12 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** What is a fork on GitHub?
 
-- a) Your own copy of someone else’s repo, under your account
-- b) One save, with a note
-- c) The owner accepting your change
-- d) A file of rules for the AI
+- a) Your own copy of someone else’s repo on GitHub
+- b) One saved change, with a short note about what changed
+- c) The owner accepting your change into the original repo
+- d) A file of rules that tells the AI how to behave
 
-**Correct answer:** a) Your own copy of someone else’s repo, under your account
+**Correct answer:** a) Your own copy of someone else’s repo on GitHub
 
 **Why:** A fork is your own copy. You can change it freely, then ask the original’s owner to take your change with a pull request.
 
@@ -7671,9 +7671,9 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 **Question.** What does opening a pull request do?
 
 - a) Asks the repo’s owner to bring your change into their repo
-- b) Copies the owner’s repo into your account
-- c) Publishes your change right away
-- d) Deletes your fork
+- b) Copies the owner’s repo into your account so you can edit it
+- c) Publishes your change to the live site right away
+- d) Deletes your fork once the owner has read your change
 
 **Correct answer:** a) Asks the repo’s owner to bring your change into their repo
 
@@ -7682,9 +7682,9 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 **Question.** Your pull request is open. Who decides whether your change becomes part of the repo?
 
 - a) The repo’s owner, who can merge it
-- b) You: opening it is enough
-- c) GitHub, automatically
-- d) Whoever forks the repo next
+- b) You: opening the pull request is enough
+- c) GitHub, automatically, once checks pass
+- d) Whoever forks the repo next and reads it
 
 **Correct answer:** a) The repo’s owner, who can merge it
 
@@ -7693,9 +7693,9 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 **Question.** On GitHub, what is a merge?
 
 - a) The owner accepting a change into their repo
-- b) Making your own copy of a repo
-- c) Saving a change with a note
-- d) Turning a repo into a website
+- b) Making your own copy of a repo under your account
+- c) Saving one change with a short note in your history
+- d) Turning a repo into a published web page
 
 **Correct answer:** a) The owner accepting a change into their repo
 
@@ -7731,21 +7731,21 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** A line in a Markdown file starts with ##. What is it?
 
-- a) A heading
-- b) A bullet
-- c) A note hidden from readers
-- d) A link
+- a) A heading line
+- b) A bullet in a list
+- c) A hidden comment
+- d) A link to a page
 
-**Correct answer:** a) A heading
+**Correct answer:** a) A heading line
 
 **Why:** ## starts a heading, ** makes text bold, and - starts a bullet.
 
 **Question.** A classmate pastes a chatbot’s answer into Canvas, and it’s full of ## and ** symbols. Why?
 
 - a) The chatbot wrote Markdown, and Canvas showed the raw symbols
-- b) Canvas adds those symbols to AI text
-- c) The chatbot made typos
-- d) Canvas doesn’t allow any formatting
+- b) Canvas adds those symbols to mark text that came from an AI
+- c) The chatbot made typos, which happens with long answers
+- d) Canvas doesn’t allow formatting, so it turns it into symbols
 
 **Correct answer:** a) The chatbot wrote Markdown, and Canvas showed the raw symbols
 
@@ -7770,12 +7770,12 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** Which best describes a “frontier” AI model?
 
-- a) One of the newest, most capable models from the big AI labs
-- b) Any model that’s free to use
-- c) A model that runs on your own laptop
-- d) Whichever model answers fastest
+- a) One of the newest, most capable models from the top labs
+- b) Any model that is free for students to use at Chapman
+- c) A small model that runs offline on your own laptop
+- d) Whichever model currently gives the fastest replies to prompts
 
-**Correct answer:** a) One of the newest, most capable models from the big AI labs
+**Correct answer:** a) One of the newest, most capable models from the top labs
 
 **Why:** Frontier means the leading edge: the newest, most capable, and most expensive models to run.
 
@@ -7798,32 +7798,32 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** What is an AI’s context window?
 
-- a) Everything it can “see” at once: your messages, its replies, and what you pasted
-- b) The browser window the chat is open in
-- c) How many chats you can have open
-- d) The websites it has visited today
+- a) All it can “see” at once: your messages, its replies, and pastes
+- b) The list of past chats it has saved about you permanently
+- c) The number of words it is allowed to write in a single reply
+- d) The model’s training data, which it re-reads before each answer
 
-**Correct answer:** a) Everything it can “see” at once: your messages, its replies, and what you pasted
+**Correct answer:** a) All it can “see” at once: your messages, its replies, and pastes
 
 **Why:** The context window is all the AI can see. Anything not in the chat, it doesn’t know about.
 
 **Question.** You ask PantherAI to fix a typo on a course web page but don’t paste anything. Why can’t it find the typo?
 
-- a) It only sees what’s in the chat, and the page isn’t in its context window
-- b) The page is too new for it to know about
-- c) It needs a faster internet connection
-- d) It can see the page but isn’t allowed to fix it
+- a) It only sees the chat, and the page isn’t in its context window
+- b) The page is too new to be in what the AI learned from
+- c) It needs a faster internet connection to open the page
+- d) It can see the page but isn’t allowed to change any typos
 
-**Correct answer:** a) It only sees what’s in the chat, and the page isn’t in its context window
+**Correct answer:** a) It only sees the chat, and the page isn’t in its context window
 
 **Why:** A chatbot can’t see this site, your files, or your screen unless you paste them into the chat.
 
 **Question.** A long AI chat keeps ignoring a rule you gave at the start. What’s the most useful fix?
 
 - a) Start a fresh chat with a short summary and the current file
-- b) Repeat the rule in ALL CAPS
-- c) Paste the whole chat back in
-- d) Keep going; it will catch up
+- b) Repeat the rule in ALL CAPS and add “this is important”
+- c) Paste the whole earlier chat back in as one big message
+- d) Keep going: it will catch up once the chat gets longer
 
 **Correct answer:** a) Start a fresh chat with a short summary and the current file
 
@@ -7848,12 +7848,12 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** For a small, clear job, why not just use the biggest model on maximum effort?
 
-- a) More isn’t always better: less is faster, uses less, and does just as well
-- b) The biggest model gets small jobs wrong
-- c) Maximum effort turns off the context window
-- d) Big models refuse small jobs
+- a) More isn’t better: less is faster, uses less, and works as well
+- b) The biggest model tends to get small jobs wrong more often
+- c) Maximum effort turns off the context window for the chat
+- d) Big models refuse to do small jobs because they’re too simple
 
-**Correct answer:** a) More isn’t always better: less is faster, uses less, and does just as well
+**Correct answer:** a) More isn’t better: less is faster, uses less, and works as well
 
 **Why:** Bigger models and more thinking effort use more. Save them for hard problems.
 
@@ -7877,43 +7877,43 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** Which is an environmental cost of using AI?
 
-- a) Data centers use electricity, and water for cooling
-- b) Each chat prints a paper copy
-- c) It wears out your keyboard
-- d) There isn’t one; it all runs on your phone
+- a) Answers run in data centers that use electricity and cooling water
+- b) Answers run on your own phone, so there is no shared energy cost
+- c) Only training uses energy; answering a prompt uses none
+- d) Bigger models and longer thinking use the same energy as small ones
 
-**Correct answer:** a) Data centers use electricity, and water for cooling
+**Correct answer:** a) Answers run in data centers that use electricity and cooling water
 
 **Why:** Every answer runs in a data center. Bigger models and more thinking use more electricity and water.
 
 **Question.** An AI writes a confident summary about a group of people. What’s the best habit?
 
-- a) Check it: AI can repeat the bias in what it learned from, and still sound sure
-- b) Trust it, since it sounds confident
-- c) Ask it to sound less confident
-- d) Make the prompt longer
+- a) Check it: AI can repeat bias from what it learned and still sound sure
+- b) Trust it, since a confident tone means the AI checked its sources
+- c) Ask it to rewrite the summary so it sounds a little less confident
+- d) Make the prompt longer, since longer prompts remove bias from answers
 
-**Correct answer:** a) Check it: AI can repeat the bias in what it learned from, and still sound sure
+**Correct answer:** a) Check it: AI can repeat bias from what it learned and still sound sure
 
 **Why:** AI learns from human writing and picks up its bias, and it sounds just as sure when it’s one-sided. Be most careful about people.
 
 **Question.** Which of these is fine to paste into an AI chat?
 
-- a) Your own question about how phantom power works
-- b) A classmate’s name and phone number
-- c) A recording room’s door code
-- d) A recording of a performer, without asking them
+- a) Your own general question about how phantom power works
+- b) A classmate’s name and phone number from the group chat
+- c) The recording room’s door code, to help it write instructions
+- d) A recording of a performer, without asking them first
 
-**Correct answer:** a) Your own question about how phantom power works
+**Correct answer:** a) Your own general question about how phantom power works
 
 **Why:** Never paste private things (names, codes, passwords, recordings of people): once it’s sent, you can’t take it back.
 
 **Question.** You used AI to help with something you hand in. What does this course ask of you?
 
 - a) Say that you used it, and own the result, mistakes included
-- b) Nothing, as long as it’s correct
-- c) Blame the AI for any mistakes
-- d) Delete the chat so nobody can tell
+- b) Nothing, as long as the final answer turns out to be correct
+- c) Point to the AI as the source if any mistakes show up
+- d) Delete the chat history so the use can’t be traced back
 
 **Correct answer:** a) Say that you used it, and own the result, mistakes included
 
@@ -7933,9 +7933,9 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 **Question.** Which prompt gets help from AI without cheating?
 
 - a) “Help me understand this without giving me the answers.”
-- b) “Write my answers for me.”
-- c) “Do the refresher for me.”
-- d) “Just give me the letters.”
+- b) “Write my answers for me, in my voice, so it sounds like me.”
+- c) “Do the refresher for me, and explain each answer you pick.”
+- d) “Just give me the letters, and I’ll check them in the notes.”
 
 **Correct answer:** a) “Help me understand this without giving me the answers.”
 
@@ -7949,32 +7949,32 @@ Taught in Lecture 8: Vibecoding 1: This Site, AI, and Bad Webapps.
 
 **Question.** Which prompt makes the best use of a limited prompt budget?
 
-- a) “On my phone the Start button does nothing; on my laptop it works. Fix only that.”
-- b) “make it better”
-- c) “add more features and fix the bugs”
-- d) “try again”
+- a) “The Start button does nothing on my phone but works on my laptop. Fix only that.”
+- b) “make it better and cleaner, and tidy the whole design while you’re at it”
+- c) “add more features, and fix whatever bugs you find along the way”
+- d) “try again, but this time do a much better job than before”
 
-**Correct answer:** a) “On my phone the Start button does nothing; on my laptop it works. Fix only that.”
+**Correct answer:** a) “The Start button does nothing on my phone but works on my laptop. Fix only that.”
 
 **Why:** One specific change, plus what you saw. Vague prompts spend a turn and get a guess back.
 
 **Question.** Your bad webapp looks great in the AI’s reply. When is it done?
 
-- a) When you’ve opened it yourself, on a phone too, and it does what you asked
-- b) When the AI says it works
-- c) When the code is long enough
-- d) When you’ve copied the code
+- a) When you’ve opened it yourself, on a phone too, and it works
+- b) When the AI says it works and shows you a screenshot of it
+- c) When the code is long enough to cover everything you asked
+- d) When you’ve copied the code into your repo and committed it
 
-**Correct answer:** a) When you’ve opened it yourself, on a phone too, and it does what you asked
+**Correct answer:** a) When you’ve opened it yourself, on a phone too, and it works
 
 **Why:** AI sounds equally confident when it’s right and when it’s wrong. It’s done when a person has checked it.
 
 **Question.** Your last prompt was “it doesn’t work.” What makes a better one?
 
 - a) Say exactly what you saw, and where: “Tapping Start does nothing on my phone”
-- b) Say it louder: “IT STILL DOESN’T WORK”
-- c) Ask for three new features at once
-- d) Paste the code back with no message
+- b) Say it louder, in capitals, so the AI knows it’s urgent: “IT STILL DOESN’T WORK”
+- c) Ask for three new features at once, so it rewrites the code and fixes it too
+- d) Paste all of the code back with no message, so it can find the problem itself
 
 **Correct answer:** a) Say exactly what you saw, and where: “Tapping Start does nothing on my phone”
 
@@ -7999,12 +7999,12 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** What does a DI box do?
 
-- a) Turns an instrument or unbalanced source into a balanced, mic-level signal
-- b) Adds phantom power to a microphone that doesn’t have any
-- c) Raises a line-level signal to speaker level
-- d) Combines several stage inputs into one channel
+- a) Makes an unbalanced source a balanced mic-level one
+- b) Adds phantom power to a mic that has none of its own
+- c) Raises a line-level signal up to speaker level
+- d) Combines several stage inputs into a single channel
 
-**Correct answer:** a) Turns an instrument or unbalanced source into a balanced, mic-level signal
+**Correct answer:** a) Makes an unbalanced source a balanced mic-level one
 
 **Why:** A DI takes an instrument or unbalanced source and gives the mixer a balanced, low-impedance, mic-level signal that can run a long way without picking up noise.
 
@@ -8071,23 +8071,23 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** A laptop’s headphone jack goes straight into the stage box, and that channel hums. What’s the fix?
 
-- a) Put it through a DI and try the ground lift
+- a) Use a DI and try its ground lift
 - b) Raise the gain to cover the hum
-- c) Use a longer cable
+- c) Use a longer cable to the stage box
 - d) Turn on phantom power for that channel
 
-**Correct answer:** a) Put it through a DI and try the ground lift
+**Correct answer:** a) Use a DI and try its ground lift
 
 **Why:** A headphone jack is unbalanced. A short run may work without a DI, but when it hums, a DI with a ground lift is the fix.
 
 **Question.** At the Electroacoustic Showcase, several laptops and interfaces went straight into the stage box with no DI and sounded fine. What’s the takeaway?
 
-- a) A DI isn’t always required, but bring them and line check every source
-- b) Digital stage boxes have made DI boxes unnecessary
-- c) Only microphones ever need a DI
-- d) Never put a DI before a stage box
+- a) A DI isn’t always required, but bring them and check every source
+- b) Digital stage boxes have made DI boxes obsolete everywhere
+- c) Only microphones ever need a DI box in any rig
+- d) A DI should never be placed ahead of a stage box
 
-**Correct answer:** a) A DI isn’t always required, but bring them and line check every source
+**Correct answer:** a) A DI isn’t always required, but bring them and check every source
 
 **Why:** A DI is usually a good idea, not always a requirement. It won’t always work without one, so bring DIs and check every source.
 
@@ -8099,12 +8099,12 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** What’s the main difference between an analog snake and a digital stage box?
 
-- a) A stage box has preamps and converters on stage and sends many channels down one network cable; a snake is many cables in one jacket
-- b) A snake has preamps on stage; a stage box is just a bundle of cables
-- c) A stage box handles one or two channels; a snake handles many
-- d) There is no difference: they’re two names for one thing
+- a) A stage box digitizes on stage and sends many channels down one cable
+- b) A snake has preamps on stage; a stage box is only a bundle of cables
+- c) A stage box handles one or two channels; a snake handles many more
+- d) Stage box and snake are two names for exactly one piece of gear
 
-**Correct answer:** a) A stage box has preamps and converters on stage and sends many channels down one network cable; a snake is many cables in one jacket
+**Correct answer:** a) A stage box digitizes on stage and sends many channels down one cable
 
 **Why:** A snake is long cables bundled together and doesn’t change the signal. A digital stage box digitizes it on stage and sends it to the console over a network cable (AES50, Dante).
 
@@ -8132,12 +8132,12 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** Someone asks you to “grab the stage box.” Why might you ask which one they mean?
 
-- a) People also call the stage end of an analog snake a “stage box”
-- b) Every DI box is also called a stage box
-- c) “Stage box” means the mixer itself
-- d) Stage boxes only exist in Dante systems
+- a) The XLR end of an analog snake is also called one
+- b) Every DI box is also called a stage box on a gig
+- c) “Stage box” always means the mixing console itself
+- d) Stage boxes only exist in Dante-based digital systems
 
-**Correct answer:** a) People also call the stage end of an analog snake a “stage box”
+**Correct answer:** a) The XLR end of an analog snake is also called one
 
 **Why:** The words overlap: the box of XLR jacks at the stage end of an analog snake gets called a stage box too. Ask.
 
@@ -8174,7 +8174,7 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 - a) Consistency
 - b) Alphabetical order
 - c) Loudest source first
-- d) Whatever order the cables reach the stage
+- d) Whatever order the cables happen to reach the stage
 
 **Correct answer:** a) Consistency
 
@@ -8182,12 +8182,12 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** In the common live layout, where do vocals usually go?
 
-- a) After the instruments: lead vocal, then backing vocals
-- b) On channels 1 and 2, before the drums
-- c) Between the kick and the snare
-- d) Wherever there’s an open channel
+- a) After the instruments, lead then backing
+- b) On channels 1 and 2, ahead of the drums
+- c) Between the kick and the snare channels
+- d) Wherever an open channel is available
 
-**Correct answer:** a) After the instruments: lead vocal, then backing vocals
+**Correct answer:** a) After the instruments, lead then backing
 
 **Why:** A common layout runs drums, bass, guitars, keys/playback, lead vocal, backing vocals, then special sources.
 
@@ -8199,12 +8199,12 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** How do you decide whether something needs a label?
 
-- a) Label what someone can’t figure out in five seconds
-- b) Label everything, no exceptions
-- c) Label only the expensive gear
-- d) Label only what belongs to you
+- a) Label what someone can’t figure out in seconds
+- b) Label everything, with no exceptions at all
+- c) Label only the expensive gear on stage
+- d) Label only the gear that belongs to you
 
-**Correct answer:** a) Label what someone can’t figure out in five seconds
+**Correct answer:** a) Label what someone can’t figure out in seconds
 
 **Why:** Not everything needs a label. Label what the next person can’t figure out at a glance.
 
@@ -8221,12 +8221,12 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** Two devices on a shared cart have power supplies that look alike. Why label them?
 
-- a) The wrong supply can fit the plug and still be wrong for the device
-- b) So nobody borrows them
-- c) Power supplies must be labeled by law
-- d) So the speakers know which one to use
+- a) A supply that fits the plug can still have the wrong voltage or polarity
+- b) Labels show which supply is AC and which is DC, since only one type fits
+- c) So the supplies get powered on in the right order at the start of the show
+- d) So the loudest device gets the supply with the highest amperage rating
 
-**Correct answer:** a) The wrong supply can fit the plug and still be wrong for the device
+**Correct answer:** a) A supply that fits the plug can still have the wrong voltage or polarity
 
 **Why:** Using the wrong power supply because the plug fits is a classic mistake. Keep each supply with its own device.
 
@@ -8239,23 +8239,23 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** What does a channel’s gain (trim) set?
 
-- a) The level early in the channel path, before everything else
+- a) The level at the start of the channel path
 - b) How much of the channel goes to Main L/R
-- c) The volume of the main speakers
-- d) Only the level in the monitor mix
+- c) The volume of the main speakers in the room
+- d) Only the level of the channel in the monitor mix
 
-**Correct answer:** a) The level early in the channel path, before everything else
+**Correct answer:** a) The level at the start of the channel path
 
 **Why:** Gain sets the level at the start of the channel. The fader sets how much of that prepared channel goes into a destination mix.
 
 **Question.** A singer’s monitor send is pre-fader. Mid-show, FOH turns that vocal’s gain up. What happens?
 
-- a) The vocal gets louder in the monitor too, and in Main and PFL
+- a) The vocal gets louder in the monitor, Main, and PFL
 - b) Only the Main mix changes; the monitor stays the same
 - c) Nothing changes until the fader moves
 - d) Only the PFL level changes
 
-**Correct answer:** a) The vocal gets louder in the monitor too, and in Main and PFL
+**Correct answer:** a) The vocal gets louder in the monitor, Main, and PFL
 
 **Why:** Gain is upstream of everything. Pre-fader sends ignore the fader, but not the gain, so changing gain changes every mix at once.
 
@@ -8273,9 +8273,9 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 **Question.** What goes wrong when a channel’s gain is set too high?
 
 - a) The preamp can clip before the fader can fix it
-- b) The fader stops working
-- c) The channel gets noisy, but never distorts
-- d) The monitor sends switch off
+- b) The fader stops responding to moves
+- c) The channel gets noisy but never distorts
+- d) The monitor sends switch themselves off
 
 **Correct answer:** a) The preamp can clip before the fader can fix it
 
@@ -8286,7 +8286,7 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 - a) That channel’s gain/trim
 - b) That channel’s fader
 - c) The Main L/R master
-- d) The PFL button
+- d) The PFL button on that channel
 
 **Correct answer:** a) That channel’s gain/trim
 
@@ -8301,9 +8301,9 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 **Question.** What question does a line check answer?
 
 - a) Does every input arrive on the right channel, with signal?
-- b) Does the mix sound great?
-- c) Are the performers ready to start?
-- d) Will the set finish on time?
+- b) Does the mix sound balanced enough that the audience will enjoy it?
+- c) Are the performers warmed up and ready to start the set?
+- d) Will the full set finish on time without any stage changes?
 
 **Correct answer:** a) Does every input arrive on the right channel, with signal?
 
@@ -8312,9 +8312,9 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 **Question.** Which of these is a sound check, not a line check?
 
 - a) Setting gain, tone, and monitor mixes with the performers playing
-- b) Each singer says “check” into their mic
-- c) Confirming the laptop arrives on its two channels
-- d) Finding the one channel that’s muted
+- b) Each singer says “check” into their mic, one channel at a time
+- c) Confirming the laptop arrives on both of its channels with signal
+- d) Finding the one channel that’s muted before doors open
 
 **Correct answer:** a) Setting gain, tone, and monitor mixes with the performers playing
 
@@ -8322,21 +8322,21 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** Doors open in ten minutes. The band sound checked this afternoon. What do you do now?
 
-- a) A quick line check
-- b) A full sound check
-- c) Nothing: it was checked this afternoon
-- d) Have the band run their first song
+- a) A quick line check of every input, now
+- b) A full sound check with the whole band
+- c) Nothing: the afternoon check still covers it
+- d) Have the band play their first song through
 
-**Correct answer:** a) A quick line check
+**Correct answer:** a) A quick line check of every input, now
 
 **Why:** A line check happens every time, even right before doors. It takes minutes and catches whatever changed since.
 
 **Question.** Why is a sound check not a rehearsal?
 
 - a) It’s for setting up the system, not for running the set
-- b) Sound checks are only for drummers
-- c) A rehearsal needs an audience
-- d) Sound checks happen without the performers
+- b) Sound checks happen without the performers, so nothing is played
+- c) A rehearsal needs an audience, and sound checks never have one
+- d) Sound checks cover only the drums, so the rest of the band waits
 
 **Correct answer:** a) It’s for setting up the system, not for running the set
 
@@ -8351,9 +8351,9 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 **Question.** Resetting a station: what gets turned off first?
 
 - a) The amplified speakers
-- b) The mixer
-- c) The stage box
-- d) The microphones
+- b) The mixer’s main outputs
+- c) The stage box and snake
+- d) The microphones on stage
 
 **Correct answer:** a) The amplified speakers
 
@@ -8361,19 +8361,19 @@ Taught in Lecture 9: Live Sound Part 3: System Workflow, Patching, Gain Staging,
 
 **Question.** During a reset, when is it OK to lower faders instead of just muting?
 
-- a) When you know where they belong, for example saved in a scene
-- b) Always: lowering is safer than muting
-- c) Never: faders stay where they are
-- d) Only on an analog mixer
+- a) When you know where they belong, e.g. saved in a scene
+- b) Always: lowering faders is safer than muting the channels
+- c) Never: faders must stay exactly where the last person left them
+- d) Only on an analog mixer, since digital faders can’t be recalled
 
-**Correct answer:** a) When you know where they belong, for example saved in a scene
+**Correct answer:** a) When you know where they belong, e.g. saved in a scene
 
 **Why:** Mute by default. Lower levels only if you can put them back, like when the right levels are saved in a scene.
 
 **Question.** What should you avoid doing to a shared console during a reset?
 
 - a) Overwriting its saved scenes
-- b) Muting channels
+- b) Muting the channels you used
 - c) Leaving a note for the next person
 - d) Labeling what you changed
 
@@ -8389,21 +8389,21 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** In Salmon, how do the wireless mics reach the X32?
 
-- a) On LOCAL inputs: the receivers plug into the X32’s own rear panel
-- b) Through the S32 stage box, over AES50
-- c) Over Dante, from the FOH computer
-- d) Through the hall’s mains rack
+- a) On LOCAL inputs, plugged into the X32’s own rear panel
+- b) Through the S32 stage box, arriving over AES50 on CH 1–24
+- c) Over Dante, from the FOH computer’s Dante Virtual Soundcard
+- d) Through the hall’s Mix5, then on to the X32’s AUX inputs
 
-**Correct answer:** a) On LOCAL inputs: the receivers plug into the X32’s own rear panel
+**Correct answer:** a) On LOCAL inputs, plugged into the X32’s own rear panel
 
 **Why:** The wireless receivers plug into the X32 itself, so CH 1–24 are on LOCAL. The S32 brings in CH 25–32.
 
 **Question.** In Salmon, how do the mains and the wedge mixes get from the X32 out to the speakers?
 
 - a) Through the S32 stage box, down one Cat5e (AES50)
-- b) Each on its own XLR run from FOH
-- c) Through the wireless receivers
-- d) Over the hall’s Wi-Fi
+- b) Out of the X32’s rear panel on separate XLR runs
+- c) Over Dante, from the X32’s Dante card to the amps
+- d) Through the Mix5 in the hall’s mains rack alone
 
 **Correct answer:** a) Through the S32 stage box, down one Cat5e (AES50)
 
@@ -8412,9 +8412,9 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 **Question.** Every channel meter at the X32 is moving, but the hall speakers and all the wedges went silent at the same moment. What’s the most likely cause?
 
 - a) The AES50 link between the X32 and the S32
-- b) Every mic battery died at once
-- c) The channel gains are too low
-- d) Low cut is on for every channel
+- b) Low cut was switched on for every channel
+- c) Every wireless mic’s battery died at once
+- d) Every channel’s gain was lowered too far
 
 **Correct answer:** a) The AES50 link between the X32 and the S32
 
@@ -8422,12 +8422,12 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** After another event in Salmon, no wireless mic shows on the X32’s meters, though every receiver shows signal. What do you check first?
 
-- a) ROUTING → INPUT: CH 1–24 should be on LOCAL, not AES50
-- b) The amps’ level knobs
-- c) The Mix5 in the hall’s mains rack
-- d) The wedges’ speakON cables
+- a) ROUTING → INPUT: CH 1–24 should read LOCAL, not AES50
+- b) Whether the wedge speakON cables are fully seated
+- c) The Mix5 channel level in the hall’s mains rack
+- d) The amps’ level knobs, in case they were turned down
 
-**Correct answer:** a) ROUTING → INPUT: CH 1–24 should be on LOCAL, not AES50
+**Correct answer:** a) ROUTING → INPUT: CH 1–24 should read LOCAL, not AES50
 
 **Why:** If the last event left CH 1–24 on AES50, no mic arrives. Check the input routing first.
 
@@ -8439,21 +8439,21 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** Why does CME put its own speakers downstage of the band?
 
-- a) Every open mic is then behind the speakers, so feedback is much less likely
-- b) Passive speakers are louder than the hall’s
-- c) The hall’s speakers can’t play a band
-- d) It puts them closer to the X32
+- a) Open mics end up behind the speakers, so feedback is less likely
+- b) It shortens the cable run between the amps and the X32
+- c) The hall’s installed speakers can’t be used with live bands
+- d) Their speakers are louder than the hall’s installed ones
 
-**Correct answer:** a) Every open mic is then behind the speakers, so feedback is much less likely
+**Correct answer:** a) Open mics end up behind the speakers, so feedback is less likely
 
 **Why:** With the speakers in front of the band, the open mics are behind them, so feedback is much less likely.
 
 **Question.** For CME, how do you turn the hall’s installed speakers down?
 
 - a) The LEVEL of the Mix5 channel the S32 comes in on
-- b) The Mix5’s MAIN MIX knob
-- c) The X32’s MAIN fader
-- d) Unplug the cables in the hall’s mains rack
+- b) The Mix5’s MAIN MIX knob, which sets the whole output
+- c) The X32’s MAIN fader, brought all the way down
+- d) Unplug the S32 cables from the hall’s mains rack
 
 **Correct answer:** a) The LEVEL of the Mix5 channel the S32 comes in on
 
@@ -8462,9 +8462,9 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 **Question.** Which amp drives CME’s two downstage Yamaha speakers?
 
 - a) The Crown at the bottom of the amp rack
-- b) The Crown in the hall’s mains rack
-- c) The NX3000
-- d) The Mackie Mix5
+- b) The Mackie Mix5 in the hall’s mains rack
+- c) The NX3000 that drives the Vocal Jazz wedges
+- d) The Crown in the hall’s mains rack
 
 **Correct answer:** a) The Crown at the bottom of the amp rack
 
@@ -8473,9 +8473,9 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 **Question.** Besides carrying the X32’s mains, what is the Mackie Mix5 in Salmon’s mains rack used for?
 
 - a) Letting a teacher plug a laptop or phone into the hall’s speakers
-- b) Powering the passive wedges
-- c) Recording the concert
-- d) Sending a mix to the wedges
+- b) Powering the passive wedges on stage from the mains rack
+- c) Recording a backup of the concert from the mains signal
+- d) Sending a separate monitor mix to the wedges on stage
 
 **Correct answer:** a) Letting a teacher plug a laptop or phone into the hall’s speakers
 
@@ -8490,9 +8490,9 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 **Question.** How are Vocal Jazz’s three wedges fed?
 
 - a) One mix, one amp channel, the wedges in a daisy chain
-- b) Three mixes on three amp channels
-- c) Each wedge straight from the X32 on its own XLR
-- d) From the hall’s mains rack
+- b) Each wedge straight from the X32 on its own XLR
+- c) Three mixes on three amp channels, one per wedge
+- d) From the hall’s mains rack, shared with the house speakers
 
 **Correct answer:** a) One mix, one amp channel, the wedges in a daisy chain
 
@@ -8500,21 +8500,21 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** Why doesn’t CME daisy-chain its three wedges?
 
-- a) Every wedge in a chain plays the same mix, and CME has three different mixes
-- b) speakON cables can’t be chained
-- c) CME’s wedges are wireless
-- d) The X32 only allows one wedge per output
+- a) A chain gives every wedge the same mix, and CME needs three mixes
+- b) CME’s wedges are wireless, so no cables connect them
+- c) speakON cables can’t be chained from one wedge to the next
+- d) The X32 only allows one wedge per output, whatever the amp
 
-**Correct answer:** a) Every wedge in a chain plays the same mix, and CME has three different mixes
+**Correct answer:** a) A chain gives every wedge the same mix, and CME needs three mixes
 
 **Why:** A daisy chain carries one mix. Three mixes need three amp channels.
 
 **Question.** What goes between an amp’s output and a passive 1/4" wedge?
 
 - a) A thick 1/4" speaker cable
-- b) A thin 1/4" instrument cable
-- c) An XLR cable
-- d) A Cat5e cable
+- b) A Cat5e network cable
+- c) An XLR microphone cable
+- d) A thin 1/4" instrument cable
 
 **Correct answer:** a) A thick 1/4" speaker cable
 
@@ -8523,9 +8523,9 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 **Question.** In Vocal Jazz’s monitor path, what does the XLR from S32 OUT 1 to the NX3000 carry?
 
 - a) The wedge mix, at line level
-- b) The amp’s power, to the wedges
-- c) 48V phantom power
-- d) The mains
+- b) 48V phantom power for the amp’s input stage
+- c) The amp’s power, out to the wedges
+- d) AC mains power to run the amp
 
 **Correct answer:** a) The wedge mix, at line level
 
@@ -8539,12 +8539,12 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** A singer wants more of their own voice in their wedge, but not louder in the house. Which control do you change?
 
-- a) That channel’s send level to the wedge’s mix
-- b) The channel’s fader
-- c) The channel’s GAIN
-- d) The MAIN master
+- a) That channel’s send to the wedge’s mix
+- b) The channel’s fader level in the mains
+- c) The channel’s GAIN control at the input
+- d) The MAIN master level on the console
 
-**Correct answer:** a) That channel’s send level to the wedge’s mix
+**Correct answer:** a) That channel’s send to the wedge’s mix
 
 **Why:** The fader sets the mains; the send sets each wedge. On the X32, SENDS ON FADERS.
 
@@ -8562,9 +8562,9 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 **Question.** When are the amps’ level knobs set at a Salmon gig?
 
 - a) Once, during the music test, then left alone
-- b) During every song, as the music changes
-- c) Only if a wedge feeds back
-- d) After the show, for the next gig
+- b) Whenever a singer asks for more in their wedge
+- c) At the end of the show, ready for the next gig
+- d) Continuously during the show, as the mix changes
 
 **Correct answer:** a) Once, during the music test, then left alone
 
@@ -8573,9 +8573,9 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 **Question.** The channel has signal and is sent to a wedge mix, but that wedge is silent. Which stage is easy to forget?
 
 - a) The mix’s bus master: up and unmuted
-- b) The channel’s low cut
-- c) The channel’s pan
-- d) The channel’s 48V
+- b) The channel’s low-cut filter setting
+- c) The channel’s pan position in the mix
+- d) The channel’s 48V phantom switch
 
 **Correct answer:** a) The mix’s bus master: up and unmuted
 
@@ -8589,12 +8589,12 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** Why does every Vocal Jazz wireless channel get the same gain (30 dB)?
 
-- a) So the group balances itself, like an ensemble should
-- b) So the meters all line up
-- c) Because the X32 can’t set different gains
-- d) So the wedges get louder
+- a) So the group balances itself, the way an ensemble should
+- b) So the gate threshold works the same on every channel
+- c) So every singer’s meter peaks at exactly the same level
+- d) Because the X32 can only set one gain for all wireless channels
 
-**Correct answer:** a) So the group balances itself, like an ensemble should
+**Correct answer:** a) So the group balances itself, the way an ensemble should
 
 **Why:** With identical gains, the balance is the singers’ own. A quiet singer is a conversation with the director, not a knob.
 
@@ -8611,21 +8611,21 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** Why save CME’s levels on a level sheet, an input list, a saved scene, or photos?
 
-- a) So the gains stay the same from soundcheck through rehearsal and the show
-- b) So the band can grade the engineer
-- c) So the amps can be set from it
-- d) So the house speakers stay off
+- a) So the gains stay the same from soundcheck to the show
+- b) So the next gig’s engineers can reuse them as defaults
+- c) So the band can review how the engineer set them
+- d) So the house and wedge amps can be set from the sheet
 
-**Correct answer:** a) So the gains stay the same from soundcheck through rehearsal and the show
+**Correct answer:** a) So the gains stay the same from soundcheck to the show
 
 **Why:** The point is that the gains don’t change between soundcheck and the show. Any of those ways of saving them works.
 
 **Question.** Which CME channels get 48V?
 
 - a) The piano’s two pencil condensers
-- b) The wireless handhelds
+- b) The wireless handheld mics
 - c) The SM57 on the guitar amp
-- d) None of them
+- d) None of the channels need it
 
 **Correct answer:** a) The piano’s two pencil condensers
 
@@ -8634,9 +8634,9 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 **Question.** What processing do the Vocal Jazz wireless channels get?
 
 - a) Low cut at 80 Hz, and no gate or compressor
-- b) A compressor on every mic
-- c) A gate on every mic
-- d) Nothing at all, not even low cut
+- b) No processing at all, not even a low cut
+- c) Low cut at 80 Hz plus a light compressor on every mic
+- d) A gate on every mic, with no low cut applied
 
 **Correct answer:** a) Low cut at 80 Hz, and no gate or compressor
 
@@ -8650,32 +8650,32 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** In Salmon, what goes through the mains and each wedge before anyone talks into a mic?
 
-- a) Music you know
-- b) The first singer’s mic
-- c) A talkback mic
-- d) Nothing: the mics are checked first
+- a) Music you know, played at a modest level
+- b) The first singer’s mic, at a low level
+- c) Nothing: the mics are checked first, one at a time
+- d) Pink noise at full level to test every speaker
 
-**Correct answer:** a) Music you know
+**Correct answer:** a) Music you know, played at a modest level
 
 **Why:** Music you know proves the whole path, and sets a rough level, before a mic can feed back.
 
 **Question.** Music is playing through a wedge and you can hear it. Is that wedge checked?
 
-- a) Not yet: check the level too, on the meter and by how loud it feels on stage
-- b) Yes, hearing it is enough
-- c) Only once all three wedges play
-- d) Only after the singers arrive
+- a) Not yet: check the level too, on the meter and by how loud it is
+- b) Yes: hearing music from it is enough to call it checked
+- c) Only once all three wedges are playing at the same time
+- d) Only after the singers arrive and say they can hear it
 
-**Correct answer:** a) Not yet: check the level too, on the meter and by how loud it feels on stage
+**Correct answer:** a) Not yet: check the level too, on the meter and by how loud it is
 
 **Why:** Each wedge is checked for signal and for level. Hearing it is step one.
 
 **Question.** A singer is clearly in the mains but missing from the wedges. Where do you look?
 
 - a) The monitor path: the send, the mix, the amp, the cables
-- b) The mic’s battery
-- c) The mic’s mute button
-- d) ROUTING → INPUT
+- b) ROUTING → INPUT, in case the channel is on AES50
+- c) The mic’s battery and mute button on the transmitter
+- d) The channel’s GAIN, since it’s probably set too low
 
 **Correct answer:** a) The monitor path: the send, the mix, the amp, the cables
 
@@ -8683,12 +8683,12 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** Before you play music through each wedge, what do you turn down?
 
-- a) The house, so you hear only the stage
-- b) The wedges
-- c) The amps
-- d) The test music
+- a) The house, so you hear only the wedge on stage
+- b) The test music, so the wedges don’t feed back
+- c) The amps’ level knobs, so nothing is too loud
+- d) The wedges, so you can hear the house alone
 
-**Correct answer:** a) The house, so you hear only the stage
+**Correct answer:** a) The house, so you hear only the wedge on stage
 
 **Why:** House down, then music through each wedge, so what you hear is the wedge.
 
@@ -8711,12 +8711,12 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** What’s the difference between a fork and a clone?
 
-- a) A fork is a copy on GitHub; a clone is a copy on your computer
-- b) They’re the same thing
-- c) A fork is on your computer; a clone is on GitHub
-- d) A clone is a pull request
+- a) A fork is a copy on GitHub; a clone is on your computer
+- b) A fork is a copy on your computer; a clone is on GitHub
+- c) They’re the same: both make a copy on your own computer
+- d) A clone is a pull request sent to the repo’s owner
 
-**Correct answer:** a) A fork is a copy on GitHub; a clone is a copy on your computer
+**Correct answer:** a) A fork is a copy on GitHub; a clone is on your computer
 
 **Why:** Fork: your own copy on GitHub. Clone: a copy on your computer.
 
@@ -8739,21 +8739,21 @@ Taught in Lecture 10: Salmon FOH Deep Dive: Signal Flow and Gain Staging.
 
 **Question.** What do you find at github.com/your-username?
 
-- a) Your GitHub account: your repos, their code and history
-- b) Your published website
-- c) Only your pull requests
-- d) Your GitHub Pages settings
+- a) Your GitHub profile and repos: the code and its history
+- b) Your published website, the pages visitors actually see
+- c) Only your open pull requests and their comments
+- d) Your GitHub Pages settings and custom-domain options
 
-**Correct answer:** a) Your GitHub account: your repos, their code and history
+**Correct answer:** a) Your GitHub profile and repos: the code and its history
 
 **Why:** Same username, two addresses: github.com/you is the code; you.github.io is the site.
 
 **Question.** What do you find at your-username.github.io?
 
 - a) Websites published from your repos with GitHub Pages
-- b) Your repos’ code and history
-- c) Your account settings
-- d) A list of your forks
+- b) Your repos' code and their whole history of commits
+- c) Your account settings, including your profile picture
+- d) A list of the repos you forked from other people
 
 **Correct answer:** a) Websites published from your repos with GitHub Pages
 
@@ -8790,9 +8790,9 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 **Question.** What does a coding agent do that a chat app leaves to you?
 
 - a) Edits the repo’s files, runs the tests, and commits
-- b) Answers questions in plain language
-- c) Explains what a piece of code does
-- d) Writes a first draft you copy somewhere
+- b) Answers questions in plain language and explains errors
+- c) Explains what a block of code does, line by line
+- d) Writes a first draft that you paste into your files
 
 **Correct answer:** a) Edits the repo’s files, runs the tests, and commits
 
@@ -8800,12 +8800,12 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** What is a cloud session?
 
-- a) Claude Code running on a computer in the cloud, editing the GitHub repo, even from your phone
-- b) A chat saved to your Google Drive
-- c) A website published with GitHub Pages
-- d) A backup of your laptop’s files
+- a) Claude Code on a computer in the cloud, editing your repo, even from your phone
+- b) A chat with an AI that is saved to your Google Drive so you can find it later
+- c) A website that GitHub Pages publishes from your repo after every commit
+- d) A backup of your laptop’s files that is stored on a server in the cloud
 
-**Correct answer:** a) Claude Code running on a computer in the cloud, editing the GitHub repo, even from your phone
+**Correct answer:** a) Claude Code on a computer in the cloud, editing your repo, even from your phone
 
 **Why:** A cloud session runs the coding agent on a cloud computer, so you can change a repo from a phone.
 
@@ -8818,9 +8818,9 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 **Question.** When Vocal Jazz is a recording session, which mics get added?
 
 - a) Two condensers on the piano and a stereo pair of room mics
-- b) Three more wireless handhelds
-- c) A kick and snare mic
-- d) A boundary mic on each wedge
+- b) A kick mic, a snare mic, and two overhead condensers
+- c) Three more wireless handhelds for the soloists
+- d) A boundary mic on every wedge, patched into the S32
 
 **Correct answer:** a) Two condensers on the piano and a stereo pair of room mics
 
@@ -8828,21 +8828,21 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** In the Vocal Jazz recording variation, where do the piano and room mics plug in?
 
-- a) The S32 stage box
-- b) The X32’s rear panel, with the wireless receivers
-- c) The FOH Mac mini
-- d) The Mix5 in the hall’s mains rack
+- a) Into the S32 stage box, next to the piano
+- b) Into the Mix5 in the hall’s mains rack
+- c) Into the X32’s rear panel, beside the wireless receivers
+- d) Into the FOH Mac mini’s audio interface
 
-**Correct answer:** a) The S32 stage box
+**Correct answer:** a) Into the S32 stage box, next to the piano
 
 **Why:** The added mics go into the S32. From there: AES50 → the X32 → Dante → Logic.
 
 **Question.** What path does a Vocal Jazz recording take from the S32 to Logic?
 
 - a) S32 → AES50 → X32 → Dante → Logic on the FOH Mac mini
-- b) S32 → USB → Logic
-- c) S32 → Mix5 → Logic
-- d) S32 → wedges → Logic
+- b) S32 → USB → Logic on the FOH Mac mini
+- c) S32 → NX3000 → AES50 → Logic on the FOH Mac mini
+- d) S32 → Mix5 → Dante → Logic on the FOH Mac mini
 
 **Correct answer:** a) S32 → AES50 → X32 → Dante → Logic on the FOH Mac mini
 
@@ -8851,9 +8851,9 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 **Question.** The pencil condensers on the piano show no signal at all. What’s the first thing to check?
 
 - a) 48V phantom power on their channels
-- b) The wedge mix
-- c) The Mix5’s LEVEL
-- d) The channels’ pan
+- b) The wedge’s monitor mix level
+- c) The Mix5’s LEVEL knob setting
+- d) The channels’ pan settings
 
 **Correct answer:** a) 48V phantom power on their channels
 
@@ -8867,21 +8867,21 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** You make 40 new tracks in Logic for a multitrack. How do you give them inputs 1 to 40 in order?
 
-- a) Start at Input 1 with Ascending on
-- b) Set every track to Input 1
-- c) Pick each input by hand after recording
-- d) Leave the inputs on their defaults
+- a) Set the first track to Input 1 with Ascending on
+- b) Leave the inputs on their defaults and rename tracks
+- c) Pick each track’s input by hand after recording
+- d) Set every track to Input 1 and fix it after recording
 
-**Correct answer:** a) Start at Input 1 with Ascending on
+**Correct answer:** a) Set the first track to Input 1 with Ascending on
 
 **Why:** Ascending gives track n input n, so the tracks match the input list.
 
 **Question.** You press Record and one track records nothing, though its meter moves. What’s the likely cause?
 
 - a) That track wasn’t record enabled
-- b) Its input was set with Ascending
-- c) Its fader was too low
-- d) It was panned center
+- b) Its fader is turned down too low
+- c) The project tempo is set too low
+- d) Its pan was left at center
 
 **Correct answer:** a) That track wasn’t record enabled
 
@@ -8889,23 +8889,23 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** For a Dante multitrack from a mixer, which two settings both have to be right?
 
-- a) The mixer’s routing to Dante, and each track’s input in Logic
-- b) The wedge mixes and the main fader
-- c) The pan and the EQ
-- d) The buffer size and the tempo
+- a) The mixer’s Dante routing, and each Logic track’s input
+- b) The buffer size and tempo of the Logic project
+- c) The wedge mixes on stage and the main fader’s position
+- d) The pan law and EQ on each Logic channel strip
 
-**Correct answer:** a) The mixer’s routing to Dante, and each track’s input in Logic
+**Correct answer:** a) The mixer’s Dante routing, and each Logic track’s input
 
 **Why:** The mixer decides what goes onto Dante; Logic’s inputs decide which track gets which channel.
 
 **Question.** In a 14-track test recording, the cello is on the Viola track and the viola on the Cello track. Where do you look?
 
-- a) The tracks’ inputs in Logic (or which XLR is in which input)
-- b) The cello’s GAIN
-- c) 48V on that bank
-- d) The headphone mix
+- a) The tracks' inputs in Logic, or which XLR is in which input
+- b) The cello’s GAIN, which is set too high for its track
+- c) 48V phantom power on that bank of inputs
+- d) The headphone mix the players are listening to
 
-**Correct answer:** a) The tracks’ inputs in Logic (or which XLR is in which input)
+**Correct answer:** a) The tracks' inputs in Logic, or which XLR is in which input
 
 **Why:** Input n should feed track n. Swapped sources mean a swapped input or a swapped cable, not a level problem.
 
@@ -8917,12 +8917,12 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** Vocal Jazz, Mariachi, and CME all use the same X32, S32, and default routing. What mostly changes between them?
 
-- a) The outputs: the house speakers and the wedges
-- b) The console
-- c) The input routing
-- d) Which room the gig is in
+- a) The outputs: where the house and wedge mixes go
+- b) The console, since each gig brings its own mixer
+- c) The input routing, since every ensemble patches its own
+- d) The wireless receivers, which differ for each group
 
-**Correct answer:** a) The outputs: the house speakers and the wedges
+**Correct answer:** a) The outputs: where the house and wedge mixes go
 
 **Why:** Same rig. What changes is where the mixes go: the house and the wedges.
 
@@ -8940,9 +8940,9 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 **Question.** The night after CME, Mariachi’s X32 MAIN meters move but the hall’s speakers are silent. What’s the likely cause?
 
 - a) CME left the hall’s speakers turned down at the Mix5
-- b) A wireless receiver is off
-- c) The wedges are on the wrong mixes
-- d) The S32 lost power
+- b) The X32’s phantom power was left off after CME
+- c) The wireless mics were left on the wrong receiver channels
+- d) The wedge mixes were left on the wrong mix numbers
 
 **Correct answer:** a) CME left the hall’s speakers turned down at the Mix5
 
@@ -8967,32 +8967,32 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** At Mariachi, which output carries MIX 5?
 
-- a) Output 5
-- b) Output 1
-- c) Output 15
-- d) Whichever output is free
+- a) S32 output 5, matching the mix number
+- b) S32 output 1, where every mix starts
+- c) S32 output 15, offset by ten from the mix number
+- d) Whichever S32 output is free at setup
 
-**Correct answer:** a) Output 5
+**Correct answer:** a) S32 output 5, matching the mix number
 
 **Why:** MIX n on output n, so nobody has to guess which knob is whose.
 
 **Question.** A passive wedge only has a 1/4" jack. Which amp in Salmon’s rack can drive it?
 
-- a) The Crown: its outputs are 1/4"
-- b) A KM750: its outputs are speakON
-- c) The S32, straight from an output
-- d) The Mix5
+- a) The Crown, because its outputs are 1/4" jacks
+- b) The S32, straight from any of its outputs
+- c) The Mackie Mix5, from its line outputs
+- d) A KM750, because its outputs are speakON
 
-**Correct answer:** a) The Crown: its outputs are 1/4"
+**Correct answer:** a) The Crown, because its outputs are 1/4" jacks
 
 **Why:** Look at each wedge’s jack before you carry a cable to it.
 
 **Question.** At Mariachi, what matters most if time is short?
 
 - a) The two vocal mics, in the house and in every wedge
-- b) The trumpets
-- c) A mic on every guitar
-- d) The room mics
+- b) The trumpets, in the house and in every wedge
+- c) A mic on every guitar, in the house and in every wedge
+- d) The room mics, set up for the best overall sound
 
 **Correct answer:** a) The two vocal mics, in the house and in every wedge
 
@@ -9007,9 +9007,9 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 **Question.** A handheld dies and the player gets a spare, which comes in on its own channel. What do you do?
 
 - a) Set up the spare’s channel like the dead one: gain, low cut, sends
-- b) Swap the receivers’ XLRs so the spare lands on the old channel
-- c) Turn up the dead channel’s GAIN
-- d) Move the spare to the house only
+- b) Raise the dead channel’s gain so the spare comes through it
+- c) Swap the receivers’ XLRs so the spare lands on the old channel
+- d) Leave the spare’s channel flat, with no low cut or sends
 
 **Correct answer:** a) Set up the spare’s channel like the dead one: gain, low cut, sends
 
@@ -9017,23 +9017,23 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** You set up a spare handheld’s sends to the wedges halfway through soundcheck. Pre-fader or post-fader?
 
-- a) Pre-fader, like the others
-- b) Post-fader, so FOH controls the wedges
-- c) Either: it makes no difference
-- d) No sends: spares are house-only
+- a) Pre-fader, matching the channels already set up
+- b) No wedge sends at all, since spares are house-only
+- c) Either one, since it makes no audible difference
+- d) Post-fader, so FOH fader moves also move the wedges
 
-**Correct answer:** a) Pre-fader, like the others
+**Correct answer:** a) Pre-fader, matching the channels already set up
 
 **Why:** Pre-fader sends keep the wedges steady while FOH rides the house faders.
 
 **Question.** How often does a wireless handheld die at a gig?
 
-- a) It happens at most gigs: plan for a spare
-- b) Almost never
-- c) Only with rechargeable batteries
-- d) Only outdoors
+- a) Expect it to happen: bring a spare handheld and fresh batteries
+- b) Carry spare batteries only, since the handheld itself can’t fail
+- c) Rely on a single handheld, since failures are very rare
+- d) Use only rechargeable batteries, which never die mid-show
 
-**Correct answer:** a) It happens at most gigs: plan for a spare
+**Correct answer:** a) Expect it to happen: bring a spare handheld and fresh batteries
 
 **Why:** Have spares and fresh batteries ready; at the mariachi dress rehearsal one died at soundcheck.
 
@@ -9046,9 +9046,9 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 **Question.** At a Big Band or Jazz Combo concert at Musco, where is the multitrack recorded?
 
 - a) In the basement recording room
-- b) In the video booth
-- c) On stage
-- d) On the H4n
+- b) On the H4n recorder at the back of the hall
+- c) On stage, in a rack beside the band
+- d) In the video booth with the camera crew
 
 **Correct answer:** a) In the basement recording room
 
@@ -9056,32 +9056,32 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** What puts the Musco stage mics onto Dante?
 
-- a) The DiGiCo upstairs
-- b) The CL5 in the basement
-- c) The MacBook Pro
-- d) The ATEM switcher
+- a) The DiGiCo console upstairs
+- b) The ATEM video switcher
+- c) The CL5 console in the basement
+- d) The MacBook Pro running Logic
 
-**Correct answer:** a) The DiGiCo upstairs
+**Correct answer:** a) The DiGiCo console upstairs
 
 **Why:** Nothing gets patched on stage: the DiGiCo puts every channel on Dante, and the basement subscribes.
 
 **Question.** The Jazz Combo plays into the Big Band’s mics. What do you need before they start?
 
-- a) A map of which player sits in which big band chair
-- b) A new input list and new mics
-- c) A second Logic project with new track names
-- d) Nothing: the tracks are named for the players
+- a) A chair map showing which player sits where
+- b) A new input list and a different mic setup
+- c) Nothing: the tracks are named for the players
+- d) A second Logic project with renamed tracks
 
-**Correct answer:** a) A map of which player sits in which big band chair
+**Correct answer:** a) A chair map showing which player sits where
 
 **Why:** Same list, same mics. Without a chair map, nobody can tell later which track is which player.
 
 **Question.** How do you save the Logic project for the Musco multitrack?
 
 - a) As a Folder, so the audio files show up in Finder
-- b) As a Package, so it’s one file
-- c) Only on the Desktop
-- d) After the concert
+- b) Only on the laptop’s Desktop, with no second copy
+- c) As a Package, so everything is one tidy file
+- d) After the concert, once the audio exists
 
 **Correct answer:** a) As a Folder, so the audio files show up in Finder
 
@@ -9095,32 +9095,32 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** What does Musco’s Dante network carry?
 
-- a) The whole live show: stage mics, mains, and monitor mixes
-- b) Only the recording
-- c) Only the video
-- d) Only the CL5’s inputs
+- a) The whole live show: stage mics, mains, and monitors
+- b) Only the camera video going to the switcher
+- c) Only the CL5’s inputs, nothing from the stage
+- d) Only the multitrack recording to the basement
 
-**Correct answer:** a) The whole live show: stage mics, mains, and monitor mixes
+**Correct answer:** a) The whole live show: stage mics, mains, and monitors
 
 **Why:** One network for the building. A click in the wrong place can change what the audience and the band hear.
 
 **Question.** In Dante Controller in the Musco basement, which receiver rows may you click?
 
-- a) Only your own computer’s row
-- b) Any row that’s missing a channel
-- c) The CL5’s rows
-- d) Any row, as long as you’re quick
+- a) Only your own computer’s receiver row
+- b) Any row, as long as you undo it afterward
+- c) Any row that shows a missing channel
+- d) The CL5’s rows, if its channels look wrong
 
-**Correct answer:** a) Only your own computer’s row
+**Correct answer:** a) Only your own computer’s receiver row
 
 **Why:** Filter Receivers to your computer’s name first, so nothing else is even on screen.
 
 **Question.** Before clicking anything in Dante Controller at Musco, what do you do first?
 
 - a) Filter Receivers to your own computer’s name
-- b) Clear every subscription
-- c) Restart the CL5
-- d) Unplug the other yellow cables
+- b) Clear every subscription so you start fresh
+- c) Restart the CL5 so its Dante card reloads
+- d) Unplug the other yellow cables to reduce clutter
 
 **Correct answer:** a) Filter Receivers to your own computer’s name
 
@@ -9134,21 +9134,21 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** What happens to the CL5’s fader moves during a Big Band recording?
 
-- a) They go to Logic as MIDI and are recorded as automation
-- b) They change the stage monitors
-- c) Nothing: the CL5 is only for listening
-- d) They change the DiGiCo’s gains
+- a) The CL5 mix moves are captured in Logic as automation
+- b) The CL5 moves reset the DiGiCo’s gains upstairs
+- c) Nothing: the CL5 is only for listening to the mix
+- d) The CL5 fader moves also change the stage monitor mixes
 
-**Correct answer:** a) They go to Logic as MIDI and are recorded as automation
+**Correct answer:** a) The CL5 mix moves are captured in Logic as automation
 
 **Why:** So the basement mix becomes a real mix of the multitrack.
 
 **Question.** Why does the Musco laptop need a USB-C dongle with both Ethernet and USB-A?
 
 - a) Ethernet for Dante, USB-A for the MIDI interface
-- b) Ethernet for the internet, USB-A for a backup drive
-- c) Both carry Dante
-- d) Both carry MIDI
+- b) Both carry MIDI, one for the CL5 and one for the DiGiCo
+- c) Ethernet for the internet, USB-A for a backup drive
+- d) Both ports carry Dante, one as a spare
 
 **Correct answer:** a) Ethernet for Dante, USB-A for the MIDI interface
 
@@ -9213,9 +9213,9 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 **Question.** On the L-20, where do you read a channel’s real fader level?
 
 - a) The green LED beside the fader
-- b) The fader cap
-- c) The GAIN knob
-- d) Logic’s track fader
+- b) The position of the fader cap
+- c) The position of the GAIN knob
+- d) Logic’s on-screen track fader
 
 **Correct answer:** a) The green LED beside the fader
 
@@ -9223,12 +9223,12 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** You move an L-20 fader and nothing changes. Why?
 
-- a) It hasn’t reached the green LED yet; once it passes it, it takes over
-- b) The fader is broken
-- c) MUTE is on
-- d) The L-20 is recording
+- a) It hasn’t reached the green LED yet; once it passes, it takes over
+- b) The fader is broken and needs to be replaced before the gig
+- c) MUTE is on for that channel, so the fader does nothing
+- d) The L-20 is recording, which locks every fader in place
 
-**Correct answer:** a) It hasn’t reached the green LED yet; once it passes it, it takes over
+**Correct answer:** a) It hasn’t reached the green LED yet; once it passes, it takes over
 
 **Why:** Move the fader through the LED, then it takes over.
 
@@ -9236,8 +9236,8 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 - a) At the bottom, where the LED is
 - b) Near 0, where the cap is
-- c) Unity
-- d) Muted
+- c) At unity, since the cap is at 0
+- d) Muted until the fader is touched
 
 **Correct answer:** a) At the bottom, where the LED is
 
@@ -9263,9 +9263,9 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 **Question.** Why are channels 1–16 muted on the L-20 at the Film Recording Workshop?
 
 - a) To keep the live mics out of the headphones
-- b) To stop them recording
-- c) To save power
-- d) To set the gain
+- b) To stop those channels from recording
+- c) To save power on the mixer
+- d) To lock the channels’ gain settings
 
 **Correct answer:** a) To keep the live mics out of the headphones
 
@@ -9273,12 +9273,12 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** What do the players hear in their headphones at the Film Recording Workshop?
 
-- a) The click (and playback), from Logic
-- b) Every mic, live
-- c) Only the Decca tree
-- d) Nothing until playback
+- a) The click (and playback) from Logic
+- b) Every mic, live, through the L-20
+- c) Only the Decca tree mics
+- d) Nothing until playback starts
 
-**Correct answer:** a) The click (and playback), from Logic
+**Correct answer:** a) The click (and playback) from Logic
 
 **Why:** Logic’s click → USB 1-2 → channel 17/18 → MONITOR OUT A → the HP12U. Each other they hear in the room.
 
@@ -9288,7 +9288,7 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 - **Study card: One path per sound.** Mixer’s own mix: no delay. Through Logic: buffer delay (~50 ms at 1024). Both at once = doubled, echo.
 
-**Question.** What’s the rule for getting a sound into the headphones?
+**Question.** At the L-20 session, what’s the rule for getting a sound into the headphones?
 
 - a) One path per sound
 - b) Two paths, for a backup
@@ -9301,23 +9301,23 @@ Taught in Lecture 11: Other Gigs: Mariachi, Musco Big Band, and the L-20.
 
 **Question.** Why does hearing a live mic through Logic sound late?
 
-- a) The buffer delays it: at 1024 samples, about 50 ms round trip
-- b) The mic is too far away
-- c) The preamp is slow
-- d) The headphones are wireless
+- a) The buffer: at 1024 samples, about 50 ms round trip
+- b) The mic is too far from the sound source
+- c) The preamp is slow to respond to the signal
+- d) The headphones are wireless, so they lag
 
-**Correct answer:** a) The buffer delays it: at 1024 samples, about 50 ms round trip
+**Correct answer:** a) The buffer: at 1024 samples, about 50 ms round trip
 
 **Why:** The mixer’s own mix has no delay; anything through the computer and back is late by the buffer.
 
 **Question.** Players hear themselves doubled, like a slap echo, in the headphones. What’s the likely cause?
 
-- a) A live mic is reaching the headphones twice: directly and through Logic
-- b) The click is too loud
-- c) 48V is off
-- d) The test recording was skipped
+- a) A live mic reaches the phones twice: direct and via Logic
+- b) The click is too loud in the headphone mix
+- c) 48V phantom power is switched off on the mics
+- d) The test recording was skipped before the take
 
-**Correct answer:** a) A live mic is reaching the headphones twice: directly and through Logic
+**Correct answer:** a) A live mic reaches the phones twice: direct and via Logic
 
 **Why:** One path per sound. Turn off input monitoring in Logic, or keep the mic out of the mixer’s headphone mix.
 
@@ -9340,23 +9340,23 @@ Taught in Activity: Basic Stereo Recording.
 
 **Question.** Why does an XY recording usually hold up well when it’s summed to mono?
 
-- a) The capsules are nearly in the same spot, so sound reaches both at the same time
+- a) Capsules nearly co-located: sound arrives together
 - b) XY always uses omnidirectional microphones
-- c) XY records only one channel
-- d) XY needs less input gain
+- c) XY records only a single channel of audio
+- d) XY needs far less input gain than other mic pairs
 
-**Correct answer:** a) The capsules are nearly in the same spot, so sound reaches both at the same time
+**Correct answer:** a) Capsules nearly co-located: sound arrives together
 
 **Why:** With the capsules together there’s almost no time difference between the two mics, so combining them avoids the phase cancellation a spaced pair can have.
 
 **Question.** In XY, how are the two microphones placed?
 
-- a) Capsules as close together as possible, angled apart
-- b) About a meter apart
-- c) Pointing at each other
-- d) One above the stage, one at the back of the hall
+- a) Capsules together, angled apart
+- b) About a meter apart, pointing forward
+- c) Pointing directly at each other
+- d) Spaced across the room, one near and one far
 
-**Correct answer:** a) Capsules as close together as possible, angled apart
+**Correct answer:** a) Capsules together, angled apart
 
 **Why:** XY is coincident: the capsules sit together and point in different directions.
 
@@ -9379,12 +9379,12 @@ Taught in Activity: Basic Stereo Recording.
 
 **Question.** Compared to XY, the AB stereo mic technique produces:
 
-- a) A wider, more spacious image, but weaker mono compatibility
-- b) A narrower image with perfect mono compatibility
-- c) It needs only one microphone
-- d) It can’t be used for classical music
+- a) A wider image, but weaker mono compatibility
+- b) A narrower image, but perfect mono compatibility
+- c) A single-channel image from only one microphone
+- d) A sound that suits classical music poorly
 
-**Correct answer:** a) A wider, more spacious image, but weaker mono compatibility
+**Correct answer:** a) A wider image, but weaker mono compatibility
 
 **Why:** Spacing the mics widens the image, but the time differences between them can cause phase problems when summed to mono.
 
@@ -9396,12 +9396,12 @@ Taught in Activity: Basic Stereo Recording.
 
 **Question.** ORTF is best described as which kind of setup?
 
-- a) A near-coincident stereo microphone technique
-- b) A single mono microphone
+- a) A near-coincident stereo mic technique
+- b) A single mono microphone technique
 - c) A loudspeaker wiring standard
-- d) A Dante network mode
+- d) A Dante network clocking mode for audio
 
-**Correct answer:** a) A near-coincident stereo microphone technique
+**Correct answer:** a) A near-coincident stereo mic technique
 
 **Why:** ORTF is a near-coincident stereo technique: two cardioid microphones about 17 cm apart, angled 110° from each other.
 
@@ -9424,21 +9424,21 @@ Taught in Activity: Basic Stereo Recording.
 
 **Question.** In stereo recording, how should the two microphone input gains be set?
 
-- a) Set to matching values unless there is a specific reason not to
-- b) One must always be at minimum
-- c) The right side must always be louder
-- d) Input gain does not matter
+- a) Matching values, unless there’s a specific reason
+- b) One at its minimum, the other at its maximum
+- c) The right side louder than the left side
+- d) Any values, since gain doesn’t affect the stereo image
 
-**Correct answer:** a) Set to matching values unless there is a specific reason not to
+**Correct answer:** a) Matching values, unless there’s a specific reason
 
 **Why:** The activity calls for matching gains so the stereo pair begins from a balanced setup.
 
 **Question.** Your stereo recording leans left even though the mics are placed symmetrically. What should you check first?
 
 - a) Whether the two input gains match
-- b) Whether 48V is on
-- c) The project’s sample rate
-- d) Whether the files are WAV
+- b) Whether 48V is turned on for both mics
+- c) Whether the project’s sample rate is correct
+- d) Whether the files are being saved as WAV
 
 **Correct answer:** a) Whether the two input gains match
 
@@ -9463,21 +9463,21 @@ Taught in Activity: Basic Stereo Recording.
 
 **Question.** For a basic two-channel stereo recording, how are the channels normally panned?
 
-- a) 100% left and 100% right
-- b) Both center
-- c) Both hard left
-- d) Both hard right
+- a) One hard left and one hard right
+- b) Both channels panned at center
+- c) Both channels panned hard left
+- d) Both channels panned hard right
 
-**Correct answer:** a) 100% left and 100% right
+**Correct answer:** a) One hard left and one hard right
 
 **Why:** A basic stereo pair needs distinct left and right channels so the spatial information is preserved.
 
 **Question.** Both stereo mic tracks recorded cleanly, but playback sounds like everything is in the middle. What’s the likely setup mistake?
 
 - a) Both tracks are panned center
-- b) The input gain is too high
-- c) 48V is turned on
-- d) The files are WAV
+- b) The input gain is set too high on both
+- c) 48V phantom power is turned on
+- d) The files were saved as WAV, not MP3
 
 **Correct answer:** a) Both tracks are panned center
 
@@ -9493,9 +9493,9 @@ Taught in Activity: X32 Compact.
 **Question.** In the X32 activity, buses are used for what important task?
 
 - a) Creating independent monitor mixes
-- b) Changing camera white balance
-- c) Converting XLR to USB
-- d) Saving Logic projects
+- b) Changing a camera’s white balance
+- c) Converting XLR signals to USB
+- d) Saving and archiving Logic projects
 
 **Correct answer:** a) Creating independent monitor mixes
 
@@ -9504,9 +9504,9 @@ Taught in Activity: X32 Compact.
 **Question.** On the X32, what does a bus master fader control?
 
 - a) The overall level of that bus’s mix
-- b) One channel’s input gain
-- c) Phantom power for the bus
-- d) The Main L/R pan
+- b) One channel’s input gain on the preamp
+- c) Phantom power for every input on that bus
+- d) The Main L/R pan position for the bus
 
 **Correct answer:** a) The overall level of that bus’s mix
 
@@ -9514,12 +9514,12 @@ Taught in Activity: X32 Compact.
 
 **Question.** The mains sound fine, but the singer’s monitor wedge is silent. What’s a sensible first check?
 
-- a) The vocal’s send to that monitor bus, and the bus master
-- b) The vocal’s input gain
-- c) The Main L/R fader
-- d) Phantom power on the vocal
+- a) The vocal’s send to that bus and its master
+- b) The vocal’s input gain on the preamp
+- c) The Main L/R fader level in the mix
+- d) Phantom power on the vocal channel
 
-**Correct answer:** a) The vocal’s send to that monitor bus, and the bus master
+**Correct answer:** a) The vocal’s send to that bus and its master
 
 **Why:** Since the mains work, the input is fine. The problem is in the monitor path: the send into the bus, the bus master, or the bus output.
 
@@ -9531,12 +9531,12 @@ Taught in Activity: X32 Compact.
 
 **Question.** What does Sends on Fader help you adjust on the X32?
 
-- a) How much of each input is sent to a selected bus
-- b) Camera shutter speed
-- c) Dante sample rate only
-- d) The physical amplifier power switch
+- a) How much of each input goes to a bus
+- b) The camera’s shutter speed
+- c) The sample rate of the Dante network
+- d) The power switch of the amplifier
 
-**Correct answer:** a) How much of each input is sent to a selected bus
+**Correct answer:** a) How much of each input goes to a bus
 
 **Why:** Sends on Fader lets the faders represent channel send levels into the selected bus, which is useful for monitor mixes.
 
@@ -9544,8 +9544,8 @@ Taught in Activity: X32 Compact.
 
 - a) How much vocal goes to Bus 1
 - b) The vocal level in Main L/R
-- c) The vocal’s input gain
-- d) Nothing until you press Mute
+- c) Only the level in the headphones
+- d) The vocal’s input gain at the preamp
 
 **Correct answer:** a) How much vocal goes to Bus 1
 
@@ -9560,9 +9560,9 @@ Taught in Activity: Dante.
 **Question.** What is Dante Controller mainly used for in these activities?
 
 - a) Routing network audio transmitters to receivers
-- b) Editing camera exposure
-- c) Applying EQ inside Logic
-- d) Changing microphone batteries
+- b) Adjusting the exposure on the room’s cameras
+- c) Applying EQ and effects to tracks inside Logic
+- d) Checking the battery level on wireless mics
 
 **Correct answer:** a) Routing network audio transmitters to receivers
 
@@ -9576,23 +9576,23 @@ Taught in Activity: Dante.
 
 **Question.** What role does Dante Virtual Soundcard (DVS) play?
 
-- a) It lets a computer send/receive audio channels on the Dante network
-- b) It powers condenser microphones
-- c) It controls camera focus
-- d) It amplifies passive speakers
+- a) It lets a computer send and receive audio on the Dante network
+- b) It supplies 48V phantom power to condenser microphones
+- c) It controls the routing of the switch, not the computer
+- d) It amplifies the signal enough to drive passive speakers
 
-**Correct answer:** a) It lets a computer send/receive audio channels on the Dante network
+**Correct answer:** a) It lets a computer send and receive audio on the Dante network
 
 **Why:** DVS allows computer audio software to use Dante network channels as audio I/O.
 
 **Question.** On a Dante-connected computer, which audio device does the DAW use to reach the network?
 
-- a) Dante Virtual Soundcard
-- b) The built-in microphone
-- c) Dante Controller
-- d) BlackHole
+- a) Dante Virtual Soundcard (DVS)
+- b) Dante Controller, the routing software
+- c) The Mac’s built-in microphone input
+- d) The Mac’s built-in speakers or line out
 
-**Correct answer:** a) Dante Virtual Soundcard
+**Correct answer:** a) Dante Virtual Soundcard (DVS)
 
 **Why:** DVS appears to the DAW as an audio device. Dante Controller is the routing software, not an audio device.
 
@@ -9603,21 +9603,21 @@ Taught in Activity: Dante.
 
 **Question.** In a Dante routing matrix, what are you creating when you click the intersection between a transmitter channel and receiver channel?
 
-- a) A network audio subscription/route
-- b) A camera preset
-- c) A monitor speaker amplifier
-- d) A WAV export
+- a) A network audio subscription (a route)
+- b) A saved Dante preset for the whole network
+- c) A clock link that syncs the two devices
+- d) A gain link that matches the two levels
 
-**Correct answer:** a) A network audio subscription/route
+**Correct answer:** a) A network audio subscription (a route)
 
 **Why:** The matrix intersection connects a transmitting Dante channel to a receiving Dante channel.
 
 **Question.** Computer B’s DAW shows no signal from Computer A, and DVS is running on both. What should you check in Dante Controller?
 
 - a) That A’s transmit channels are routed to B’s receive channels
-- b) That B’s speakers are on
-- c) That A’s track is record-armed
-- d) That the network cable is XLR
+- b) That B’s speakers are turned on and turned up
+- c) That A’s receive channels are routed to B’s transmit channels
+- d) That A’s DAW track is record-armed and playing
 
 **Correct answer:** a) That A’s transmit channels are routed to B’s receive channels
 
@@ -9632,34 +9632,34 @@ Taught in Activity: Dante.
 
 **Question.** In Dante, what does a transmitter channel do?
 
-- a) Sends audio onto the network
-- b) Receives audio from the network
-- c) Supplies phantom power
-- d) Amplifies a speaker
+- a) Sends audio out onto the network
+- b) Amplifies the signal for a speaker
+- c) Supplies phantom power to the mic
+- d) Receives audio from the network
 
-**Correct answer:** a) Sends audio onto the network
+**Correct answer:** a) Sends audio out onto the network
 
 **Why:** Transmitters send audio onto the Dante network and receivers pick it up. The routing matrix connects a transmitter channel to a receiver channel.
 
 **Question.** What does Dante do?
 
-- a) Carries many channels of audio over a computer network
-- b) Adds effects to a vocal
-- c) Powers speakers over Ethernet
-- d) Records video
+- a) Carries many audio channels over a computer network
+- b) Powers passive speakers directly over Ethernet
+- c) Converts analog mic signals to speaker level
+- d) Adds reverb and EQ to vocal channels over Wi-Fi
 
-**Correct answer:** a) Carries many channels of audio over a computer network
+**Correct answer:** a) Carries many audio channels over a computer network
 
 **Why:** Dante sends many audio channels over standard network cabling instead of one cable per channel.
 
 **Question.** Computer A plays music that Computer B should record over Dante. Which one is the transmitter?
 
-- a) Computer A
-- b) Computer B
-- c) Both
-- d) Neither; the network switch transmits
+- a) Computer A, which sends the audio
+- b) Both, since each is on the network
+- c) Neither; the network switch transmits
+- d) Computer B, which records the audio
 
-**Correct answer:** a) Computer A
+**Correct answer:** a) Computer A, which sends the audio
 
 **Why:** The device sending the audio is the transmitter. Computer B receives it.
 
@@ -9673,21 +9673,21 @@ Taught in Activity: Live Looping Rig.
 
 **Question.** Why is signal-flow thinking especially useful in a live-looping rig?
 
-- a) Several devices and effects must be connected in the correct order
-- b) Loopers work only with cameras
-- c) Input gain is never used
-- d) The rig has no outputs
+- a) Several devices must be connected in the right order
+- b) Loopers only work when a camera is in the rig
+- c) Input gain is never needed in a looping rig
+- d) A looping rig has no outputs to follow
 
-**Correct answer:** a) Several devices and effects must be connected in the correct order
+**Correct answer:** a) Several devices must be connected in the right order
 
 **Why:** A live-looping setup may pass through instruments, effects, a looper, vocal processing, and speakers, so following the signal path is essential.
 
 **Question.** In the looping rig, which device (1) mixes (combines everything), (2) produces sound as a monitor for the performer, and (3) has a single XLR output (mic or line level) to send to the house PA system for the audience?
 
 - a) Behringer B205D
-- b) Boss RC-30
-- c) Zoom G3X
-- d) MicroKorg
+- b) Boss RC-30 looper
+- c) Zoom G3X pedal
+- d) Korg MicroKorg
 
 **Correct answer:** a) Behringer B205D
 
@@ -9696,8 +9696,8 @@ Taught in Activity: Live Looping Rig.
 **Question.** In the looping rig, which channel is tested last because it’s the most feedback-prone?
 
 - a) The headset vocal channel
-- b) The MicroKorg channel
-- c) The loop channel
+- b) The MicroKorg synth channel
+- c) The RC-30 loop channel
 - d) The live guitar channel
 
 **Correct answer:** a) The headset vocal channel
@@ -9706,12 +9706,12 @@ Taught in Activity: Live Looping Rig.
 
 **Question.** You hear live guitar, but no loop plays back. Following the rig’s signal path, what should you check?
 
-- a) G3X balanced out → RC-30 mic in, and RC-30 output → Channel 2
-- b) The MicroKorg power supply
-- c) The headset’s wireless connection
-- d) The Channel 1 level
+- a) The path from the G3X through the RC-30 to the mixer
+- b) The MicroKorg’s power supply and its cable
+- c) The headset’s wireless connection to the mixer
+- d) The Channel 1 level on the mixer
 
-**Correct answer:** a) G3X balanced out → RC-30 mic in, and RC-30 output → Channel 2
+**Correct answer:** a) The path from the G3X through the RC-30 to the mixer
 
 **Why:** The loop path runs from the G3X balanced output through the RC-30 to Channel 2, so check each link in that path.
 
@@ -9723,12 +9723,12 @@ Taught in Activity: X32 Compact.
 
 **Question.** How does a wireless mic’s signal get into the mixer?
 
-- a) The mic transmits to its paired receiver, and the receiver’s output connects to a mixer input
-- b) The mic sends audio straight to the speakers
-- c) The mixer’s 48V powers the wireless link
-- d) The mic connects to the mixer over USB
+- a) The mic transmits to its paired receiver, whose output feeds a mixer input
+- b) The mic transmits to the mixer directly over Bluetooth, with no receiver
+- c) The mixer’s 48V phantom power runs the link between mic and receiver
+- d) The receiver’s output goes to the speakers, bypassing the mixer’s inputs
 
-**Correct answer:** a) The mic transmits to its paired receiver, and the receiver’s output connects to a mixer input
+**Correct answer:** a) The mic transmits to its paired receiver, whose output feeds a mixer input
 
 **Why:** The transmitter and receiver must be paired; then the receiver’s output is patched into a mixer channel like any other source.
 
@@ -9741,9 +9741,9 @@ Taught in Activity: Live Looping Rig.
 **Question.** Why must the RC-30 and MicroKorg 9V adapters never be swapped?
 
 - a) They have opposite polarity, which can damage the device
-- b) They have different plug colors
-- c) One of them is USB-powered
-- d) Swapping them erases the loop memory
+- b) Swapping them erases each device’s stored loop and patch memory
+- c) Their voltages differ, and the higher one overheats the other unit
+- d) One is AC and the other DC, so the wrong one fries the device
 
 **Correct answer:** a) They have opposite polarity, which can damage the device
 
@@ -9759,10 +9759,10 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** You arrive for a gig and find SD cards that still need cleaning from the last one. What do you do?
 
-- a) Ignore it
+- a) Ignore it: it was the last engineer’s job and not yours
 - b) Finish that leftover business first, before your own setup
-- c) Start your setup and get to it later
-- d) Wipe the cards without checking them
+- c) Start your own setup and get to the cards later if there’s time
+- d) Wipe the cards right away without checking what’s on them
 
 **Correct answer:** b) Finish that leftover business first, before your own setup
 
@@ -9770,10 +9770,10 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** You’re going to be late for a gig. What should you do?
 
-- a) Wait and see if anyone notices
-- b) Skip the gig without telling anyone
+- a) Wait and see whether anyone notices before you say anything
+- b) Skip the gig and apologize to the team the next day
 - c) Text your fellow engineers before your call time
-- d) Show up and say nothing
+- d) Show up when you can and explain once you get there
 
 **Correct answer:** c) Text your fellow engineers before your call time
 
@@ -9802,9 +9802,9 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 **Question.** At Salmon, what should you do about the audio preamps?
 
 - a) Don’t adjust them; if a level is wrong, talk to Borecki
-- b) Turn them all up for safety
-- c) Adjust them whenever you like
-- d) Mute them until the show
+- b) Adjust them freely during soundcheck, then leave them
+- c) Raise them a little on every channel for extra safety
+- d) Mute them until the show begins, then unmute
 
 **Correct answer:** a) Don’t adjust them; if a level is wrong, talk to Borecki
 
@@ -9812,10 +9812,10 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** How do you power the Zoom F8 on or off?
 
-- a) Tap it once
+- a) Pull the batteries or unplug the AC adapter
 - b) Hold the power switch for about 2 seconds
-- c) Hold the red record button
-- d) Pull the batteries
+- c) Hold the red record button for 2 seconds
+- d) Tap the power switch once, quickly
 
 **Correct answer:** b) Hold the power switch for about 2 seconds
 
@@ -9823,23 +9823,23 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** When the F8 is set up for a gig, how many channels should show a red record-enable light?
 
-- a) None until the show starts
-- b) Only channel 1
-- c) All 8
-- d) Only the channels with a mic
+- a) Only the channels that have a mic plugged in
+- b) None, until the show actually starts
+- c) All 8 channels, each with a red light
+- d) Only channel 1, to save battery power
 
-**Correct answer:** c) All 8
+**Correct answer:** c) All 8 channels, each with a red light
 
 **Why:** All 8 channels should show a red light underneath. If one isn’t lit, press that channel’s button to record-enable it.
 
 **Question.** You check both audio recorders with headphones. What should you hear?
 
-- a) Silence
-- b) The same signal on both, doubled
-- c) Only the F8
-- d) A clean signal on both, not the same signal doubled
+- a) Silence on both, since nothing is playing yet
+- b) The same signal on both, doubled like an echo
+- c) Only the F8, since the backup recorder is muted
+- d) A clean signal on both, not the same one doubled
 
-**Correct answer:** d) A clean signal on both, not the same signal doubled
+**Correct answer:** d) A clean signal on both, not the same one doubled
 
 **Why:** Confirm clean signal on both the F8 and the H6, not the same signal doubled.
 
@@ -9854,9 +9854,9 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 **Question.** When do you start recording for a gig?
 
 - a) About 3 minutes before the downbeat
-- b) At the downbeat
-- c) After the first piece
-- d) When the audience arrives
+- b) At the downbeat, when the music starts
+- c) After the first piece, once levels settle
+- d) When the audience starts to arrive
 
 **Correct answer:** a) About 3 minutes before the downbeat
 
@@ -9864,31 +9864,31 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** At the end of the show, which button stops the F8?
 
-- a) The red RECORD button
-- b) STOP
+- a) The PFL button, held for two seconds
+- b) The STOP button, not the record button
 - c) The power switch, with a quick tap
-- d) The PFL button
+- d) The red RECORD button, pressed a second time
 
-**Correct answer:** b) STOP
+**Correct answer:** b) The STOP button, not the record button
 
 **Why:** On the F8 it is the STOP button, not the red record button.
 
 **Question.** After pressing record on every device, what must you confirm?
 
-- a) Every card is full
-- b) Every device is the same brand
-- c) Every recorder is actually rolling: numbers moving, not just a button pressed
-- d) Every cable is coiled
+- a) That every card is full, so nothing else can be written
+- b) That every device is the same brand and model
+- c) That every recorder is rolling: numbers moving, not just pressed
+- d) That every cable is coiled and taped away from the aisle
 
-**Correct answer:** c) Every recorder is actually rolling: numbers moving, not just a button pressed
+**Correct answer:** c) That every recorder is rolling: numbers moving, not just pressed
 
 **Why:** Confirm every recorder is actually rolling — numbers moving, not just a button pressed.
 
 **Question.** What is the default for intermission?
 
-- a) Stop everything and restart it
-- b) Stop only the audio
-- c) Power down the F8
+- a) Stop everything and restart after intermission
+- b) Pause only the audio recorder and leave video rolling
+- c) Power down the F8 to save the batteries
 - d) Leave everything recording straight through
 
 **Correct answer:** d) Leave everything recording straight through
@@ -9897,12 +9897,12 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** At intermission a device is low on space. What do you do?
 
-- a) Stop all recording devices together, fix it, and restart them all together right away
-- b) Stop only that device
-- c) Ignore it
-- d) Let it run out during the show
+- a) Stop all devices together, fix it, and restart them all together
+- b) Stop only that device, fix it, and leave the others running
+- c) Ignore it, because intermission is too short to fix anything
+- d) Let it run out during the show and use the backup recording
 
-**Correct answer:** a) Stop all recording devices together, fix it, and restart them all together right away
+**Correct answer:** a) Stop all devices together, fix it, and restart them all together
 
 **Why:** If anything is genuinely at risk, stop all recording devices together, fix it, and restart all of them together, immediately.
 
@@ -9926,23 +9926,23 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** A performer is already in the green room and you need the TV on. What do you do?
 
-- a) Turn it on quickly without asking
-- b) Leave and don’t set it up
-- c) Ask before touching anything, and offer to turn it on and show where the volume is
-- d) Change the channel yourself
+- a) Turn it on quickly without asking, so you don’t interrupt them
+- b) Leave the green room and skip setting up the TV this time
+- c) Ask before touching anything, and offer to show them the volume
+- d) Change it to the channel you need and leave the volume up
 
-**Correct answer:** c) Ask before touching anything, and offer to turn it on and show where the volume is
+**Correct answer:** c) Ask before touching anything, and offer to show them the volume
 
 **Why:** If a performer is inside, ask before touching anything: offer to turn on the TV and show them where the volume is.
 
 **Question.** Once doors open, what do you do on the CRESTRON for the hallway?
 
-- a) Turn the Hallway TV off
-- b) Switch the TV to Signage and turn audio off
-- c) Nothing, it’s automatic
-- d) Switch the Hallway TV from Signage to Camera and turn Hallway Audio on
+- a) Turn the Hallway TV off so it doesn’t distract the audience
+- b) Nothing: the CRESTRON switches the hallway automatically at doors
+- c) Keep the TV on Signage and turn its audio on for the lobby
+- d) Switch the Hallway TV to Camera and turn Hallway Audio on
 
-**Correct answer:** d) Switch the Hallway TV from Signage to Camera and turn Hallway Audio on
+**Correct answer:** d) Switch the Hallway TV to Camera and turn Hallway Audio on
 
 **Why:** At doors, the Hallway TV goes from Signage to Camera and Hallway Audio goes on. At end of show it goes back to Signage with audio off.
 
@@ -9958,9 +9958,9 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 **Question.** After a gig, at what point do you text Borecki about drive space?
 
 - a) If either the Post or the Backups drive has less than 1 TB free
-- b) Only if both drives are completely full
-- c) Never, you just email later
-- d) If you are curious how much is left
+- b) Only once both drives are completely full and out of room
+- c) Never: email Borecki at the end of the semester instead
+- d) Once a week, whenever you happen to check the drives
 
 **Correct answer:** a) If either the Post or the Backups drive has less than 1 TB free
 
@@ -9968,10 +9968,10 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** Before you copy anything from the cards, what do you do?
 
-- a) Copy first and make folders afterward
+- a) Copy the cards first, then make the folders on both drives
 - b) Create all of the destination folders on both drives first
-- c) Make the folders on one drive only
-- d) Wipe the cards
+- c) Make folders on the Post drive only, and copy to Backups later
+- d) Wipe the cards first so the copy has room to land
 
 **Correct answer:** b) Create all of the destination folders on both drives first
 
@@ -9979,34 +9979,34 @@ Taught in Activity: Salmon Recital Hall (A/V capture, gig checklist).
 
 **Question.** Which drives do you use for the transfer?
 
-- a) Always Post 43 and Backups 51
-- b) Any drive that is plugged in
-- c) The ones whose labels you read, because the numbers roll forward over time
-- d) Your own laptop
+- a) Always Post 43 and Backups 51, since those never change
+- b) Whichever two drives are plugged in when you arrive
+- c) The ones whose labels you read: the numbers roll forward
+- d) Your own laptop, then the course drives later in the week
 
-**Correct answer:** c) The ones whose labels you read, because the numbers roll forward over time
+**Correct answer:** c) The ones whose labels you read: the numbers roll forward
 
 **Why:** Read the label, don’t assume it’s still whatever was written in an older set of instructions.
 
 **Question.** Before any card is wiped, who checks the transferred files?
 
-- a) Nobody, copying to both drives is enough
-- b) The next performer
-- c) The hall manager
-- d) You, the engineer, with the Triple Triple Check
+- a) Nobody: copying to both drives already counts as verified
+- b) The performer, who looks over the files before you wipe
+- c) The hall manager, who signs off on the copy before the wipe
+- d) You, the engineer, by running the Triple Triple Check
 
-**Correct answer:** d) You, the engineer, with the Triple Triple Check
+**Correct answer:** d) You, the engineer, by running the Triple Triple Check
 
 **Why:** Nobody signs off on your copies. You run the Triple Triple Check yourself, then wipe the cards to make space for the next gig. That’s part of the engineer’s job.
 
 **Question.** After wiping a card, how do you confirm it actually worked?
 
-- a) Get Info (⌘I) on the card and check the free space is close to its full size
-- b) Look at whether the card is warm
-- c) Check that the card’s name changed
-- d) Eject it and shake it
+- a) Get Info (⌘I) on the card: free space should be close to full size
+- b) Check that the card’s name changed in the Finder sidebar
+- c) Confirm that the Trash icon in the Dock looks empty
+- d) Open the card in Finder and eyeball that the folders look empty
 
-**Correct answer:** a) Get Info (⌘I) on the card and check the free space is close to its full size
+**Correct answer:** a) Get Info (⌘I) on the card: free space should be close to full size
 
 **Why:** Get Info on each card you just cleaned. The free space should be close to the card’s full rated size.
 
@@ -10024,9 +10024,9 @@ Taught in Activity: Portable Cameras.
 
 **Question.** In photography and video, what is a “stop” of light?
 
-- a) A fixed number of lumens
-- b) The setting where autofocus stops
-- c) One step of white balance
+- a) A fixed number of lumens measured at the sensor
+- b) The point where autofocus stops and locks the lens
+- c) One 100-Kelvin step on the white balance scale
 - d) A doubling or halving of the light reaching the sensor
 
 **Correct answer:** d) A doubling or halving of the light reaching the sensor
@@ -10079,12 +10079,12 @@ Taught in Activity: Portable Cameras.
 
 **Question.** Is 3 dB on one camera the same as ISO 400 on another?
 
-- a) Not as a rule: those are house numbers for particular cameras. What transfers is the stop (+6 dB or ISO ×2)
-- b) Yes, 3 dB always equals ISO 400
-- c) Yes, as long as the cameras are the same brand
-- d) No, because dB is for audio only
+- a) Not as a rule: they’re per-camera numbers. What transfers is the stop
+- b) Yes: 3 dB is simply ISO 400 expressed in decibels on every camera
+- c) Yes, as long as both cameras are the same brand and sensor size
+- d) No, because dB measures audio levels and never applies to cameras
 
-**Correct answer:** a) Not as a rule: those are house numbers for particular cameras. What transfers is the stop (+6 dB or ISO ×2)
+**Correct answer:** a) Not as a rule: they’re per-camera numbers. What transfers is the stop
 
 **Why:** A camera at 0 dB is at its own base sensitivity, which differs by body. Don’t convert between the two units; think in stops.
 
@@ -10109,12 +10109,12 @@ Taught in Activity: Portable Cameras.
 
 **Question.** What is depth of field?
 
-- a) How bright the picture is
-- b) How fast the shutter opens
-- c) How much of the scene, from near to far, appears acceptably sharp
-- d) How much noise is in the picture
+- a) How far the camera is from the subject it’s focused on
+- b) How quickly the shutter opens and closes each frame
+- c) How much of the scene, near to far, looks acceptably sharp
+- d) How much noise shows up when gain is raised
 
-**Correct answer:** c) How much of the scene, from near to far, appears acceptably sharp
+**Correct answer:** c) How much of the scene, near to far, looks acceptably sharp
 
 **Why:** A deep depth of field keeps both near and far things sharp. A shallow one keeps only a thin slice sharp.
 
@@ -10133,8 +10133,8 @@ Taught in Activity: Portable Cameras.
 
 - a) More light and a shallower depth of field
 - b) Less light and a deeper depth of field
-- c) More noise
-- d) A cooler color cast
+- c) More light and a deeper depth of field
+- d) Less light, and a shallower depth of field too
 
 **Correct answer:** a) More light and a shallower depth of field
 
@@ -10142,12 +10142,12 @@ Taught in Activity: Portable Cameras.
 
 **Question.** You close the iris for more depth of field in a dim room, and the picture gets too dark. What can you do to brighten it?
 
-- a) Close the iris further
-- b) Raise the gain or slow the shutter, accepting more noise or more motion blur
-- c) Change the white balance
-- d) Speed the shutter up
+- a) Close the iris further, which brightens the shot
+- b) Raise the gain or slow the shutter, accepting noise or blur
+- c) Change the white balance to a warmer setting
+- d) Speed the shutter up, which lets more light reach the sensor
 
-**Correct answer:** b) Raise the gain or slow the shutter, accepting more noise or more motion blur
+**Correct answer:** b) Raise the gain or slow the shutter, accepting noise or blur
 
 **Why:** Brightness has to come from somewhere. Gain costs noise, and a slower shutter costs motion blur.
 
@@ -10159,10 +10159,10 @@ Taught in Activity: Portable Cameras.
 
 **Question.** What is the house default in the Portable Cameras activity?
 
-- a) F2.8, 0 dB, 1/30, 5600 K, manual focus
-- b) F8, 12 dB, 1/250, 3200 K, autofocus
+- a) F16, 18 dB (ISO 3200 on the GH5), 1/500, 5600 K, autofocus
+- b) F1.8, 0 dB (ISO 100 on the GH5), 1/15, 8000 K, manual focus
 - c) F4.0, 3 dB (ISO 400 on the GH5), 1/60, 3200 K, autofocus
-- d) F4.0, 3 dB, 1/500, 5600 K, manual focus
+- d) F11, 12 dB (ISO 1600 on the GH5), 1/250, 3200 K, autofocus
 
 **Correct answer:** c) F4.0, 3 dB (ISO 400 on the GH5), 1/60, 3200 K, autofocus
 
@@ -10170,23 +10170,23 @@ Taught in Activity: Portable Cameras.
 
 **Question.** When do you set a camera to the house default in the Cameras activity?
 
-- a) Only at the start
-- b) Only at the end
-- c) Never, you leave it as you found it
-- d) At the start, and again before the camera goes back in the cabinet
+- a) Only at the start, so you shoot from a known baseline
+- b) Only at the end, so the next group finds it that way
+- c) Never: leave it exactly as the last group left it
+- d) At the start, and again before it goes back in the cabinet
 
-**Correct answer:** d) At the start, and again before the camera goes back in the cabinet
+**Correct answer:** d) At the start, and again before it goes back in the cabinet
 
 **Why:** You set it twice: once to start from a known baseline, and once so the next person finds it that way.
 
 **Question.** A camera comes out of the cabinet in whatever state the last person left it. What do you do before recording?
 
-- a) Set it to a known baseline and confirm all five values on the display
-- b) Start recording and fix it afterward
-- c) Leave it, because the last person set it up
-- d) Reset only the white balance
+- a) Set it to the baseline and read all five values off the display
+- b) Start recording right away and fix the problems afterward in post
+- c) Leave it alone, because the last person already set it up for you
+- d) Reset only the white balance, since it changes most between rooms
 
-**Correct answer:** a) Set it to a known baseline and confirm all five values on the display
+**Correct answer:** a) Set it to the baseline and read all five values off the display
 
 **Why:** Nobody is going to walk you through the menus. Set the five values and read them off the screen before you record.
 
@@ -10201,21 +10201,21 @@ Taught in Activity: Portable Cameras.
 
 **Question.** After you record your first clip, what should you do before shooting the others?
 
-- a) Keep shooting and check at the end
-- b) Pull the SD card, open the file on a computer, and confirm it plays and has audio
-- c) Reformat the card
-- d) Delete the first clip
+- a) Keep shooting the other clips and check the card at the end
+- b) Pull the card and confirm on a computer it plays with audio
+- c) Reformat the card so the remaining clips have a clean start
+- d) Delete the first clip so the card has room for the real takes
 
-**Correct answer:** b) Pull the SD card, open the file on a computer, and confirm it plays and has audio
+**Correct answer:** b) Pull the card and confirm on a computer it plays with audio
 
 **Why:** Do not shoot the other clips before you know the card is actually recording. Students lose whole sessions this way.
 
 **Question.** When comparing what a setting does, why change only one setting at a time and keep the framing identical?
 
-- a) It saves battery
-- b) It makes the file smaller
+- a) The camera can only apply one setting change per recording
+- b) It keeps the SD card file sizes from growing too large
 - c) Otherwise you can’t tell what caused the difference
-- d) The camera can only store one setting
+- d) The camera firmware locks out multiple changes at once
 
 **Correct answer:** c) Otherwise you can’t tell what caused the difference
 
@@ -10234,12 +10234,12 @@ Taught in Activity: Portable Cameras.
 
 **Question.** In the Cameras activity, what is a “slate”?
 
-- a) Reading your settings aloud on camera
-- b) A clapperboard sound effect
-- c) A kind of SD card
-- d) The camera’s battery label
+- a) Reading your camera’s settings aloud on the recording
+- b) A tripod mounting plate that locks the camera in place
+- c) A label on the SD card listing the gig and date
+- d) A gray card held up to set white balance
 
-**Correct answer:** a) Reading your settings aloud on camera
+**Correct answer:** a) Reading your camera’s settings aloud on the recording
 
 **Why:** Reading the settings out loud on camera records which values each clip used, so you can match clips to settings later.
 
@@ -10253,45 +10253,45 @@ Taught in Activity: Portable Cameras.
 
 **Question.** What does an ND (neutral density) filter do?
 
-- a) Changes the white balance
-- b) Reduces the light reaching the sensor without changing the color
-- c) Increases the depth of field
-- d) Adds noise to the picture
+- a) Shifts the color temperature to match the room lighting
+- b) Cuts light reaching the sensor without tinting the color
+- c) Increases the depth of field by closing the iris slightly
+- d) Adds light to a dark scene by brightening the highlights
 
-**Correct answer:** b) Reduces the light reaching the sensor without changing the color
+**Correct answer:** b) Cuts light reaching the sensor without tinting the color
 
 **Why:** Neutral means it dims the picture without tinting it.
 
 **Question.** It’s bright daylight. You want a wide-open iris and 1/60 shutter, but the shot is overexposed. What helps?
 
-- a) A higher ISO
+- a) A higher ISO setting
 - b) A warmer white balance
-- c) An ND filter
-- d) A slower shutter
+- c) An ND filter on the lens
+- d) A slower shutter speed
 
-**Correct answer:** c) An ND filter
+**Correct answer:** c) An ND filter on the lens
 
 **Why:** The ND filter takes light away so you can keep the aperture and shutter speed you actually want.
 
 **Question.** Why use an ND filter instead of just closing the iris?
 
-- a) An ND filter makes the shot sharper
-- b) Closing the iris adds noise
-- c) ND filters change the white balance for you
-- d) Closing the iris would change your depth of field, and an ND filter doesn’t
+- a) An ND filter makes the picture sharper than a small iris can
+- b) Closing the iris always adds noise, while an ND filter never does
+- c) An ND filter changes the white balance to match the light
+- d) Closing the iris changes depth of field; an ND filter doesn’t
 
-**Correct answer:** d) Closing the iris would change your depth of field, and an ND filter doesn’t
+**Correct answer:** d) Closing the iris changes depth of field; an ND filter doesn’t
 
 **Why:** With ND you can keep the depth of field and motion blur you chose and still control brightness.
 
 **Question.** It’s a dark recital hall. Will an ND filter help you get a brighter picture?
 
-- a) No, an ND filter only removes light
-- b) Yes, it brightens dark scenes
-- c) Yes, but only with autofocus
-- d) Only if the shutter is slow
+- a) No: an ND filter only removes light, never adds it
+- b) Yes: it lifts the shadows and brightens a dark scene
+- c) Yes, but only when the camera is on autofocus
+- d) Only if the shutter is set slower than 1/30
 
-**Correct answer:** a) No, an ND filter only removes light
+**Correct answer:** a) No: an ND filter only removes light, never adds it
 
 **Why:** ND filters are for too much light. In a dark hall you need the opposite.
 
@@ -10315,23 +10315,23 @@ Taught in Activity: Portable Cameras.
 
 **Question.** Focal length, in millimeters, mainly describes what about a lens?
 
-- a) How much light it lets in
-- b) How fast it focuses
-- c) How wide or narrow (zoomed in) a view it gives
-- d) How close the subject must be
+- a) How much light it lets in when open
+- b) How quickly it can focus on the subject
+- c) How wide or narrow a view it gives
+- d) How close the subject must be to be sharp
 
-**Correct answer:** c) How wide or narrow (zoomed in) a view it gives
+**Correct answer:** c) How wide or narrow a view it gives
 
 **Why:** A shorter focal length gives a wider view. A longer one is more zoomed in.
 
 **Question.** You zoom in to fill the frame with a soloist. What changed?
 
-- a) The focal length got shorter
-- b) The aperture got bigger
-- c) The shutter got faster
-- d) The focal length got longer, so the field of view is narrower
+- a) The focal length got shorter, widening the view
+- b) The aperture got bigger, letting in more light
+- c) The shutter got faster, freezing the soloist’s motion
+- d) The focal length got longer, narrowing the view
 
-**Correct answer:** d) The focal length got longer, so the field of view is narrower
+**Correct answer:** d) The focal length got longer, narrowing the view
 
 **Why:** Zooming in raises the focal length and narrows what the camera sees.
 
@@ -10348,10 +10348,10 @@ Taught in Activity: Portable Cameras.
 
 **Question.** You need to fit a whole ensemble in the shot, and you can’t move the camera back. What helps?
 
-- a) A longer focal length
+- a) A longer focal length (zoom in)
 - b) A shorter focal length (zoom out)
-- c) A faster shutter
-- d) A higher ISO
+- c) A faster shutter speed, such as 1/250
+- d) A higher ISO to make the picture brighter
 
 **Correct answer:** b) A shorter focal length (zoom out)
 
@@ -10365,31 +10365,31 @@ Taught in Activity: Portable Cameras.
 
 **Question.** What is focus distance?
 
-- a) How far the camera can zoom
-- b) How much of the scene is sharp
-- c) The distance from the camera to the thing that is in sharp focus
-- d) How far the shutter travels
+- a) How far the camera can zoom in from where it stands
+- b) How much of the scene, near to far, is acceptably sharp
+- c) The distance from the camera to what is in sharp focus
+- d) How far the lens sits from the sensor at full zoom
 
-**Correct answer:** c) The distance from the camera to the thing that is in sharp focus
+**Correct answer:** c) The distance from the camera to what is in sharp focus
 
 **Why:** It’s where the lens is set to be sharp. Depth of field is how far the sharp zone extends from there.
 
 **Question.** A camera is on manual focus, set on a singer. The singer walks well forward. What happens?
 
-- a) They stay sharp, because focus follows people
-- b) The picture gets darker
-- c) The color shifts
-- d) They go soft, because they’re no longer at the distance the lens is set to
+- a) They stay sharp, because focus follows people automatically
+- b) The picture gets darker as they move closer to the lens
+- c) The colors shift warmer, because they’re closer to the lens
+- d) They go soft: they’re no longer at the set focus distance
 
-**Correct answer:** d) They go soft, because they’re no longer at the distance the lens is set to
+**Correct answer:** d) They go soft: they’re no longer at the set focus distance
 
 **Why:** In manual focus the focus distance stays where you left it, so check focus whenever the subject moves.
 
 **Question.** You refocus from a near object to a far one. What did you change?
 
 - a) The focus distance
-- b) The focal length
-- c) The aperture
+- b) The focal length (zoom)
+- c) The aperture (iris)
 - d) The shutter speed
 
 **Correct answer:** a) The focus distance
@@ -10406,23 +10406,23 @@ Taught in Activity: Dante.
 
 **Question.** To send a stereo signal from one computer to another, which routes do you make in Dante Controller?
 
-- a) Only transmit ch. 1 to receive ch. 1
-- b) Transmit ch. 1 to receive ch. 2 only
-- c) No routes: DVS does it automatically
-- d) Transmit ch. 1 to receive ch. 1, and transmit ch. 2 to receive ch. 2
+- a) Only TX ch. 1 to RX ch. 1; stereo follows automatically
+- b) TX ch. 1 to RX ch. 2 only, which carries both sides
+- c) No routes: DVS pairs the channels on its own
+- d) TX ch. 1 to RX ch. 1, and TX ch. 2 to RX ch. 2
 
-**Correct answer:** d) Transmit ch. 1 to receive ch. 1, and transmit ch. 2 to receive ch. 2
+**Correct answer:** d) TX ch. 1 to RX ch. 1, and TX ch. 2 to RX ch. 2
 
 **Why:** Stereo is two channels, so both must be routed.
 
 **Question.** You hear sound in only one ear when you expected stereo. What’s the most likely cause?
 
-- a) The track is mono instead of stereo, or only one Dante channel got routed
-- b) The DAW crashed
-- c) Dante Controller needs to be reinstalled
-- d) The headphones are broken
+- a) The track is mono, or only one of the two Dante channels was routed
+- b) The Ethernet cable is damaged and only carries the left channel
+- c) The headphone jack is faulty, since stereo routing is always automatic
+- d) DVS only passes one channel unless its sample rate is raised
 
-**Correct answer:** a) The track is mono instead of stereo, or only one Dante channel got routed
+**Correct answer:** a) The track is mono, or only one of the two Dante channels was routed
 
 **Why:** Check that the source is actually stereo and that both Dante channels 1 and 2 are routed.
 
@@ -10439,12 +10439,12 @@ Taught in Activity: Dante.
 
 **Question.** How do you tell your computer from others in Dante Controller?
 
-- a) By its IP address written on the monitor
-- b) By the color of the squares
-- c) By its Local Hostname (the iMac number), typed into the Filter boxes
-- d) It is always listed first
+- a) It is always listed first in the Transmitters list
+- b) By the IP address printed on its monitor bezel
+- c) By its Local Hostname, typed into the Filter boxes
+- d) By the color of its squares in the matrix
 
-**Correct answer:** c) By its Local Hostname (the iMac number), typed into the Filter boxes
+**Correct answer:** c) By its Local Hostname, typed into the Filter boxes
 
 **Why:** Note the Local Hostname in System Settings, then use Filter Transmitters and Filter Receivers to find it.
 
@@ -10457,9 +10457,9 @@ Taught in Activity: Dante.
 
 **Question.** Why build a Multi-Output Device on the transmitting computer in a Dante computer to computer situation?
 
-- a) To receive audio from the network
-- b) To make the audio mono
-- c) To change the Dante clock
+- a) To make the audio mono so it fits one Dante channel
+- b) To change the Dante clock so both computers stay in sync
+- c) To receive audio from the network and play it locally
 - d) So it can send audio over Dante and still hear it locally
 
 **Correct answer:** d) So it can send audio over Dante and still hear it locally
@@ -10468,23 +10468,23 @@ Taught in Activity: Dante.
 
 **Question.** If you’re connecting two computers with Dante and you want the transmitter to be able to “hear itself”, you’ll open Audio MIDI Setup. After building a Multi-Output Device, what should the DAW’s output be set to?
 
-- a) The Multi-Output Device
+- a) The Multi-Output Device you built
 - b) Dante Virtual Soundcard only
-- c) Your headphone output only
-- d) An Aggregate Device
+- c) The headphone output only
+- d) An Aggregate Device combining both
 
-**Correct answer:** a) The Multi-Output Device
+**Correct answer:** a) The Multi-Output Device you built
 
 **Why:** The Multi-Output Device is what sends to both places at once.
 
 **Question.** In Audio MIDI Setup, in a Multi-Output Device, what determines each device’s channel numbering?
 
-- a) Alphabetical order of device names
-- b) The order you check the boxes
-- c) It’s random
-- d) Every device always starts at channel 1
+- a) The order the devices were plugged in
+- b) The order in which you check the boxes
+- c) Alphabetical order of device names
+- d) Every device starts over at channel 1
 
-**Correct answer:** b) The order you check the boxes
+**Correct answer:** b) The order in which you check the boxes
 
 **Why:** Channel numbering follows the order of the checked boxes.
 
@@ -10498,67 +10498,67 @@ Taught in Activity: Dante.
 
 **Question.** Three computers each send a stereo source to one receiving computer. Which channel map avoids collisions?
 
-- a) All three to channels 1–2
-- b) Everyone to channel 1
-- c) It doesn’t matter, Dante mixes them
-- d) Transmitter 1 to channels 1–2, transmitter 2 to 3–4, transmitter 3 to 5–6
+- a) Every transmitter to channel 1, and the DAW sorts them out
+- b) Transmitter 1 to 1–2, transmitters 2 and 3 both to 3–4
+- c) All three to channels 1–2, and Dante mixes them together
+- d) Transmitter 1 to 1–2, transmitter 2 to 3–4, transmitter 3 to 5–6
 
-**Correct answer:** d) Transmitter 1 to channels 1–2, transmitter 2 to 3–4, transmitter 3 to 5–6
+**Correct answer:** d) Transmitter 1 to 1–2, transmitter 2 to 3–4, transmitter 3 to 5–6
 
 **Why:** Each source needs its own receive channel pair so each lands on its own track.
 
 **Question.** Why does each transmitter need its own receive channel pair?
 
-- a) So each source arrives on a separate track instead of overriding another
-- b) Dante limits the whole network to 2 channels
-- c) DAWs require unique channel names
-- d) Dante automatically mixes everything together
+- a) So each source lands on its own track instead of replacing another
+- b) Because DAWs require each incoming channel to have a unique name
+- c) Because Dante mixes sources together and extra sources add noise
+- d) Because the receiving computer’s DVS accepts only one transmitter
 
-**Correct answer:** a) So each source arrives on a separate track instead of overriding another
+**Correct answer:** a) So each source lands on its own track instead of replacing another
 
 **Why:** Dante doesn’t mix two sources into one destination.
 
 **Question.** You route a second source to a channel pair that’s already in use. What happens?
 
-- a) The two are mixed together
-- b) The new route silently overrides the first one: Dante doesn’t mix them
-- c) Dante refuses and shows an error
-- d) Both are muted
+- a) The two sources are mixed together and arrive on that pair
+- b) The new route replaces the first; Dante doesn’t mix them
+- c) Dante refuses the route and shows an error message
+- d) Both sources are muted until one route is removed
 
-**Correct answer:** b) The new route silently overrides the first one: Dante doesn’t mix them
+**Correct answer:** b) The new route replaces the first; Dante doesn’t mix them
 
 **Why:** Dante never lets two sources share one destination. The first source just stops arriving.
 
 **Question.** In Dante: You only hear Transmitter 2, and Transmitter 1 should also be playing. What’s the most likely cause?
 
-- a) Transmitter 1’s audio interface is broken
-- b) The receiving computer needs more RAM
-- c) Both were routed to the same receive channel pair, so Transmitter 2 overrode Transmitter 1
-- d) DVS supports only one transmitter at a time
+- a) The receiving computer’s DAW can only accept one stereo source
+- b) DVS on the receiving computer accepts only one transmitter
+- c) Both were routed to the same receive pair, so one overrode the other
+- d) Transmitter 1’s audio interface is broken, so no signal leaves it
 
-**Correct answer:** c) Both were routed to the same receive channel pair, so Transmitter 2 overrode Transmitter 1
+**Correct answer:** c) Both were routed to the same receive pair, so one overrode the other
 
 **Why:** Look at the full routing matrix, not just your own row.
 
 **Question.** In the Dante Jam Session, which computer acts as the “mixer” of the multiple software instruments on other computers?
 
-- a) Whichever transmitter is loudest
-- b) The Ethernet switch
-- c) Dante Controller
-- d) The receiving computer, whose output would feed the room’s speakers
+- a) The Ethernet switch, which sums the audio passing through it
+- b) The transmitter that is playing the loudest source
+- c) Dante Controller, which blends all the routed channels
+- d) The receiving computer, whose output feeds the room’s speakers
 
-**Correct answer:** d) The receiving computer, whose output would feed the room’s speakers
+**Correct answer:** d) The receiving computer, whose output feeds the room’s speakers
 
 **Why:** Everyone’s audio routes into one computer that acts as the mixer. That computer’s output is what feeds the room.
 
 **Question.** How is the Dante Jam Session different from Dante Broadcast?
 
-- a) In the jam, many senders go to one receiver; in Broadcast, one computer sends to one or more computers
-- b) The jam uses no computers
-- c) Broadcast uses many senders and one receiver
-- d) There is no difference
+- a) Jam: many senders into one receiver. Broadcast: one sender to one or more receivers
+- b) Jam: one sender to many receivers. Broadcast: many senders into one receiver
+- c) The jam needs no routing, because DVS connects the computers automatically
+- d) The jam is two-way between every pair of computers; Broadcast is one-way only
 
-**Correct answer:** a) In the jam, many senders go to one receiver; in Broadcast, one computer sends to one or more computers
+**Correct answer:** a) Jam: many senders into one receiver. Broadcast: one sender to one or more receivers
 
 **Why:** Broadcast is one computer to one or more computers. The jam session is many senders into one receiver.
 
@@ -10572,10 +10572,10 @@ Taught in Activity: Dante.
 
 **Question.** The receiving computer hears nothing. What do you check first in Dante Controller?
 
-- a) Whether the computer is plugged into AC
+- a) Whether the receiving computer is plugged into AC power
 - b) Whether the routing squares are green or gray/red
-- c) The color of the Ethernet cable
-- d) The Dante Controller version
+- c) The Ethernet cable’s color, to match the other computers’
+- d) Which version of Dante Controller is installed
 
 **Correct answer:** b) Whether the routing squares are green or gray/red
 
@@ -10583,23 +10583,23 @@ Taught in Activity: Dante.
 
 **Question.** Dante Controller shows a red square in the lower right, such as “Clock: No clock source found.” What does it mean?
 
-- a) Only your computer is broken
-- b) Your headphones are unplugged
-- c) A network-wide clock problem: a master clock source needs to be set and active
-- d) The routing is correct
+- a) Only your computer is broken; everyone else is fine
+- b) Your headphones are unplugged from the computer
+- c) A network clock problem: a master clock must be set and active
+- d) The routing is correct and the red square can be ignored
 
-**Correct answer:** c) A network-wide clock problem: a master clock source needs to be set and active
+**Correct answer:** c) A network clock problem: a master clock must be set and active
 
 **Why:** This is a network-wide problem, not just your computer. Flag it to your instructor if you can’t resolve it.
 
 **Question.** In OH B01, which device must you NOT re-route or disconnect in Dante Controller?
 
-- a) Your own computer
-- b) Any other iMac in the room
-- c) The receiving computer in a jam session
-- d) The one labeled INST, the instructor computer feeding the room’s main speakers
+- a) The receiving computer in your group’s jam session
+- b) Another student’s iMac that is currently transmitting
+- c) Your own computer, if you are the transmitter in a pair
+- d) INST, the instructor computer feeding the room’s speakers
 
-**Correct answer:** d) The one labeled INST, the instructor computer feeding the room’s main speakers
+**Correct answer:** d) INST, the instructor computer feeding the room’s speakers
 
 **Why:** Breaking INST cuts the sound for the whole room, including other classes.
 
@@ -10646,23 +10646,23 @@ Taught in Activity: Cable Safari.
 
 **Question.** You need a longer XLR run and want to join two XLR cables. How do they connect?
 
-- a) The male end of one into the female end of the other
-- b) Male to male, with a gender changer
-- c) Female to female, with a gender changer
+- a) Male end of one into the female end of the other
+- b) Male to male, joined with a gender changer
+- c) Female to female, joined with a gender changer
 - d) They can’t be joined; you need one longer cable
 
-**Correct answer:** a) The male end of one into the female end of the other
+**Correct answer:** a) Male end of one into the female end of the other
 
 **Why:** Each cable has one male end and one female end, so they chain end to end: male into female.
 
 **Question.** How should you describe a cable to someone who needs to find it?
 
-- a) By both ends: the connector and gender at each, like “XLR female to ¼-inch TRS”
-- b) By its color and length
-- c) By what it’s usually used for, like “mic cable”
-- d) By the brand name on the jacket
+- a) By both ends: connector and gender at each
+- b) By its color and its length in feet
+- c) By its usual job, like “the mic cable”
+- d) By the brand name printed on its jacket
 
-**Correct answer:** a) By both ends: the connector and gender at each, like “XLR female to ¼-inch TRS”
+**Correct answer:** a) By both ends: connector and gender at each
 
 **Why:** A cable is defined by its two ends. Color, length, and nickname don’t tell the person which one to fetch.
 

@@ -109,6 +109,16 @@ test('question bank is well-formed', () => {
   });
 });
 
+// The games and quizzes shuffle choices, but a right answer that is much longer than every wrong one
+// still gives itself away ("pick the longest"). Keep the right answer within 25% of the longest wrong one.
+test('no right answer gives itself away by length', () => {
+  const tells = bank.questions.filter((q) => !q.draft).filter((q) => {
+    const longestWrong = Math.max(...q.choices.filter((_, i) => i !== q.answer_index).map((c) => c.length));
+    return q.choices[q.answer_index].length > longestWrong * 1.25;
+  }).map((q) => q.id);
+  assert.deepEqual(tells, [], `right answer is >25% longer than every wrong choice (lengthen the wrong ones): ${tells.join(', ')}`);
+});
+
 test('curriculum and study deck reference things that exist', () => {
   assert.equal(new Set(deck.cards.map(({ id }) => id)).size, deck.cards.length, 'duplicate card id');
   deck.cards.forEach((card) => {
