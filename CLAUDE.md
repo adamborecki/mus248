@@ -302,6 +302,11 @@ Lectures, Quiz, Study, Worksheets, Evals) mark a `<div data-crumbs='[["Lectures"
 header and load `crumbs.js`, which fills it in. Activity pages end with previous/next links within
 their `family`, in catalog order, so the order of `data/activities.json` is the reading order.
 
+`/notebooklm/` is the whole course as one static page (plus a `.md` twin) for NotebookLM or another
+AI study tool. It is generated and committed, because those tools don't run JavaScript: re-run
+`node tools/build-notebooklm.mjs` after lectures, activities, or the question bank change. It holds
+quiz answers, so nothing on the site links to it.
+
 ## A note on care
 
 Most work here is prose, and the expensive mistakes have not been syntax errors — they have been
