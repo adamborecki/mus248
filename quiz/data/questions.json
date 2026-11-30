@@ -2423,15 +2423,15 @@
       "level": 1,
       "activity_gate": null,
       "type": "multiple_choice",
-      "prompt": "You walk up to a mixer you’ve never used. Which four things should you find first?",
+      "prompt": "You walk up to a mixer you’ve never used. What should you find first?",
       "choices": [
-        "The brand, the model, the year it was made, and its serial number",
-        "A mic input, a line input, a main output, and a monitor output",
-        "The reverb, the compressor, the noise gate, and the delay effects",
-        "The power switch, a channel fader, a gain knob, and the screen"
+        "The brand, model, and serial number, to look up its manual",
+        "Where signals come in, and where they go out to mains and monitors",
+        "Its effects: reverb, compression, gates, and delay",
+        "The scene memory, to load the last engineer’s settings"
       ],
       "answer_index": 1,
-      "explanation": "Mixers look different, but the questions stay the same: where are the inputs (mic and line), the main output, and the monitor outputs? Find those four and you can get sound in and out of any mixer.",
+      "explanation": "Mixers look different, but the first questions are always the same: where do signals come in (mic and line inputs), and where do they go out (mains and monitors)? Find those and you can get sound through any mixer.",
       "verified": false
     },
     {
@@ -5812,13 +5812,13 @@
       "type": "multiple_choice",
       "prompt": "Which is the correct signal path for sending DAW audio to another computer over Dante?",
       "choices": [
-        "DAW, then Dante Controller, then the network, then the other DAW, then its output",
-        "DVS, then the DAW, then Dante Controller, then the network, then the other DVS",
-        "DAW, then DVS, then the network, then DVS, then the other DAW, then its output",
-        "DAW, then the network, then the other computer’s speakers, bypassing its DVS"
+        "DAW → Dante Controller → network → other DAW",
+        "DVS → DAW → network → other computer’s DVS",
+        "DAW → DVS → network → DVS → other DAW",
+        "DAW → network → other computer’s speakers"
       ],
       "answer_index": 2,
-      "explanation": "The activities’ diagram: source to DAW to DVS to network to DVS to DAW to output.",
+      "explanation": "Source → DAW → DVS → network → DVS → the other DAW → its output. Dante Controller sets up the route but doesn’t carry the audio.",
       "verified": false
     },
     {

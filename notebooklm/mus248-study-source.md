@@ -5812,14 +5812,14 @@ Taught in Lecture 3: Data Management + Dante.
 
 **Question.** Which is the correct signal path for sending DAW audio to another computer over Dante?
 
-- a) DAW, then Dante Controller, then the network, then the other DAW, then its output
-- b) DVS, then the DAW, then Dante Controller, then the network, then the other DVS
-- c) DAW, then DVS, then the network, then DVS, then the other DAW, then its output
-- d) DAW, then the network, then the other computer’s speakers, bypassing its DVS
+- a) DAW → Dante Controller → network → other DAW
+- b) DVS → DAW → network → other computer’s DVS
+- c) DAW → DVS → network → DVS → other DAW
+- d) DAW → network → other computer’s speakers
 
-**Correct answer:** c) DAW, then DVS, then the network, then DVS, then the other DAW, then its output
+**Correct answer:** c) DAW → DVS → network → DVS → other DAW
 
-**Why:** The activities’ diagram: source to DAW to DVS to network to DVS to DAW to output.
+**Why:** Source → DAW → DVS → network → DVS → the other DAW → its output. Dante Controller sets up the route but doesn’t carry the audio.
 
 ## Skill: AC vs. DC power (Core)
 
@@ -6554,16 +6554,16 @@ Taught in Lecture 5: Live Sound Part 1: Signals, Amplification, and Mixer Basics
 
 **Why:** Gain happens early in the channel path. EQ, aux sends, pan, mute, and the fader come along the path after it.
 
-**Question.** You walk up to a mixer you’ve never used. Which four things should you find first?
+**Question.** You walk up to a mixer you’ve never used. What should you find first?
 
-- a) The brand, the model, the year it was made, and its serial number
-- b) A mic input, a line input, a main output, and a monitor output
-- c) The reverb, the compressor, the noise gate, and the delay effects
-- d) The power switch, a channel fader, a gain knob, and the screen
+- a) The brand, model, and serial number, to look up its manual
+- b) Where signals come in, and where they go out to mains and monitors
+- c) Its effects: reverb, compression, gates, and delay
+- d) The scene memory, to load the last engineer’s settings
 
-**Correct answer:** b) A mic input, a line input, a main output, and a monitor output
+**Correct answer:** b) Where signals come in, and where they go out to mains and monitors
 
-**Why:** Mixers look different, but the questions stay the same: where are the inputs (mic and line), the main output, and the monitor outputs? Find those four and you can get sound in and out of any mixer.
+**Why:** Mixers look different, but the first questions are always the same: where do signals come in (mic and line inputs), and where do they go out (mains and monitors)? Find those and you can get sound through any mixer.
 
 **Question.** On a mixer you’ve never used, you need to get a stage mic into the singer’s wedge. Which three things do you need to find?
 
