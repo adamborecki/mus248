@@ -71,7 +71,7 @@ update.
 
 ✅ **Answer.** The ATEM's program audio, which is the Salmon room mics. Whatever the ATEM gets, overflow gets.
 
-**Q3 (fill in the blank).** In Zoom on the livestream computer, the ATEM shows up as ==Blackmagic Design==, for both the camera and the microphone.
+**Q3 (fill in the blank).** In Zoom on the livestream computer, the ATEM shows up as ==Blackmagic Design|Blackmagic==, for both the camera and the microphone.
 
 ✅ **Answer.** The ATEM's USB webcam output appears in Zoom as "Blackmagic Design": pick it as the camera *and* the microphone.
 
@@ -113,7 +113,7 @@ update.
 
 ✅ **Answer.** It joins the meeting Borecki started, with its mic muted and video stopped. The meeting should carry one thing: the hall.
 
-**Q6 (fill in the blank).** In BH 109, the room volume for overflow is set on the Ashly's ==Stereo Output== knob.
+**Q6 (fill in the blank).** In BH 109, the room volume for overflow is set on the Ashly's ==Stereo Output|Stereo Out== knob.
 
 ✅ **Answer.** Ch.3 (PC/ZOOM) stays on and where it is; the room volume is the Ashly's Stereo Output.
 
@@ -311,7 +311,7 @@ Three checks, before you wipe anything:
 
 ✅ **Answer.** Tell Borecki, then stop using that drive: every new file can overwrite what you lost. Switch it to read-only, then use recovery software.
 
-**Q20 (fill in the blank).** Before you try to recover anything, switch the drive to ==read-only==.
+**Q20 (fill in the blank).** Before you try to recover anything, switch the drive to ==read-only|readonly==.
 
 ✅ **Answer.** Read-only means nothing new gets written over the deleted files while you recover them.
 
