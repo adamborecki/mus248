@@ -20,9 +20,9 @@ Everything due this week, with due dates: **see Canvas**.
 > 🧑‍🏫 Placeholder until the homework list is written. This lecture's refresher is due Sunday,
 > Dec 6, not the usual week later.
 
-## 🎤 Lecture: The Whole Semester
+## 🎤 Lecture: End of Semester Review
 
-### The Whole Semester: Every Gig, One More Time
+### End of Semester Review
 
 No new material today. Everything we covered since August, then every gig we work, one at a time.
 
@@ -42,37 +42,37 @@ No new material today. Everything we covered since August, then every gig we wor
 ### Weeks 1–2: the foundations
 
 - **Professionalism = ==reliability==.** On time means ready to work. Communicate early. Finish the job.
-- Five core skill areas: audio capture, video capture, ==live sound==, data management, post production
+- Five core skill areas: ==audio capture==, ==video capture==, ==live sound==, ==data management==, ==post production==
 - Audio: know your ==signal flow==, set gain, avoid clipping, record a test and play it back
-- Video: everything ==manual==. Exposure, white balance, focus, framing
+- Video: everything ==manual==. Exposure, white balance, framing. Focus can be auto focus if there are no blackouts
 - Live sound: speakers on ==last==, off first
 
 > 🧑‍🏫 [The goal from day one: an engineer you can trust to run a recording without you there]
 
 ### Week 4: data and Dante
 
-- Gig folder: YYMMDD Full Event Name, with **r**, **e**, **s** folders inside: ==raw==, edit, saved
+- Gig folder: ==YYMMDD== Full Event Name, with **r**, **e**, **s** folders inside: raw, edit, saved
 - One source, ==two== destinations: the Post drive and the Backups drive
-- Triple Triple Check before anything gets wiped. Then empty the ==trash==
+- ==Triple Triple Check== before anything gets wiped. Then empty the ==trash==
 - **Dante:** audio over a ==network==, one Ethernet cable where a snake used to be
-- DVS makes the computer an audio interface. Dante Controller is the patch bay: TX → RX
+- ==DVS== makes the computer an audio interface. ==Dante Controller== is the patch bay: TX → RX
 
 ### Week 5: electricity, the F8, Final Cut
 
-- Wall power is AC. Batteries and most adapters are ==DC==
-- A power adapter has to match: AC or DC, ==voltage==, polarity, and at least enough amperage
-- A plug that fits proves nothing
+- Wall power is ==AC==. Batteries and most adapters are ==DC==
+- A power adapter has to match: ==AC or DC==, ==voltage==, ==polarity==, and at least enough ==amperage==
+- A plug might fit and still damage the gear
 - Zoom F8: 8 inputs to an SD card. ==PFL== to check and set each channel's gain
-- Dual Channel Recording: a quieter ==safety== copy. Input 1 also records on Track 5
+- ==Dual Channel Recording==: a quieter safety copy. Input 1 also records on Track 5
 - Final Cut: sync the good audio to the video, trim, fade, export ==H.264==
 
 ### Weeks 6, 7, and 10: live sound in three parts
 
-- **Part 1:** mic, instrument, line, and ==speaker== level. A connector's shape doesn't tell you the level
-- A preamp brings a mic up. A ==power amp== drives a passive speaker. Active speakers have it built in
+- **Part 1:** ==mic==, ==instrument==, ==line==, and ==speaker== level. A connector's shape doesn't tell you the level
+- A ==preamp== brings a mic up. A ==power amp== drives a ==passive== speaker. ==Active== speakers have it built in
 - **Part 2:** one source, many destinations. Main L/R is the audience; an ==aux send== is a monitor mix
-- Monitor sends are ==pre-fader==: the house fader doesn't change the wedge
-- **Part 3:** DI boxes, channel order, labels, gain staging
+- Monitor sends are usually ==pre-fader==: the house fader doesn't change the wedge
+- **Part 3:** ==DI boxes==, channel order, labels, gain staging
 - A ==line check== asks "is everything there?" A sound check asks "does it sound right?"
 
 ### Week 8: the big picture
@@ -82,7 +82,7 @@ Seven gig families:
 1. Salmon standard A/V and livestream
 2. Salmon ==FOH==
 3. ==Musco==
-4. Standard Gear Kit recordings
+4. ==Standard Gear Kit== recordings
 5. Portable live sound
 6. Studio and ==multitrack== recording
 7. Specialty productions
@@ -91,19 +91,19 @@ The venue doesn't decide the service: Salmon can be recording, livestream, FOH, 
 
 ### Every gig has the same shape
 
-- **Before:** know the venue, the ==call time==, and what's been asked for. Check the gear before you leave
-- **During:** communicate. Ask ==early== about anything that needs someone else. Check, then double check
+- **Before:** know the venue, the ==call time==, and ==what's been asked for==. Check the gear before you leave
+- **During:** communicate. ==Ask early== about anything that needs someone else. Check, then double check
 - **After:** stop and power down, transfer and ==verify== the media, return the gear ready for the next engineer
 - **Then:** post production, with a fast turnaround
 - Use the ==checklist==, even if you've done the gig ten times
 
 ### Weeks 9 to 13: vibecoding
 
-- This site is one ==repo== of text files. Every checklist is Markdown that anyone can improve
+- This site is one ==repo== of text files. Every checklist is ==Markdown== that anyone can improve
 - Your GitHub account holds the code; GitHub ==Pages== publishes the website
-- Fork, clone, ==commit==, merge
+- Fork, clone, commit, ==merge==
 - A chat app answers and you copy things over. A coding ==agent== edits the files itself
-- Match the model to the job. ==Medium== effort is usually best
+- Match the model to the job. ==Medium effort== is usually best
 - Weightlifting vs. forklifting: you choose what you still do yourself
 
 ### Weeks 11 to 13: the gigs up close
