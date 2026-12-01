@@ -1,6 +1,6 @@
 # MUS 248 complete study source
 
-Built 2026-11-30 from the MUS 248 course site (Chapman, Fall 2026: live sound, recording, video capture, and gig workflows for student A/V staff). This one page holds the whole course as plain text so an AI study tool can build a study guide or audio overview from it.
+Built 2026-12-01 from the MUS 248 course site (Chapman, Fall 2026: live sound, recording, video capture, and gig workflows for student A/V staff). This one page holds the whole course as plain text so an AI study tool can build a study guide or audio overview from it.
 
 **How this page is organized**
 
